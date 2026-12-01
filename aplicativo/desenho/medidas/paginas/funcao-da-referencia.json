@@ -1,0 +1,377 @@
+{
+ "hora": "2026-11-26T11:02:17.414Z",
+ "pastas": [
+  "design/paginas-secoes-e-listas",
+  "design/paginas-ajustes",
+  "design/paginas"
+ ],
+ "paginas": {
+  "paginas-secoes-e-listas/perfil-experiencia.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 0,
+   "paragrafos_de_apoio": 0,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas-secoes-e-listas/perfil-secoes.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 46,
+   "paragrafos_de_apoio": 7,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas-secoes-e-listas/sn-lista-com-selecao.html": {
+   "listas": [
+    {
+     "itens": 3,
+     "linhas_min": 0,
+     "linhas_max": 0,
+     "itens_com_linha_a_menos": 0,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    },
+    {
+     "itens": 2,
+     "linhas_min": 0,
+     "linhas_max": 1,
+     "itens_com_linha_a_menos": 1,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    }
+   ],
+   "barra": {
+    "existe": true,
+    "altura": 32,
+    "atos": 2,
+    "apagados": 1,
+    "com_selecionar_todos": true,
+    "linhas_marcadas_lidas": 1
+   },
+   "palavras_de_apoio": 44,
+   "paragrafos_de_apoio": 4,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 1
+  },
+  "paginas-secoes-e-listas/sn-lista-de-pessoas.html": {
+   "listas": [
+    {
+     "itens": 3,
+     "linhas_min": 0,
+     "linhas_max": 0,
+     "itens_com_linha_a_menos": 0,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    },
+    {
+     "itens": 2,
+     "linhas_min": 0,
+     "linhas_max": 1,
+     "itens_com_linha_a_menos": 1,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    }
+   ],
+   "barra": {
+    "existe": true,
+    "altura": 32,
+    "atos": 2,
+    "apagados": 2,
+    "com_selecionar_todos": true,
+    "linhas_marcadas_lidas": 0
+   },
+   "palavras_de_apoio": 44,
+   "paragrafos_de_apoio": 4,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 1
+  },
+  "paginas-secoes-e-listas/sn-listas.html": {
+   "listas": [
+    {
+     "itens": 4,
+     "linhas_min": 3,
+     "linhas_max": 4,
+     "itens_com_linha_a_menos": 3,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    }
+   ],
+   "barra": null,
+   "palavras_de_apoio": 0,
+   "paragrafos_de_apoio": 0,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas-ajustes/account.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 4,
+   "paragrafos_de_apoio": 1,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas-ajustes/autoplay-videos.html": {
+   "listas": [
+    {
+     "itens": 6,
+     "linhas_min": 1,
+     "linhas_max": 1,
+     "itens_com_linha_a_menos": 0,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    }
+   ],
+   "barra": null,
+   "palavras_de_apoio": 17,
+   "paragrafos_de_apoio": 2,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas-ajustes/dark-mode.html": {
+   "listas": [
+    {
+     "itens": 6,
+     "linhas_min": 1,
+     "linhas_max": 1,
+     "itens_com_linha_a_menos": 0,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    }
+   ],
+   "barra": null,
+   "palavras_de_apoio": 17,
+   "paragrafos_de_apoio": 1,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas-ajustes/language.html": {
+   "listas": [
+    {
+     "itens": 6,
+     "linhas_min": 1,
+     "linhas_max": 1,
+     "itens_com_linha_a_menos": 0,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    }
+   ],
+   "barra": null,
+   "palavras_de_apoio": 13,
+   "paragrafos_de_apoio": 1,
+   "ajuda_junto_de_campo": 1,
+   "links_de_saber_mais_na_pagina": 1
+  },
+  "paginas-ajustes/privacy.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 23,
+   "paragrafos_de_apoio": 4,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas-ajustes/show-profile-photos.html": {
+   "listas": [
+    {
+     "itens": 6,
+     "linhas_min": 1,
+     "linhas_max": 1,
+     "itens_com_linha_a_menos": 0,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    }
+   ],
+   "barra": null,
+   "palavras_de_apoio": 0,
+   "paragrafos_de_apoio": 0,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas-ajustes/signal-recruiter-for-job-alerts.html": {
+   "listas": [
+    {
+     "itens": 6,
+     "linhas_min": 1,
+     "linhas_max": 1,
+     "itens_com_linha_a_menos": 0,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    }
+   ],
+   "barra": null,
+   "palavras_de_apoio": 52,
+   "paragrafos_de_apoio": 3,
+   "ajuda_junto_de_campo": 1,
+   "links_de_saber_mais_na_pagina": 1
+  },
+  "paginas/busca-pessoas.html": {
+   "listas": [
+    {
+     "itens": 10,
+     "linhas_min": 0,
+     "linhas_max": 0,
+     "itens_com_linha_a_menos": 0,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    }
+   ],
+   "barra": null,
+   "palavras_de_apoio": 181,
+   "paragrafos_de_apoio": 26,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas/conexoes.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 88,
+   "paragrafos_de_apoio": 12,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas/configuracoes.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 4,
+   "paragrafos_de_apoio": 1,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas/convites-enviados.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 51,
+   "paragrafos_de_apoio": 6,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas/convites-recebidos.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 67,
+   "paragrafos_de_apoio": 13,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas/inicio.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 350,
+   "paragrafos_de_apoio": 8,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas/mensagens.html": {
+   "listas": [
+    {
+     "itens": 11,
+     "linhas_min": 0,
+     "linhas_max": 3,
+     "itens_com_linha_a_menos": 1,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    },
+    {
+     "itens": 16,
+     "linhas_min": 1,
+     "linhas_max": 4,
+     "itens_com_linha_a_menos": 15,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    },
+    {
+     "itens": 2,
+     "linhas_min": 1,
+     "linhas_max": 2,
+     "itens_com_linha_a_menos": 1,
+     "itens_com_marca_de_ausente": 0,
+     "itens_com_texto_repetido": 0,
+     "dados_iguais_em_todos": 0
+    }
+   ],
+   "barra": null,
+   "palavras_de_apoio": 277,
+   "paragrafos_de_apoio": 14,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas/minha-rede.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 24,
+   "paragrafos_de_apoio": 5,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas/notificacoes.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 804,
+   "paragrafos_de_apoio": 11,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  },
+  "paginas/perfil.html": {
+   "listas": [],
+   "barra": null,
+   "palavras_de_apoio": 330,
+   "paragrafos_de_apoio": 20,
+   "ajuda_junto_de_campo": 0,
+   "links_de_saber_mais_na_pagina": 0
+  }
+ },
+ "resumo": {
+  "listas_achadas": "14 listas em 10 de 22 páginas",
+  "dado_que_falta": "6 de 14 listas têm item com linha a menos (o dado que falta não ganha linha); itens com marca de dado ausente: 0 de 83",
+  "texto_repetido_no_item": "0 de 83 itens",
+  "dados_iguais_em_todos": "0 de 14 listas com um dado igual em todos os itens",
+  "barra_de_atos": {
+   "paginas-secoes-e-listas/sn-lista-com-selecao.html": {
+    "existe": true,
+    "altura": 32,
+    "atos": 2,
+    "apagados": 1,
+    "com_selecionar_todos": true,
+    "linhas_marcadas_lidas": 1
+   },
+   "paginas-secoes-e-listas/sn-lista-de-pessoas.html": {
+    "existe": true,
+    "altura": 32,
+    "atos": 2,
+    "apagados": 2,
+    "com_selecionar_todos": true,
+    "linhas_marcadas_lidas": 0
+   }
+  },
+  "palavras_de_apoio_por_pagina_de_ajustes": {
+   "paginas-ajustes/account.html": 4,
+   "paginas-ajustes/autoplay-videos.html": 17,
+   "paginas-ajustes/dark-mode.html": 17,
+   "paginas-ajustes/language.html": 13,
+   "paginas-ajustes/privacy.html": 23,
+   "paginas-ajustes/show-profile-photos.html": 0,
+   "paginas-ajustes/signal-recruiter-for-job-alerts.html": 52
+  },
+  "palavras_de_apoio_por_lista": {
+   "paginas-secoes-e-listas/perfil-experiencia.html": 0,
+   "paginas-secoes-e-listas/perfil-secoes.html": 46,
+   "paginas-secoes-e-listas/sn-lista-com-selecao.html": 44,
+   "paginas-secoes-e-listas/sn-lista-de-pessoas.html": 44,
+   "paginas-secoes-e-listas/sn-listas.html": 0
+  },
+  "ajuda_junto_de_campo": "2 controles em 22 páginas; links de saber mais fora de item: 4"
+ }
+}

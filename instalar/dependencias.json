@@ -1,0 +1,485 @@
+{
+  "formato": 1,
+  "atualizado_em": "2026-11-20",
+  "como_ler": "Cada dependência traz: id, para_que, quem_precisa (construir = quem compila o aplicativo; usar = quem só roda o aplicativo pronto), versao_fixada, por sistema e processador (chaves mac_arm64, mac_x64, windows_x64, windows_arm64) a fonte oficial, a soma publicada pela própria fonte, o comando que instala, o que confere e o que desinstala, o tamanho; e a documentação lida, com endereço, trecho e data. Os roteiros instalar.sh e instalar.ps1 só instalam o que está aqui, só do endereço daqui, e param se a soma calculada não for igual à publicada e à gravada aqui.",
+  "dependencias": [
+    {
+      "id": "rust",
+      "para_que": "Compilador da linguagem Rust e o cargo (construtor). O motor do sistema (pasta motor/) e o aplicativo Tauri são escritos em Rust.",
+      "quem_precisa": [
+        "construir"
+      ],
+      "versao_fixada": {
+        "rust": "1.100.0",
+        "rustup": "1.29.3",
+        "perfil": "minimal",
+        "por_que_esta": "1.100.0 era a versão estável publicada em https://static.rust-lang.org/dist/channel-rust-stable.toml (date = 2026-11-12) quando foi fixada, em 19/11/2026; rustup 1.29.3 era a versão em https://static.rust-lang.org/rustup/release-stable.toml no mesmo dia."
+      },
+      "onde_fica": "Mac: ~/.cargo e ~/.rustup (pasta do usuário). Windows: %USERPROFILE%\\.cargo e %USERPROFILE%\\.rustup. Quem usa chama o cargo pelo caminho inteiro: ~/.cargo/bin/cargo (Mac) ou %USERPROFILE%\\.cargo\\bin\\cargo.exe (Windows).",
+      "senha_de_administrador": false,
+      "argumentos_instalar": [
+        "-y",
+        "--no-modify-path",
+        "--profile",
+        "minimal",
+        "--default-toolchain",
+        "1.100.0"
+      ],
+      "conferir_comando_mac": "~/.cargo/bin/cargo --version",
+      "conferir_espera": "cargo 1.100.0",
+      "requer_antes_mac": [
+        "xcode-clt"
+      ],
+      "fontes": {
+        "mac_arm64": {
+          "url": "https://static.rust-lang.org/rustup/archive/1.29.3/aarch64-apple-darwin/rustup-init",
+          "soma_url": "https://static.rust-lang.org/rustup/archive/1.29.3/aarch64-apple-darwin/rustup-init.sha256",
+          "sha256": "63752a1919a3a4793173ec70f8f212621a7ce38ba6a246095984482f4de20f9f",
+          "conferencia": "sha256 publicada pela própria fonte (arquivo .sha256 ao lado do instalador) e repetida nesta lista",
+          "instalar": "<arquivo baixado> -y --no-modify-path --profile minimal --default-toolchain 1.100.0",
+          "conferir": "~/.cargo/bin/cargo --version  (espera: cargo 1.100.0) e ~/.cargo/bin/rustc --version (espera: rustc 1.100.0)",
+          "desinstalar": "~/.cargo/bin/rustup self uninstall -y",
+          "tamanho_download_bytes": 11408656,
+          "tamanho_instalado": "473 MB (~/.cargo 11 MB + ~/.rustup 451 MB, medido com du em 19/11/2026, perfil minimal, só o alvo aarch64-apple-darwin)"
+        },
+        "mac_x64": {
+          "url": "https://static.rust-lang.org/rustup/archive/1.29.3/x86_64-apple-darwin/rustup-init",
+          "soma_url": "https://static.rust-lang.org/rustup/archive/1.29.3/x86_64-apple-darwin/rustup-init.sha256",
+          "sha256": "bc107f1fb0228de7fa32413c89c1b305cea9cd256e94b01150cd054128145429",
+          "conferencia": "sha256 publicada pela própria fonte e repetida nesta lista",
+          "instalar": "<arquivo baixado> -y --no-modify-path --profile minimal --default-toolchain 1.100.0",
+          "conferir": "~/.cargo/bin/cargo --version  (espera: cargo 1.100.0)",
+          "desinstalar": "~/.cargo/bin/rustup self uninstall -y",
+          "tamanho_download_bytes": 13041240,
+          "tamanho_instalado": "não medido (só a verificação na nuvem roda em Mac Intel, se houver)"
+        },
+        "windows_x64": {
+          "url": "https://static.rust-lang.org/rustup/archive/1.29.3/x86_64-pc-windows-msvc/rustup-init.exe",
+          "soma_url": "https://static.rust-lang.org/rustup/archive/1.29.3/x86_64-pc-windows-msvc/rustup-init.exe.sha256",
+          "sha256": "38027d51d69a5d05493627a0634dbea52d6cd793c8f072d2373d3f4163eec7db",
+          "conferencia": "sha256 publicada pela própria fonte e repetida nesta lista",
+          "instalar": "<arquivo baixado> -y --no-modify-path --profile minimal --default-toolchain 1.100.0",
+          "conferir": "%USERPROFILE%\\.cargo\\bin\\cargo.exe --version  (espera: cargo 1.100.0)",
+          "desinstalar": "%USERPROFILE%\\.cargo\\bin\\rustup.exe self uninstall -y",
+          "tamanho_download_bytes": 12839424,
+          "tamanho_instalado": "não medido",
+          "requer_antes": [
+            "msvc-build-tools"
+          ],
+          "estado": "não testado em máquina Windows de verdade"
+        },
+        "windows_arm64": {
+          "url": "https://static.rust-lang.org/rustup/archive/1.29.3/aarch64-pc-windows-msvc/rustup-init.exe",
+          "soma_url": "https://static.rust-lang.org/rustup/archive/1.29.3/aarch64-pc-windows-msvc/rustup-init.exe.sha256",
+          "sha256": "407e0d72f81d26a01f9d032b8317908cbb2917ba22765474b682b41390792ad9",
+          "conferencia": "sha256 publicada pela própria fonte e repetida nesta lista",
+          "instalar": "<arquivo baixado> -y --no-modify-path --profile minimal --default-toolchain 1.100.0",
+          "conferir": "%USERPROFILE%\\.cargo\\bin\\cargo.exe --version  (espera: cargo 1.100.0)",
+          "desinstalar": "%USERPROFILE%\\.cargo\\bin\\rustup.exe self uninstall -y",
+          "tamanho_download_bytes": 11361792,
+          "tamanho_instalado": "não medido",
+          "requer_antes": [
+            "msvc-build-tools"
+          ],
+          "estado": "não testado em máquina Windows de verdade"
+        }
+      },
+      "documentacao": [
+        {
+          "url": "https://rust-lang.github.io/rustup/installation/other.html",
+          "trecho": "You can manually download rustup-init for a given target from https://static.rust-lang.org/rustup/dist/{target-tuple}/rustup-init[.exe]",
+          "visto_em": "2026-11-19"
+        },
+        {
+          "url": "https://rust-lang.github.io/rustup/installation/other.html",
+          "trecho": "To get a previous version, use https://static.rust-lang.org/rustup/archive/{rustup-version}/{target-tuple}/rustup-init[.exe] . SHA-256 checksums are also available by appending .sha256 to the link.",
+          "visto_em": "2026-11-19"
+        },
+        {
+          "url": "https://rust-lang.github.io/rustup/installation/other.html",
+          "trecho": "On Windows, download and run the rustup-init.exe built for the x86_64-pc-windows-msvc or aarch64-pc-windows-msvc target, depending on your OS architecture. [...] This will require MSVC prerequisites.",
+          "visto_em": "2026-11-19"
+        },
+        {
+          "url": "https://www.rust-lang.org/tools/install",
+          "trecho": "curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh",
+          "visto_em": "2026-11-19"
+        },
+        {
+          "url": "rustup-init 1.29.3 --help (o próprio instalador, depois de conferida a soma)",
+          "trecho": "--no-modify-path  Don't configure the PATH environment variable",
+          "visto_em": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "xcode-clt",
+      "para_que": "Ferramentas de linha de comando da Apple (o ligador cc que o Rust usa para gerar o programa no Mac).",
+      "quem_precisa": [
+        "construir"
+      ],
+      "sistemas": [
+        "mac_arm64",
+        "mac_x64"
+      ],
+      "versao_fixada": "a que a Apple entrega para a versão do macOS da máquina (não se fixa)",
+      "senha_de_administrador": "o sistema pode pedir a senha da própria pessoa na janela da Apple; a IA nunca pede nem digita",
+      "instalacao_automatica": false,
+      "fontes": {
+        "mac": {
+          "url": "Atualização de Software da Apple, aberta por: xcode-select --install",
+          "conferencia": "assinatura da Apple, conferida pelo próprio macOS (não há soma publicada)",
+          "instalar": "xcode-select --install (abre uma janela da Apple; a PESSOA clica em Instalar)",
+          "conferir": "xcode-select -p  (espera um caminho, ex.: /Library/Developer/CommandLineTools)",
+          "desinstalar": "não documentado aqui (a Apple não traz desinstalador; não fazer)",
+          "tamanho": "medido em 01/12/2026 neste Mac: a pasta /Library/Developer/CommandLineTools ocupa 1,82 GB depois de instalada"
+        }
+      },
+      "documentacao": [
+        {
+          "url": "https://v2.tauri.app/start/prerequisites/",
+          "trecho": "If you're only planning to develop desktop apps and not targeting iOS then you can install Xcode Command Line Tools instead: xcode-select --install",
+          "visto_em": "2026-11-19"
+        },
+        {
+          "url": "https://v2.tauri.app/start/prerequisites/",
+          "trecho": "macOS Catalina (10.15) and later",
+          "visto_em": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "msvc-build-tools",
+      "para_que": "Ferramentas de compilação C++ da Microsoft (o ligador que o Rust no Windows usa), com a opção «Desktop development with C++».",
+      "quem_precisa": [
+        "construir"
+      ],
+      "sistemas": [
+        "windows_x64",
+        "windows_arm64"
+      ],
+      "versao_fixada": "a estável publicada pela Microsoft no dia (o endereço oficial aponta sempre para a atual; não se fixa)",
+      "senha_de_administrador": "o Windows pede aprovação de administrador na janela dele (UAC); é ato da PESSOA; a IA nunca pede nem digita senha",
+      "instalacao_automatica": false,
+      "estado": "não testado em máquina Windows de verdade",
+      "fontes": {
+        "windows": {
+          "url": "https://aka.ms/vs/stable/vs_BuildTools.exe",
+          "conferencia": "assinatura digital (Authenticode) válida, assinante Microsoft Corporation: Get-AuthenticodeSignature <arquivo> (Status = Valid). A Microsoft não publica soma desse instalador.",
+          "instalar": "a PESSOA abre o arquivo conferido e marca «Desktop development with C++»",
+          "conferir": "existe a pasta de ferramentas: & \"${env:ProgramFiles(x86)}\\Microsoft Visual Studio\\Installer\\vswhere.exe\" -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath",
+          "desinstalar": "pelo próprio Visual Studio Installer",
+          "tamanho": "não medido"
+        }
+      },
+      "documentacao": [
+        {
+          "url": "https://v2.tauri.app/start/prerequisites/",
+          "trecho": "Tauri uses the Microsoft C++ Build Tools for development as well as Microsoft Edge WebView2. These are both required for development on Windows.",
+          "visto_em": "2026-11-19"
+        },
+        {
+          "url": "https://v2.tauri.app/start/prerequisites/",
+          "trecho": "During installation check the “Desktop development with C++” option.",
+          "visto_em": "2026-11-19"
+        },
+        {
+          "url": "https://visualstudio.microsoft.com/visual-cpp-build-tools/",
+          "trecho": "link de download na página: https://aka.ms/vs/stable/vs_BuildTools.exe",
+          "visto_em": "2026-11-19"
+        },
+        {
+          "url": "https://rust-lang.github.io/rustup/installation/other.html",
+          "trecho": "MSVC builds of rustup additionally require an installation of Visual Studio 2019 or the Visual C++ Build Tools 2019 . For Visual Studio, make sure to check the “C++ tools” and “Windows 10 SDK” option.",
+          "visto_em": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "webview2",
+      "para_que": "Componente de tela do Windows que o aplicativo Tauri usa para desenhar a janela.",
+      "quem_precisa": [
+        "construir",
+        "usar"
+      ],
+      "sistemas": [
+        "windows_x64",
+        "windows_arm64"
+      ],
+      "versao_fixada": "Evergreen (a Microsoft atualiza sozinha; não se fixa)",
+      "senha_de_administrador": false,
+      "instalacao_automatica": false,
+      "estado": "não testado em máquina Windows de verdade; na nuvem (Windows Server 2025) já vem instalado (medidas-parte1.md, item g)",
+      "fontes": {
+        "windows": {
+          "url": "NÃO LIDO: a página oficial https://developer.microsoft.com/en-us/microsoft-edge/webview2/ monta o link do «Evergreen Bootstrapper» por programa, e a leitura sem navegador não o mostrou. Até ser lido, a pessoa baixa pela própria página oficial.",
+          "conferencia": "assinatura digital (Authenticode) válida, assinante Microsoft Corporation (Get-AuthenticodeSignature). A Microsoft não publica soma do bootstrapper.",
+          "instalar": "MicrosoftEdgeWebview2Setup.exe /silent /install (sem administrador instala só para o usuário)",
+          "conferir": "valor pv (versão maior que 0.0.0.0) em HKLM\\SOFTWARE\\WOW6432Node\\Microsoft\\EdgeUpdate\\Clients\\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5} ou HKCU\\Software\\Microsoft\\EdgeUpdate\\Clients\\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}",
+          "desinstalar": "não fazer: outros programas do Windows usam",
+          "tamanho": "não medido"
+        }
+      },
+      "documentacao": [
+        {
+          "url": "https://v2.tauri.app/start/prerequisites/",
+          "trecho": "WebView 2 is already installed on Windows 10 (from version 1803 onward) and later versions of Windows.",
+          "visto_em": "2026-11-19"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution",
+          "trecho": "For WebView2 applications, at least one of these regkeys must be present and defined with a version greater than 0.0.0.0.",
+          "visto_em": "2026-11-19"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution",
+          "trecho": "MicrosoftEdgeWebview2Setup.exe /silent /install",
+          "visto_em": "2026-11-19"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution",
+          "trecho": "If you don't run the command from an elevated process or command prompt, a per-user install will take place.",
+          "visto_em": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "aplicativo-prospeccao",
+      "para_que": "O aplicativo pronto (instalador .dmg no Mac, .exe no Windows), para quem só USA o sistema.",
+      "quem_precisa": [
+        "usar"
+      ],
+      "estado": "SEM PACOTE PRONTO: o aplicativo existe e se usa construído a partir da pasta (INSTALAR.md, «Construir e abrir o aplicativo»); o pacote para quem só usa (.dmg no Mac, .exe no Windows), a assinatura e a fonte com soma ainda não existem.",
+      "versao_fixada": null,
+      "fontes": {},
+      "documentacao": [
+        {
+          "url": "https://v2.tauri.app/start/prerequisites/",
+          "trecho": "macOS Catalina (10.15) and later / Windows 7 and later",
+          "visto_em": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "bibliotecas-do-aplicativo",
+      "para_que": "As bibliotecas em Rust que o motor, a ponte da extensão e o aplicativo usam (entre elas o Tauri 2.12.7). O cargo as baixa sozinho na primeira compilação, do índice público do Rust (crates.io), e recusa qualquer uma cuja soma não seja a gravada no Cargo.lock de cada pasta (--locked).",
+      "quem_precisa": [
+        "construir"
+      ],
+      "versao_fixada": "a de cada Cargo.lock (motor/, extensao/ligacao/, aplicativo/); 490 peças no aplicativo/Cargo.lock em 20/11/2026",
+      "senha_de_administrador": false,
+      "instalacao_automatica": false,
+      "como_chega": "feita pelo próprio cargo ao compilar (não por instalar.sh); não é instalar programa: fica em ~/.cargo/registry",
+      "fontes": {
+        "mac": {
+          "url": "https://crates.io (índice público do Rust, usado pelo cargo)",
+          "conferencia": "soma sha256 de cada peça gravada no Cargo.lock; cargo build --locked recusa outra",
+          "instalar": "não se instala à mão: vem com o primeiro ~/.cargo/bin/cargo build --locked",
+          "conferir": "o cargo termina com «Finished»",
+          "desinstalar": "as pastas de compilação (aplicativo/target, aplicativo/target-instalado, extensao/ligacao/target-instalado) e ~/.cargo/registry vão para a lixeira (trash), nunca rm",
+          "tamanho": "medido em 01/12/2026 neste Mac, com uma pasta nova de bibliotecas (cargo fetch --locked do aplicativo e da ponte): bibliotecas baixadas 0,78 GB; aplicativo compilado 0,92 GB (pasta target-instalado); ponte compilada 0,11 GB (pasta ligacao/target-instalado)"
+        },
+        "windows": {
+          "url": "https://crates.io (índice público do Rust, usado pelo cargo)",
+          "conferencia": "soma sha256 de cada peça gravada no Cargo.lock; cargo build --locked recusa outra",
+          "instalar": "não se instala à mão: vem com o primeiro cargo build --locked",
+          "conferir": "o cargo termina com «Finished»",
+          "desinstalar": "a pasta aplicativo\\target e %USERPROFILE%\\.cargo\\registry, pela lixeira",
+          "tamanho": "não medido"
+        }
+      },
+      "documentacao": [
+        {
+          "url": "https://v2.tauri.app/start/prerequisites/",
+          "trecho": "Tauri is built with Rust and requires it for development.",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://v2.tauri.app/start/prerequisites/",
+          "trecho": "Only if you intend to use a JavaScript frontend framework",
+          "visto_em": "2026-11-20",
+          "nota": "o Node.js só é pedido para tela feita com estrutura de JavaScript; a tela desta casa é JavaScript sem estrutura (tauri.conf.json: frontendDist ui), então o Node não é dependência para construir nem para usar; só os ensaios da casa usam Node"
+        }
+      ]
+    },
+    {
+      "id": "google-chrome",
+      "para_que": "O navegador em que a extensão da Prospecção roda: o único acesso do sistema ao LinkedIn, com a conta da pessoa.",
+      "quem_precisa": [
+        "usar"
+      ],
+      "versao_minima": "120",
+      "versao_fixada": "a que o Google entrega (atualiza sozinho; não se fixa). Mínimo 120, do minimum_chrome_version de extensao/manifest.json.",
+      "senha_de_administrador": "o macOS ou o Windows podem pedir a aprovação da própria pessoa ao instalar; a IA nunca pede nem digita",
+      "instalacao_automatica": false,
+      "fontes": {
+        "mac": {
+          "url": "https://www.google.com/chrome/ (página oficial de baixar)",
+          "conferencia": "assinatura do Google conferida pelo próprio macOS (Gatekeeper); não há soma publicada",
+          "instalar": "a PESSOA baixa da página oficial e instala; a IA não instala",
+          "conferir": "o reconhecimento da máquina lê a versão no Info.plist do aplicativo (/Applications/Google Chrome.app), sem abrir o Chrome",
+          "desinstalar": "não se desinstala por este guia",
+          "tamanho": "não medido"
+        },
+        "windows": {
+          "url": "https://www.google.com/chrome/ (página oficial de baixar)",
+          "conferencia": "assinatura digital (Authenticode) do Google: Get-AuthenticodeSignature <arquivo>, Status = Valid",
+          "instalar": "a PESSOA baixa da página oficial e instala; a IA não instala",
+          "conferir": "o reconhecimento da máquina lê a versão do chrome.exe, sem abrir o Chrome",
+          "desinstalar": "não se desinstala por este guia",
+          "tamanho": "não medido"
+        }
+      },
+      "documentacao": [
+        {
+          "url": "https://support.google.com/chrome/answer/95346?hl=en",
+          "trecho": "You can download and install the Chrome web browser at no charge, and use it to browse the web.",
+          "visto_em": "2026-11-20",
+          "nota": "o passo a passo de instalar no Mac e no Windows fica recolhido na página e não abriu na leitura de hoje: não achei o texto dele"
+        },
+        {
+          "url": "https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world",
+          "trecho": "Enable Developer Mode by clicking the toggle switch next to Developer mode. Click the Load unpacked button and select the extension directory.",
+          "visto_em": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "programa-claude",
+      "para_que": "Uma das duas formas de a IA do sistema escrever e ler mensagens pela ASSINATURA da pessoa (Claude Pro, Max, Ultra, Team ou Enterprise), nunca por chave de API (D88). Basta um dos dois programas: este ou o do Codex.",
+      "quem_precisa": [
+        "usar"
+      ],
+      "opcional": "basta um entre programa-claude e programa-codex; sem nenhum, a IA do sistema fica desligada e o resto funciona",
+      "versao_fixada": "a que a Anthropic entrega (o instalador nativo atualiza sozinho; não se fixa)",
+      "senha_de_administrador": false,
+      "instalacao_automatica": false,
+      "fontes": {
+        "mac": {
+          "url": "https://claude.ai/install.sh (instalador nativo, pela página oficial)",
+          "conferencia": "o programa é assinado pela Anthropic PBC e notarizado pela Apple (codesign --verify --verbose); cada versão publica um manifest.json com a soma de cada programa, assinado por chave GPG da Anthropic",
+          "instalar": "a PESSOA instala pela página oficial (curl -fsSL https://claude.ai/install.sh | bash). A IA que instala o sistema não instala este programa",
+          "conferir": "claude --version (a pessoa roda; o reconhecimento só olha se o arquivo existe, sem rodar)",
+          "desinstalar": "pela página oficial (seção Uninstall Claude Code)",
+          "tamanho": "não medido"
+        },
+        "windows": {
+          "url": "https://claude.ai/install.ps1 (instalador nativo, pela página oficial)",
+          "conferencia": "assinado por «Anthropic, PBC» (Get-AuthenticodeSignature .\\claude.exe)",
+          "instalar": "a PESSOA instala pela página oficial (irm https://claude.ai/install.ps1 | iex, no PowerShell, sem administrador)",
+          "conferir": "claude --version",
+          "desinstalar": "pela página oficial",
+          "tamanho": "não medido"
+        }
+      },
+      "documentacao": [
+        {
+          "url": "https://code.claude.com/docs/en/setup",
+          "trecho": "curl -fsSL https://claude.ai/install.sh | bash",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/setup",
+          "trecho": "irm https://claude.ai/install.ps1 | iex",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/setup",
+          "trecho": "macOS 13.0+ / Windows 10 1809+ or Windows Server 2019+",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/setup",
+          "trecho": "Claude Code requires a Pro, Max, Ultra, Team, Enterprise, or Console account. The free claude.ai plan does not include Claude Code access.",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/setup",
+          "trecho": "On macOS and Linux, the native installer manages the launcher at ~/.local/bin/claude",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/setup",
+          "trecho": "Each release publishes a manifest.json containing SHA256 checksums for every platform binary. The manifest is signed with an Anthropic GPG key",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/cli-reference",
+          "trecho": "claude auth login: Sign in to your Anthropic account. Use --email to pre-fill your email address, --sso to force SSO authentication, and --console to sign in with Anthropic Console for API usage billing instead of a Claude subscription.",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/cli-reference",
+          "trecho": "claude auth status: Show authentication status as JSON. [...] Exits with code 0 if logged in, 1 if not. [...] The JSON's authMethod field is one of none, claude.ai, oauth_token, api_key, api_key_helper, or third_party.",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/authentication",
+          "trecho": "If your browser shows a login code instead of redirecting back after you sign in, paste it into the terminal at the Paste code here if prompted prompt.",
+          "visto_em": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "programa-codex",
+      "para_que": "A outra forma de a IA do sistema trabalhar pela ASSINATURA da pessoa (entrada com a conta do ChatGPT), nunca por chave de API (D88). Basta um dos dois programas: este ou o do Claude.",
+      "quem_precisa": [
+        "usar"
+      ],
+      "opcional": "basta um entre programa-claude e programa-codex; sem nenhum, a IA do sistema fica desligada e o resto funciona",
+      "versao_fixada": "a que a OpenAI entrega (não se fixa)",
+      "senha_de_administrador": false,
+      "instalacao_automatica": false,
+      "fontes": {
+        "mac": {
+          "url": "https://chatgpt.com/codex/install.sh (instalador da página oficial)",
+          "conferencia": "não achei na documentação lida soma publicada nem assinatura descrita para este instalador",
+          "instalar": "a PESSOA instala pela página oficial (curl -fsSL https://chatgpt.com/codex/install.sh | sh). A IA que instala o sistema não instala este programa",
+          "conferir": "a pessoa roda codex --version (o reconhecimento só olha se o arquivo existe, sem rodar)",
+          "desinstalar": "não achei na documentação lida",
+          "tamanho": "não medido"
+        },
+        "windows": {
+          "url": "https://chatgpt.com/codex/install.ps1 (instalador da página oficial)",
+          "conferencia": "não achei na documentação lida soma publicada nem assinatura descrita",
+          "instalar": "a PESSOA instala pela página oficial (powershell -ExecutionPolicy ByPass -c \"irm https://chatgpt.com/codex/install.ps1 | iex\", numa janela nova do PowerShell)",
+          "conferir": "codex --version",
+          "desinstalar": "não achei na documentação lida",
+          "tamanho": "não medido"
+        }
+      },
+      "documentacao": [
+        {
+          "url": "https://learn.chatgpt.com/docs/codex/cli (aberto por https://developers.openai.com/codex/cli, que leva até lá)",
+          "trecho": "curl -fsSL https://chatgpt.com/codex/install.sh | sh",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/codex/cli",
+          "trecho": "Install the Codex CLI with the standalone installer for Windows. Start these from a new PowerShell window. [...] powershell -ExecutionPolicy ByPass -c \"irm https://chatgpt.com/codex/install.ps1 | iex\"",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/auth?surface=cli",
+          "trecho": "Run codex login, then complete the browser flow. This is the default authentication path when no valid session is available.",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/auth?surface=cli",
+          "trecho": "When you sign in with an API key, Codex uses standard API pricing instead of included ChatGPT plan credits.",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/auth?surface=cli",
+          "trecho": "Run codex login status to see the active authentication method.",
+          "visto_em": "2026-11-20"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/auth?surface=cli",
+          "trecho": "Codex caches login details locally in a plaintext file at ~/.codex/auth.json or in your OS-specific credential store.",
+          "visto_em": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

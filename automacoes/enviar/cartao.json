@@ -1,0 +1,40 @@
+{
+  "identificador": "enviar",
+  "esquema": "cartao-de-automacao/1 (rascunho da casa: o esquema e os modelos de grupo do devkit ainda não existem; ver motor/LEIA.md, seção «Rotinas»)",
+  "grupos": [
+    "rotina agendada"
+  ],
+  "casa": "prospeccao",
+  "o_que_faz": "Faz a próxima ação pronta no canal (visita, convite, mensagem, resposta), uma por rodada: respeita a chave de parar tudo, a parada por aviso do canal, o horário, a pausa com variação, o limite por dia da conta, a lista de quem nunca contatar, a campanha ligada e o «ok» preso à ficha; grava recibo e registro do que saiu.",
+  "o_que_dispara": "de minuto em minuto dentro do horário de trabalho (a pausa entre ações é do motor)",
+  "tipo_de_maquina": "a máquina de cada pessoa que instalar o aplicativo (Mac ou Windows); nunca o servidor",
+  "le": [
+    "as ações pendentes com a ficha",
+    "os campos fixos (limites, horário, pausa)"
+  ],
+  "depende_de": [
+    "o motor (motor/, comando prospeccao)",
+    "o banco local da instalação (pasta de dados do usuário)"
+  ],
+  "ao_disparar": "prospeccao rotina enviar",
+  "ao_falhar": "a ação falhada fica sem recibo e conta como falha nos números; limite e verificação param o motor e chamam a pessoa",
+  "registro_de_cada_rodada": "tabela «registro» do banco local: uma linha por ação feita (envio) ou falhada (falha), com a ficha; rodada sem ação não grava linha; ver «prospeccao registro»",
+  "confere": "o que se vê (estado do banco e respostas do canal); não julga sentido",
+  "parametros": {
+    "intervalo_segundos": {
+      "padrao": 60
+    }
+  },
+  "menor_alcance_do_desligar": "esta rotina, só ela, nesta instalação",
+  "por_onde_liga_desliga": "ligar é só da pessoa, na tela (o item «rotina:enviar», e a chave de rodar sozinha com o aplicativo aberto em Regras › Rotinas); por comando, ligar é recusado e nada muda, pelos dois caminhos (prospeccao rotina ligar --nome enviar e prospeccao itens ligar --item rotina:enviar): «Ligar uma rotina é só da pessoa, na tela: por comando é recusado e nada muda (oitavo acréscimo (am), como a D55).»; por comando, a rotina se desliga (prospeccao rotina desligar --nome enviar, ou prospeccao itens desligar --item rotina:enviar; a chave de rodar sozinha, prospeccao rotina sozinha --nome enviar --ligada nao) ou se manda rodar uma vez (prospeccao rotina enviar). Desligar uma não mexe nas outras (caso C60-01); ligar por comando recusado e desligar aceito: casos C60-03 e C72-11.",
+  "padrao": "ligada no banco; NÃO instalada em agendador nenhum (a cópia que roda e o agendamento ficam para a parte 7, com o OK do operador)",
+  "rotina_agendada": {
+    "hora": "a cada minuto, dentro do horário de trabalho",
+    "fuso": "o fuso local da máquina da pessoa (o relógio do sistema operacional)",
+    "rodada_perdida": "nada se perde: a ação pendente sai na próxima rodada permitida",
+    "aviso_de_falha": "erro de rodada fica no registro; o aviso à pessoa só sai quando pede ação (item 44): verificação, limite, resposta esperando, erro da IA acima do número dela"
+  },
+  "documento": "motor/LEIA.md",
+  "fonte": "fonte.json (o comando que roda) — nesta pasta",
+  "teste": "teste.md — nesta pasta (casos C60-01, C26-03 e os casos da rotina no programa de ensaio do motor)"
+}

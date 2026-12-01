@@ -1,0 +1,15 @@
+semente A contra semente B, por tela (mesmo estado fictício)
+tela | classes internas A | B | em comum | ids internos A | B | em comum | caminhos de tags iguais? | assinatura estável igual?
+busca | 75 | 78 | 0 | 21 | 21 | 0 | False | True
+perfil | 54 | 61 | 0 | 5 | 5 | 0 | False | True
+lista | 27 | 29 | 0 | 0 | 0 | 0 | False | True
+conversa | 42 | 47 | 0 | 2 | 2 | 0 | False | True
+convites | 19 | 20 | 0 | 0 | 0 | 0 | False | True
+verificacao | 14 | 15 | 0 | 0 | 0 | 0 | False | True
+
+semente A: caixa de escrever class=_a2xn0txn id=e8pkiomx0 caminho=html/body/main/section/div/form/div
+           role=textbox aria-label=Escreva uma mensagem… contenteditable=true
+           1a mensagem class=_dxer2egw msg-s-event-listitem--other data-event-urn=urn:li:msg_message:(urn:li:fsd_profile:FICT0002,2-FICT0009-m10)
+semente B: caixa de escrever class=_v02b975 id=e7rcm1fh5 caminho=html/body/main/section/div/div/div/form/div/div/div
+           role=textbox aria-label=Escreva uma mensagem… contenteditable=true
+           1a mensagem class=_2iqolro1 msg-s-event-listitem--other data-event-urn=urn:li:msg_message:(urn:li:fsd_profile:FICT0002,2-FICT0009-m10)

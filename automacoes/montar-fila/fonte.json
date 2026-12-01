@@ -1,0 +1,8 @@
+{
+  "programa": "prospeccao",
+  "argumentos": [
+    "rotina",
+    "montar-fila"
+  ],
+  "observacao": "o programa é o do motor instalado; sem caminho fixo de máquina ou de usuário"
+}

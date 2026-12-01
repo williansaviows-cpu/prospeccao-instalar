@@ -1,0 +1,32 @@
+[package]
+name = "prospeccao-extensao-ligacao"
+version = "0.1.0"
+edition = "2021"
+description = "Ligação da extensão do Chrome com o motor (parte 4): o acesso por extensão, que cumpre a interface Acesso do motor sem mudá-lo, e a ponte da mensagem nativa do Chrome."
+publish = false
+
+[lib]
+name = "ligacao"
+path = "src/lib.rs"
+
+# A ponte: o Chrome a abre pela mensagem nativa; ela passa os pedidos do motor à extensão.
+[[bin]]
+name = "prospeccao-ponte"
+path = "src/bin/ponte.rs"
+
+# O ensaio do item 65: a mesma campanha pelo acesso de ensaio e pelo acesso por extensão.
+[[bin]]
+name = "ensaio-extensao"
+path = "src/bin/ensaio_extensao.rs"
+
+# Versões exatas; o motor entra pelo caminho, sem cópia.
+[dependencies]
+prospeccao-motor = { path = "../../motor" }
+serde_json = "=1.0.132"
+chrono = { version = "=0.4.38", default-features = false, features = ["clock", "std"] }
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+debug = 0

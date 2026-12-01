@@ -1,0 +1,137 @@
+$ python controle.py reiniciar   [saída 0]
+{
+ "ok": true
+}
+
+$ python controle.py opcoes --semente 5 --so-com-pagina-a-vista nao   [saída 0]
+{
+ "ok": true,
+ "opcoes": {
+  "semente": "5",
+  "so_com_pagina_a_vista": false
+ }
+}
+
+$ python controle.py criar-pessoa --nome Igor Exemplar --grau 2 --titulo Gerente fictício --sobre Sobre fictício --destaque Palestra fictícia --servico Consultoria --publicacao Post fictício   [saída 0]
+{
+ "ok": true,
+ "pessoa": {
+  "id": "igor-exemplar",
+  "nome": "Igor Exemplar",
+  "primeiro": "Igor",
+  "titulo": "Gerente fictício",
+  "grau": 2,
+  "sobre": "Sobre fictício",
+  "destaques": [
+   "Palestra fictícia"
+  ],
+  "servicos": [
+   "Consultoria"
+  ],
+  "publicacoes": [
+   {
+    "texto": "Post fictício",
+    "hora": "2026-11-19T13:30:22-03:00"
+   }
+  ],
+  "empresa": false,
+  "urn": "urn:li:fsd_profile:FICT0017"
+ }
+}
+
+$ python controle.py aceitar --pessoa elisa-hipotese   [saída 0]
+{
+ "ok": true,
+ "convite": {
+  "id": "convite-6",
+  "pessoa": "elisa-hipotese",
+  "nota": null,
+  "hora": "2026-11-19T13:30:22-03:00",
+  "status": "aceito",
+  "hora_aceite": "2026-11-19T13:30:22-03:00"
+ }
+}
+
+$ python controle.py responder --pessoa elisa-hipotese --texto Obrigada pelo convite!   [saída 0]
+{
+ "ok": true,
+ "mensagem": {
+  "conversa": "2-FICT0018",
+  "urn": "urn:li:msg_message:(urn:li:fsd_profile:FICT0005,2-FICT0018-m19)",
+  "de": "elisa-hipotese",
+  "texto": "Obrigada pelo convite!",
+  "hora": "2026-11-19T13:30:22-03:00"
+ }
+}
+
+$ python controle.py criar-patrocinada --remetente Marca Ficticia --texto Oferta fictícia   [saída 0]
+{
+ "ok": true,
+ "conversa": "2-FICT0021"
+}
+
+$ python controle.py limite ligar   [saída 0]
+{
+ "ok": true,
+ "avisos": {
+  "limite": true,
+  "verificacao": false
+ }
+}
+
+$ python controle.py limite desligar   [saída 0]
+{
+ "ok": true,
+ "avisos": {
+  "limite": false,
+  "verificacao": false
+ }
+}
+
+$ python controle.py verificacao ligar   [saída 0]
+{
+ "ok": true,
+ "avisos": {
+  "limite": false,
+  "verificacao": true
+ }
+}
+
+$ python controle.py verificacao desligar   [saída 0]
+{
+ "ok": true,
+ "avisos": {
+  "limite": false,
+  "verificacao": false
+ }
+}
+
+# (pela tela, antes de ler os enviados) POST /_acoes/convite {"pessoa":"igor-exemplar","nota":"Olá, Igor."} -> { "ok": true, "convite": "convite-23"}
+# (pela tela) POST /_acoes/mensagem {"pessoa":"elisa-hipotese","texto":"Obrigado por aceitar."} -> { "ok": true, "urn": "urn:li:msg_message:(urn:li:fsd_profile:FICT0000,2-FICT0018-m24)"}
+$ python controle.py enviados   [saída 0]
+{
+ "enviados": [
+  {
+   "tipo": "convite",
+   "para": "igor-exemplar",
+   "nome": "Igor Exemplar",
+   "nota": "Olá, Igor.",
+   "hora": "2026-11-19T13:30:23-03:00",
+   "convite": "convite-23"
+  },
+  {
+   "tipo": "mensagem",
+   "para": "elisa-hipotese",
+   "nome": "Elisa Hipotese",
+   "texto": "Obrigado por aceitar.",
+   "hora": "2026-11-19T13:30:23-03:00",
+   "conversa": "2-FICT0018",
+   "urn": "urn:li:msg_message:(urn:li:fsd_profile:FICT0000,2-FICT0018-m24)"
+  }
+ ]
+}
+
+$ python controle.py estado   [saída 0]
+{"pessoas": ["ana-exemplo (grau 1)", "bruno-ficticio (grau 1)", "carla-inventada (grau 2)", "daniel-modelo (grau 3)", "elisa-hipotese (grau 1)", "empresa-ficticia-patrocinadora (grau 3)", "igor-exemplar (grau 2)", "marca-ficticia (grau 3)"], "convites": [["elisa-hipotese", "aceito"], ["igor-exemplar", "pendente"]], "conversas": [["2-FICT0007", "ana-exemplo", "", ""], ["2-FICT0009", "bruno-ficticio", "", "nao_lida"], ["2-FICT0015", "empresa-ficticia-patrocinadora", "patrocinada", "nao_lida"], ["2-FICT0018", "elisa-hipotese", "", "nao_lida"], ["2-FICT0021", "marca-ficticia", "patrocinada", "nao_lida"]], "enviados": 2, "avisos": {"limite": false, "verificacao": false}, "opcoes": {"semente": "5", "so_com_pagina_a_vista": false}}
+(resumo do estado; a saída inteira traz todos os campos)
+

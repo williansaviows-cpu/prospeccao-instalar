@@ -1,0 +1,243 @@
+{
+ "pagina": "perfil",
+ "copia": "paginas/perfil.html (cópia local do gerente, fora do repositório)",
+ "lugares": [
+  {
+   "lugar": "cartão do perfil",
+   "achado": true,
+   "tag": "section",
+   "caixa": {
+    "x": 76,
+    "y": 76,
+    "l": 792,
+    "a": 2827
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "2827px",
+    "width": "792px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "foto 160",
+   "achado": true,
+   "tag": "div",
+   "caixa": {
+    "x": 100,
+    "y": 178,
+    "l": 160,
+    "a": 160
+   },
+   "estilo": {
+    "display": "grid",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "160px",
+    "width": "160px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "focus+focus-visible": {
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "folga do bloco do perfil",
+   "achado": true,
+   "tag": "div",
+   "caixa": {
+    "x": 76,
+    "y": 354,
+    "l": 792,
+    "a": 225
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "padding-top": "16px",
+    "padding-right": "24px",
+    "padding-bottom": "16px",
+    "padding-left": "24px",
+    "row-gap": "8px",
+    "column-gap": "8px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "224.5px",
+    "width": "792px",
+    "flex-direction": "column",
+    "align-items": "stretch",
+    "justify-content": "flex-start"
+   },
+   "estados": {}
+  }
+ ],
+ "indice": {
+  "cor": {
+   "rgba(0, 0, 0, 0.9)": "«cartão do perfil»",
+   "rgba(0, 0, 0, 0)": "«cartão do perfil»",
+   "rgba(0, 0, 0, 0.75)": "span em (76, 0) 181×32",
+   "rgba(255, 255, 255, 0)": "span em (76, 0) 181×32",
+   "rgba(140, 140, 140, 0.1)": "span em (76, 0) 181×32 (ao passar o mouse)",
+   "rgba(140, 140, 140, 0.2)": "span em (76, 0) 181×32 (ao clicar)",
+   "rgb(255, 255, 255)": "«folga do bloco do perfil»",
+   "rgb(10, 102, 194)": "svg em (20, 9) 34×34",
+   "rgb(203, 17, 45)": "span em (402, 4) 16×16",
+   "rgba(0, 0, 0, 0.6)": "p em (1012, 30) 14×15",
+   "rgb(128, 128, 128)": "hr em (1063, 0) 1×52",
+   "rgb(0, 65, 130)": "span em (837, 11) 196×32 (ao passar o mouse)",
+   "rgba(55, 143, 233, 0.1)": "span em (837, 11) 196×32 (ao passar o mouse)",
+   "rgba(55, 143, 233, 0.2)": "span em (837, 11) 196×32 (ao clicar)",
+   "rgba(255, 255, 255, 0.6)": "span em (1041, 11) 163×32 (ao clicar)",
+   "rgb(1, 117, 79)": "label em (100, 1235) 106×32",
+   "rgb(0, 76, 51)": "label em (100, 1235) 106×32 (ao passar o mouse)",
+   "rgba(140, 140, 140, 0.3)": "label em (214, 1235) 110×32 (ao passar o mouse)",
+   "rgba(140, 140, 140, 0.4)": "label em (214, 1235) 110×32 (ao clicar)",
+   "rgb(27, 31, 35)": "div em (101, 1473) 362×272",
+   "rgb(0, 0, 0)": "div em (101, 1473) 300×150",
+   "rgba(255, 255, 255, 0.75)": "span em (258, 1585) 48×48",
+   "rgba(255, 255, 255, 0.9)": "span em (258, 1585) 48×48 (ao passar o mouse)",
+   "rgb(195, 125, 22)": "svg em (1105, 835) 16×16"
+  },
+  "fonte": {
+   "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"": "«cartão do perfil»",
+   "Arial, Helvetica, sans-serif": "div em (101, 1473) 300×150"
+  },
+  "tamanho": {
+   "14px": "«cartão do perfil»",
+   "16px": "span em (92, 6) 149×20",
+   "13.3333px": "button em (358, 0) 80×52",
+   "12px": "span em (402, 4) 16×16",
+   "24px": "h2 em (100, 372) 248×30",
+   "20px": "p em (100, 633) 744×25",
+   "18px": "p em (100, 674) 157×23",
+   "10px": "div em (101, 1473) 300×150"
+  },
+  "peso": {
+   "400": "«cartão do perfil»",
+   "600": "span em (92, 6) 149×20"
+  },
+  "entrelinha": {
+   "17.5px": "«cartão do perfil»",
+   "20px": "span em (92, 6) 149×20",
+   "normal": "button em (358, 0) 80×52",
+   "15px": "span em (402, 4) 16×16",
+   "30px": "h2 em (100, 372) 248×30",
+   "25px": "p em (100, 633) 744×25",
+   "22.5px": "p em (100, 674) 157×23",
+   "21px": "p em (100, 1206) 110×21",
+   "20.0004px": "p em (101, 1381) 362×92",
+   "10px": "div em (101, 1473) 300×150"
+  },
+  "raio": {
+   "0px": "«cartão do perfil»",
+   "24px": "span em (76, 0) 181×32",
+   "999px": "input em (66, 9) 280×34",
+   "12px": "span em (402, 4) 16×16",
+   "8px": "section em (76, 76) 792×503",
+   "4px": "figure em (601, 372) 32×32",
+   "16px": "label em (100, 1235) 106×32"
+  },
+  "sombra": {
+   "none": "«cartão do perfil»",
+   "rgba(0, 0, 0, 0.75) 0px 0px 0px 1px inset": "span em (76, 0) 181×32",
+   "rgba(0, 0, 0, 0.9) 0px 0px 0px 2px inset": "span em (76, 0) 181×32 (ao passar o mouse)",
+   "rgba(0, 0, 0, 0.9) 0px 0px 0px 1px inset": "span em (76, 0) 181×32 (ao clicar)",
+   "rgb(10, 102, 194) 0px 0px 0px 1px inset": "span em (837, 11) 196×32",
+   "rgb(0, 65, 130) 0px 0px 0px 2px inset": "span em (837, 11) 196×32 (ao passar o mouse)",
+   "rgb(0, 65, 130) 0px 0px 0px 1px inset": "span em (837, 11) 196×32 (ao clicar)",
+   "rgba(140, 140, 140, 0.2) 0px 0px 0px 1px": "section em (76, 76) 792×503",
+   "rgb(0, 76, 51) 0px 0px 0px 1px inset": "label em (100, 1235) 106×32 (ao passar o mouse)",
+   "rgba(0, 0, 0, 0.3) 0px 0px 0px 1px inset": "label em (214, 1235) 110×32",
+   "rgba(0, 0, 0, 0.45) 0px 0px 0px 2px inset": "label em (214, 1235) 110×32 (ao passar o mouse)",
+   "rgba(0, 0, 0, 0.45) 0px 0px 0px 1px inset": "label em (214, 1235) 110×32 (ao clicar)",
+   "rgba(140, 140, 140, 0.2) 0px 0px 1px 0px, rgba(0, 0, 0, 0.3) 0px 4px 12px 0px": "span em (820, 1553) 32×32"
+  },
+  "transicao": {
+   "all": "«cartão do perfil»",
+   "box-shadow 0.216s cubic-bezier(0.34, 0, 0.21, 1)": "span em (76, 0) 181×32",
+   "background-color 0.216s cubic-bezier(0.34, 0, 0.21, 1)": "span em (1164, 0) 32×32",
+   "width 0.216s cubic-bezier(0.34, 0, 0.21, 1)": "div em (66, 9) 280×34 (com foco)",
+   "transform 0.132s cubic-bezier(0, 0, 0.21, 1)": "div em (82, 18) 16×16",
+   "color 0.216s cubic-bezier(0.34, 0, 0.21, 1)": "span em (383, 30) 30×16",
+   "transform 0.216s": "div em (0, 3) 1280×50",
+   "box-shadow 0.132s cubic-bezier(0, 0, 0.21, 1)": "div em (100, 1032) 744×80",
+   "0.216s cubic-bezier(0.34, 0, 0.21, 1)": "label em (100, 1235) 106×32",
+   "transform 0.5s": "ul em (100, 1291) 3784×555",
+   "top 0.216s cubic-bezier(0.34, 0, 0.21, 1)": "div em (892, 2494) 312×2",
+   "box-shadow 0.084s": "select em (411, 3187) 323×32",
+   "border-color 0.084s": "select em (411, 3187) 323×32"
+  },
+  "espaco": {
+   "0px": "«cartão do perfil»",
+   "normal": "«cartão do perfil»",
+   "-1px": "h2 em (31, 867) 1×1",
+   "64px": "div em (76, 0) 1128×32",
+   "76px": "div em (76, 0) 1128×32",
+   "8px": "«folga do bloco do perfil»",
+   "4px": "span em (76, 0) 181×32",
+   "16px": "«folga do bloco do perfil»",
+   "20px": "div em (20, 0) 1240×51",
+   "12px": "div em (20, 0) 330×51",
+   "2px": "div em (66, 0) 284×51",
+   "40px": "input em (66, 9) 280×34",
+   "-8px": "span em (402, 4) 16×16",
+   "24px": "«folga do bloco do perfil»",
+   "-4px": "li em (435, 1815) 16×16",
+   "56px": "div em (972, 209) 106×40",
+   "48px": "div em (964, 2224) 216×86",
+   "32px": "select em (411, 3187) 323×32"
+  },
+  "borda": {
+   "1px solid rgba(140, 140, 140, 0.2)": "div em (0, 0) 1280×52",
+   "1px solid rgba(0, 0, 0, 0.3)": "input em (66, 9) 280×34",
+   "4px solid rgb(255, 255, 255)": "figure em (100, 178) 160×160",
+   "1px solid rgba(0, 0, 0, 0.75)": "select em (411, 3187) 323×32",
+   "1px solid rgba(0, 0, 0, 0.9)": "select em (411, 3187) 323×32 (ao passar o mouse)"
+  }
+ }
+}

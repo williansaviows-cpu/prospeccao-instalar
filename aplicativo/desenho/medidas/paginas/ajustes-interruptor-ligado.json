@@ -1,0 +1,607 @@
+{
+ "pagina": "ajustes-interruptor-ligado",
+ "copia": "vigésima quarta medida: paginas-ajustes/autoplay-videos.html (cópia local do gerente, fora do repositório), aberta no navegador sem janela em 25/11/2026, janela 1280×900",
+ "lugares": [
+  {
+   "lugar": "voltar (link)",
+   "achado": true,
+   "tag": "a",
+   "caixa": {
+    "x": 442,
+    "y": 93,
+    "l": 59,
+    "a": 16
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.6)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "16px",
+    "font-weight": "600",
+    "line-height": "18.4px",
+    "border-top-color": "rgba(0, 0, 0, 0.6)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.6)",
+    "border-left-color": "rgba(0, 0, 0, 0.6)",
+    "margin-bottom": "16px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.6)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "16px",
+    "width": "59.1719px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "focus+focus-visible": {
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "1px"
+    }
+   }
+  },
+  {
+   "lugar": "ícone de voltar",
+   "achado": true,
+   "tag": "svg",
+   "caixa": {
+    "x": 442,
+    "y": 93,
+    "l": 16,
+    "a": 16
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.6)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "16px",
+    "font-weight": "600",
+    "line-height": "18.4px",
+    "border-top-color": "rgba(0, 0, 0, 0.6)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.6)",
+    "border-left-color": "rgba(0, 0, 0, 0.6)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.6)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "hidden",
+    "height": "16px",
+    "width": "16px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "focus+focus-visible": {
+     "outline-style": "auto",
+     "outline-width": "5px",
+     "outline-color": "rgb(0, 95, 204)"
+    }
+   }
+  },
+  {
+   "lugar": "rótulo de voltar",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 466,
+    "y": 93,
+    "l": 35,
+    "a": 16
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.6)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "12px",
+    "font-weight": "600",
+    "line-height": "15px",
+    "border-top-color": "rgba(0, 0, 0, 0.6)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.6)",
+    "border-left-color": "rgba(0, 0, 0, 0.6)",
+    "margin-left": "8px",
+    "transition": "all",
+    "outline-color": "rgba(0, 0, 0, 0.6)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "16px",
+    "width": "35.1719px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "cabeçalho da página do ajuste",
+   "achado": true,
+   "tag": "header",
+   "caixa": {
+    "x": 417,
+    "y": 68,
+    "l": 726,
+    "a": 77
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "relative",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "16px",
+    "font-weight": "400",
+    "line-height": "20px",
+    "border-top-width": "1px",
+    "border-top-style": "solid",
+    "border-top-color": "rgba(0, 0, 0, 0.08)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.08)",
+    "border-left-width": "1px",
+    "border-left-style": "solid",
+    "border-left-color": "rgba(0, 0, 0, 0.08)",
+    "border-right-width": "1px",
+    "border-top-left-radius": "8px",
+    "padding-top": "24px",
+    "padding-right": "24px",
+    "padding-left": "24px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "77px",
+    "width": "726px",
+    "flex-direction": "column",
+    "align-items": "start",
+    "justify-content": "space-between"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "título da página do ajuste",
+   "achado": true,
+   "tag": "h1",
+   "caixa": {
+    "x": 442,
+    "y": 125,
+    "l": 264,
+    "a": 20
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "16px",
+    "font-weight": "600",
+    "line-height": "20px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "transition": "all",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "letter-spacing": "-0.32px",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "20px",
+    "width": "263.5px",
+    "flex-direction": "row",
+    "justify-content": "flex-start"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "corpo da página do ajuste",
+   "achado": true,
+   "tag": "div",
+   "caixa": {
+    "x": 417,
+    "y": 145,
+    "l": 726,
+    "a": 111
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "16px",
+    "font-weight": "400",
+    "line-height": "24px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-width": "1px",
+    "border-bottom-style": "solid",
+    "border-bottom-color": "rgba(0, 0, 0, 0.08)",
+    "border-left-width": "1px",
+    "border-left-style": "solid",
+    "border-left-color": "rgba(0, 0, 0, 0.08)",
+    "border-right-width": "1px",
+    "border-bottom-left-radius": "8px",
+    "padding-top": "4px",
+    "padding-right": "24px",
+    "padding-bottom": "24px",
+    "padding-left": "24px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "hidden",
+    "height": "81.5px",
+    "width": "676px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "frase da página do ajuste",
+   "achado": true,
+   "tag": "p",
+   "caixa": {
+    "x": 442,
+    "y": 149,
+    "l": 676,
+    "a": 18
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "margin-bottom": "32px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "letter-spacing": "-0.15px",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "17.5px",
+    "width": "676px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "linha do interruptor",
+   "achado": true,
+   "tag": "div",
+   "caixa": {
+    "x": 442,
+    "y": 199,
+    "l": 676,
+    "a": 32
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "16px",
+    "font-weight": "400",
+    "line-height": "24px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "32px",
+    "width": "676px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "rótulo da linha do interruptor",
+   "achado": true,
+   "tag": "p",
+   "caixa": {
+    "x": 442,
+    "y": 205,
+    "l": 574,
+    "a": 20
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.6)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "16px",
+    "font-weight": "400",
+    "line-height": "20px",
+    "border-top-color": "rgba(0, 0, 0, 0.6)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.6)",
+    "border-left-color": "rgba(0, 0, 0, 0.6)",
+    "margin-top": "6px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.6)",
+    "letter-spacing": "-0.32px",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "20px",
+    "width": "574.047px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "interruptor (o conjunto)",
+   "achado": true,
+   "tag": "div",
+   "caixa": {
+    "x": 1020,
+    "y": 199,
+    "l": 98,
+    "a": 32
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "relative",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "16px",
+    "font-weight": "400",
+    "line-height": "24px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "padding-right": "48px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "min-height": "32px",
+    "height": "32px",
+    "width": "49.9531px",
+    "flex-direction": "row-reverse",
+    "align-items": "center",
+    "justify-content": "space-between"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "palavra do estado",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 1020,
+    "y": 206,
+    "l": 50,
+    "a": 18
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.6)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "12px",
+    "font-weight": "400",
+    "line-height": "18px",
+    "border-top-color": "rgba(0, 0, 0, 0.6)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.6)",
+    "border-left-color": "rgba(0, 0, 0, 0.6)",
+    "padding-right": "8px",
+    "transition": "all",
+    "outline-color": "rgba(0, 0, 0, 0.6)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "18px",
+    "width": "41.9531px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "trilho do interruptor ligado",
+   "achado": true,
+   "tag": "::before",
+   "caixa": {
+    "x": 1020,
+    "y": 199,
+    "l": 48,
+    "a": 32
+   },
+   "estilo": {
+    "display": "block",
+    "position": "absolute",
+    "background-color": "rgb(5, 118, 66)",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "16px",
+    "font-weight": "400",
+    "line-height": "24px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "border-top-left-radius": "16px",
+    "border-bottom-left-radius": "16px",
+    "transition": "0.084s cubic-bezier(0.34, 0, 0.21, 1)",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "32px",
+    "width": "48px",
+    "flex-direction": "row",
+    "left": "49.9531px",
+    "content": "\"\""
+   },
+   "estados": {
+    "focus+focus-visible": {
+     "outline-style": "auto",
+     "outline-width": "5px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "1px"
+    }
+   }
+  },
+  {
+   "lugar": "botão redondo do interruptor ligado",
+   "achado": true,
+   "tag": "::after",
+   "caixa": {
+    "x": 1020,
+    "y": 199,
+    "l": 24,
+    "a": 24
+   },
+   "estilo": {
+    "display": "block",
+    "position": "absolute",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "16px",
+    "font-weight": "400",
+    "line-height": "24px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "border-top-left-radius": "16px",
+    "border-bottom-left-radius": "16px",
+    "transition": "0.084s cubic-bezier(0.34, 0, 0.21, 1)",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "24px",
+    "width": "24px",
+    "flex-direction": "row",
+    "top": "4px",
+    "left": "69.9531px",
+    "right": "4px",
+    "bottom": "4px",
+    "content": "\"\""
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "caixa de marcar invisível do interruptor",
+   "achado": true,
+   "tag": "input",
+   "caixa": {
+    "x": 1068,
+    "y": 215,
+    "l": 48,
+    "a": 32
+   },
+   "estilo": {
+    "display": "block",
+    "position": "absolute",
+    "color": "rgb(0, 0, 0)",
+    "font-family": "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif",
+    "font-size": "16px",
+    "font-weight": "400",
+    "line-height": "18.4px",
+    "border-top-color": "rgb(0, 0, 0)",
+    "border-bottom-color": "rgb(0, 0, 0)",
+    "border-left-color": "rgb(0, 0, 0)",
+    "margin-top": "16px",
+    "margin-right": "2px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgb(0, 0, 0)",
+    "cursor": "default",
+    "opacity": "0",
+    "overflow-y": "visible",
+    "height": "32px",
+    "width": "48px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "focus+focus-visible": {
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "2px"
+    }
+   }
+  }
+ ],
+ "indice": {
+  "cor": {
+   "rgba(0, 0, 0, 0.9)": "«cabeçalho da página do ajuste»",
+   "rgba(0, 0, 0, 0)": "«voltar (link)»",
+   "rgb(255, 255, 255)": "«cabeçalho da página do ajuste»",
+   "rgb(10, 102, 194)": "a em (24, 9) 47×34",
+   "rgb(0, 65, 130)": "a em (24, 9) 47×34 (ao passar o mouse)",
+   "rgb(0, 0, 0)": "«caixa de marcar invisível do interruptor»",
+   "rgb(5, 118, 66)": "«trilho do interruptor ligado»",
+   "rgba(0, 0, 0, 0.6)": "«voltar (link)»"
+  },
+  "fonte": {
+   "-apple-system, system-ui, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Fira Sans\", Ubuntu, Oxygen, \"Oxygen Sans\", Cantarell, \"Droid Sans\", \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Lucida Grande\", Helvetica, Arial, sans-serif": "«cabeçalho da página do ajuste»"
+  },
+  "tamanho": {
+   "32px": "h2 em (0, 52) 1×1",
+   "16px": "«cabeçalho da página do ajuste»",
+   "20px": "span em (71, 26) 1×1",
+   "12px": "«rótulo de voltar»",
+   "14px": "«frase da página do ajuste»"
+  },
+  "peso": {
+   "400": "«cabeçalho da página do ajuste»",
+   "600": "«voltar (link)»"
+  },
+  "entrelinha": {
+   "40px": "h2 em (0, 52) 1×1",
+   "24px": "«corpo da página do ajuste»",
+   "18.4px": "«voltar (link)»",
+   "23px": "span em (71, 26) 1×1",
+   "25px": "p em (64, 208) 192×50",
+   "20px": "«cabeçalho da página do ajuste»",
+   "15px": "«rótulo de voltar»",
+   "17.5px": "«frase da página do ajuste»",
+   "18px": "«palavra do estado»",
+   "13.8px": "a em (472, 800) 98×15"
+  },
+  "raio": {
+   "0px": "«cabeçalho da página do ajuste»",
+   "49.9%": "img em (1232, 14) 24×24",
+   "8px": "«cabeçalho da página do ajuste»",
+   "16px": "«trilho do interruptor ligado»"
+  },
+  "sombra": {
+   "none": "«cabeçalho da página do ajuste»"
+  },
+  "transicao": {
+   "all": "«cabeçalho da página do ajuste»",
+   "0.084s cubic-bezier(0.34, 0, 0.21, 1)": "«trilho do interruptor ligado»"
+  },
+  "espaco": {
+   "0px": "«cabeçalho da página do ajuste»",
+   "normal": "«cabeçalho da página do ajuste»",
+   "24px": "«cabeçalho da página do ajuste»",
+   "8.8px": "li-icon em (24, 9) 34×34",
+   "52px": "div em (0, 52) 1256×824",
+   "12px": "div em (0, 52) 280×132",
+   "16px": "«voltar (link)»",
+   "32px": "«frase da página do ajuste»",
+   "113px": "section em (417, 68) 726×188",
+   "8px": "«rótulo de voltar»",
+   "4px": "«corpo da página do ajuste»",
+   "6px": "«rótulo da linha do interruptor»",
+   "48px": "«interruptor (o conjunto)»",
+   "2px": "«caixa de marcar invisível do interruptor»"
+  },
+  "borda": {
+   "1px solid rgba(0, 0, 0, 0.08)": "«cabeçalho da página do ajuste»"
+  }
+ }
+}

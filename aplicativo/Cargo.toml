@@ -1,0 +1,45 @@
+[package]
+name = "prospeccao-aplicativo"
+version = "0.1.0"
+edition = "2021"
+description = "Aplicativo do sistema de prospecção (parte 6): a tela, em Tauri, com o motor como biblioteca no papel de tela."
+publish = false
+default-run = "prospeccao-aplicativo"
+
+[[bin]]
+name = "prospeccao-aplicativo"
+path = "src/main.rs"
+
+# A ponte de ensaio serve a mesma tela e os mesmos pedidos por HTTP só em 127.0.0.1, para o teste que
+# percorre as telas num navegador sem janela. Só existe com a característica «ensaio».
+[[bin]]
+name = "ponte-de-ensaio"
+path = "src/bin/ponte.rs"
+required-features = ["ensaio"]
+
+# Modo local: a mesma tela num navegador, só em 127.0.0.1, com o banco de verdade e sem acesso ao canal.
+[[bin]]
+name = "servir-local"
+path = "src/bin/local.rs"
+
+[features]
+default = []
+ensaio = []
+# o que `tauri build` liga para o aplicativo de uso: a tela embutida no programa e servida pelo protocolo do próprio Tauri
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+motor = { package = "prospeccao-motor", path = "../motor" }
+# a ligação com a extensão do Chrome (o acesso de verdade), usada como está
+ligacao = { package = "prospeccao-extensao-ligacao", path = "../extensao/ligacao" }
+tauri = { version = "2", features = [] }
+# abrir a página de autorização da agenda no navegador padrão da pessoa (o jeito do Tauri de abrir endereço)
+tauri-plugin-opener = "2"
+serde_json = "=1.0.132"
+# sem a biblioteca do banco: a tela lê tudo pelas funções de leitura do motor (junção 4), nunca o banco direto
+
+[profile.dev]
+debug = 0

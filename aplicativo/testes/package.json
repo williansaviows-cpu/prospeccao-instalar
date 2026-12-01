@@ -1,0 +1,8 @@
+{
+  "name": "prospeccao-aplicativo-testes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Teste da tela: percorre cada tela num navegador sem janela e confere os estilos computados contra a tabela de origem; mede os sites de referência públicos.",
+  "dependencies": { "playwright-core": "1.65.1" }
+}

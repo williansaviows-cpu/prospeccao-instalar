@@ -1,0 +1,1509 @@
+{
+ "pagina": "minha-rede",
+ "copia": "paginas/minha-rede.html (cópia local do gerente, fora do repositório)",
+ "lugares": [
+  {
+   "lugar": "barra global",
+   "achado": true,
+   "tag": "div",
+   "caixa": {
+    "x": 0,
+    "y": 0,
+    "l": 1280,
+    "a": 52
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "52px",
+    "width": "1280px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "campo de busca global",
+   "achado": true,
+   "tag": "input",
+   "caixa": {
+    "x": 66,
+    "y": 9,
+    "l": 280,
+    "a": 34
+   },
+   "estilo": {
+    "display": "inline-block",
+    "position": "static",
+    "background-color": "rgba(255, 255, 255, 0)",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-width": "1px",
+    "border-top-style": "solid",
+    "border-top-color": "rgba(0, 0, 0, 0.3)",
+    "border-bottom-width": "1px",
+    "border-bottom-style": "solid",
+    "border-bottom-color": "rgba(0, 0, 0, 0.3)",
+    "border-left-width": "1px",
+    "border-left-style": "solid",
+    "border-left-color": "rgba(0, 0, 0, 0.3)",
+    "border-right-width": "1px",
+    "border-top-left-radius": "999px",
+    "border-bottom-left-radius": "999px",
+    "padding-top": "12px",
+    "padding-right": "16px",
+    "padding-bottom": "12px",
+    "padding-left": "40px",
+    "margin-right": "8px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "cursor": "text",
+    "opacity": "1",
+    "overflow-y": "clip",
+    "height": "34px",
+    "width": "280px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "hover": {
+     "background-color": "rgba(140, 140, 140, 0.1)"
+    },
+    "hover+active": {
+     "background-color": "rgba(140, 140, 140, 0.2)"
+    },
+    "focus+focus-visible": {
+     "background-color": "rgba(140, 140, 140, 0.1)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px",
+     "width": "283.766px"
+    }
+   }
+  },
+  {
+   "lugar": "marca da barra (34px)",
+   "achado": true,
+   "tag": "svg",
+   "caixa": {
+    "x": 20,
+    "y": 9,
+    "l": 34,
+    "a": 34
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgb(10, 102, 194)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgb(10, 102, 194)",
+    "border-bottom-color": "rgb(10, 102, 194)",
+    "border-left-color": "rgb(10, 102, 194)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgb(10, 102, 194)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "hidden",
+    "min-height": "34px",
+    "height": "34px",
+    "width": "34px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "focus+focus-visible": {
+     "outline-style": "auto",
+     "outline-width": "5px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "lista de itens da barra",
+   "achado": true,
+   "tag": "nav",
+   "caixa": {
+    "x": 350,
+    "y": 0,
+    "l": 488,
+    "a": 52
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "padding-left": "8px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "52px",
+    "width": "488px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "item da barra, parado (botão)",
+   "achado": true,
+   "tag": "button",
+   "caixa": {
+    "x": 358,
+    "y": 0,
+    "l": 80,
+    "a": 52
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "relative",
+    "background-color": "rgba(255, 255, 255, 0)",
+    "color": "rgba(0, 0, 0, 0.75)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "13.3333px",
+    "font-weight": "400",
+    "border-top-color": "rgba(0, 0, 0, 0.75)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.75)",
+    "border-left-color": "rgba(0, 0, 0, 0.75)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.75)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "52px",
+    "width": "80px",
+    "flex-direction": "column",
+    "align-items": "center",
+    "justify-content": "center"
+   },
+   "estados": {
+    "hover": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "hover+active": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "focus+focus-visible": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)"
+    }
+   }
+  },
+  {
+   "lugar": "rótulo do item da barra, parado",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 383,
+    "y": 30,
+    "l": 30,
+    "a": 16
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.75)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "12px",
+    "font-weight": "400",
+    "line-height": "15px",
+    "border-top-color": "rgba(0, 0, 0, 0.75)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.75)",
+    "border-left-color": "rgba(0, 0, 0, 0.75)",
+    "transition": "color 0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.75)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "16px",
+    "width": "29.9531px",
+    "flex-direction": "row",
+    "justify-content": "center"
+   },
+   "estados": {
+    "hover": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "hover+active": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "focus+focus-visible": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "ícone do item da barra",
+   "achado": true,
+   "tag": "svg",
+   "caixa": {
+    "x": 386,
+    "y": 6,
+    "l": 24,
+    "a": 24
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.75)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "13.3333px",
+    "font-weight": "400",
+    "border-top-color": "rgba(0, 0, 0, 0.75)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.75)",
+    "border-left-color": "rgba(0, 0, 0, 0.75)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.75)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "hidden",
+    "height": "24px",
+    "width": "24px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "hover": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "hover+active": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "focus+focus-visible": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-style": "auto",
+     "outline-width": "5px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "item da barra, escolhido",
+   "achado": true,
+   "tag": "a",
+   "caixa": {
+    "x": 438,
+    "y": 0,
+    "l": 80,
+    "a": 52
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "relative",
+    "background-color": "rgba(255, 255, 255, 0)",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "52px",
+    "width": "80px",
+    "flex-direction": "column",
+    "align-items": "center",
+    "justify-content": "center"
+   },
+   "estados": {
+    "focus+focus-visible": {
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "rótulo do item da barra, escolhido",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 446,
+    "y": 30,
+    "l": 63,
+    "a": 16
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "12px",
+    "font-weight": "400",
+    "line-height": "15px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "transition": "color 0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "16px",
+    "width": "63px",
+    "flex-direction": "row",
+    "justify-content": "center"
+   },
+   "estados": {
+    "focus+focus-visible": {
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "selo vermelho do item da barra",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 402,
+    "y": 4,
+    "l": 16,
+    "a": 16
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "absolute",
+    "background-color": "rgb(203, 17, 45)",
+    "color": "rgb(255, 255, 255)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "12px",
+    "font-weight": "600",
+    "line-height": "15px",
+    "border-top-color": "rgb(255, 255, 255)",
+    "border-bottom-color": "rgb(255, 255, 255)",
+    "border-left-color": "rgb(255, 255, 255)",
+    "border-top-left-radius": "12px",
+    "border-bottom-left-radius": "12px",
+    "padding-right": "4px",
+    "padding-left": "4px",
+    "margin-left": "-8px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "16px",
+    "width": "16px",
+    "flex-direction": "row",
+    "align-items": "center",
+    "justify-content": "center"
+   },
+   "estados": {
+    "focus+focus-visible": {
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "divisa vertical da barra",
+   "achado": true,
+   "tag": "hr",
+   "caixa": {
+    "x": 1063,
+    "y": 0,
+    "l": 1,
+    "a": 52
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgb(128, 128, 128)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgb(128, 128, 128)",
+    "border-bottom-color": "rgb(128, 128, 128)",
+    "border-left-width": "1px",
+    "border-left-style": "solid",
+    "border-left-color": "rgba(140, 140, 140, 0.2)",
+    "margin-right": "12px",
+    "margin-left": "12px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgb(128, 128, 128)",
+    "opacity": "1",
+    "overflow-y": "hidden",
+    "height": "52px",
+    "width": "1px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "item largo da barra («Para negócios»)",
+   "achado": true,
+   "tag": "button",
+   "caixa": {
+    "x": 1076,
+    "y": 0,
+    "l": 96,
+    "a": 52
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "relative",
+    "background-color": "rgba(255, 255, 255, 0)",
+    "color": "rgba(0, 0, 0, 0.75)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "13.3333px",
+    "font-weight": "400",
+    "border-top-color": "rgba(0, 0, 0, 0.75)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.75)",
+    "border-left-color": "rgba(0, 0, 0, 0.75)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.75)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "52px",
+    "width": "95.8906px",
+    "flex-direction": "column",
+    "align-items": "center",
+    "justify-content": "center"
+   },
+   "estados": {
+    "hover": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "hover+active": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "focus+focus-visible": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)"
+    }
+   }
+  },
+  {
+   "lugar": "cartão da coluna de gerenciar",
+   "achado": true,
+   "tag": "section",
+   "caixa": {
+    "x": 76,
+    "y": 76,
+    "l": 312,
+    "a": 389
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "border-top-left-radius": "8px",
+    "border-bottom-left-radius": "8px",
+    "box-shadow": "rgba(140, 140, 140, 0.2) 0px 0px 0px 1px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "hidden",
+    "height": "389px",
+    "width": "312px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "título do cartão de gerenciar",
+   "achado": true,
+   "tag": "p",
+   "caixa": {
+    "x": 76,
+    "y": 76,
+    "l": 312,
+    "a": 52
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "16px",
+    "font-weight": "600",
+    "line-height": "20px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "padding-top": "16px",
+    "padding-right": "24px",
+    "padding-bottom": "16px",
+    "padding-left": "24px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "52px",
+    "width": "312px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "item da coluna de gerenciar",
+   "achado": true,
+   "tag": "a",
+   "caixa": {
+    "x": 76,
+    "y": 129,
+    "l": 312,
+    "a": 48
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "relative",
+    "background-color": "rgba(255, 255, 255, 0)",
+    "color": "rgba(0, 0, 0, 0.6)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.6)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.6)",
+    "border-left-color": "rgba(0, 0, 0, 0.6)",
+    "padding-top": "12px",
+    "padding-right": "16px",
+    "padding-bottom": "12px",
+    "padding-left": "16px",
+    "row-gap": "8px",
+    "column-gap": "8px",
+    "transition": "background-color 0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.6)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "min-height": "48px",
+    "height": "48px",
+    "width": "312px",
+    "flex-direction": "row",
+    "align-items": "center",
+    "justify-content": "flex-start"
+   },
+   "estados": {
+    "hover": {
+     "background-color": "rgba(140, 140, 140, 0.1)"
+    },
+    "hover+active": {
+     "background-color": "rgba(140, 140, 140, 0.2)",
+     "box-shadow": "rgba(255, 255, 255, 0) 0px -4px 0px 0px inset"
+    },
+    "focus+focus-visible": {
+     "background-color": "rgba(140, 140, 140, 0.1)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "rótulo do item de gerenciar",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 124,
+    "y": 143,
+    "l": 75,
+    "a": 20
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.6)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "16px",
+    "font-weight": "600",
+    "line-height": "20px",
+    "border-top-color": "rgba(0, 0, 0, 0.6)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.6)",
+    "border-left-color": "rgba(0, 0, 0, 0.6)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.6)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "20px",
+    "width": "74.5px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "focus+focus-visible": {
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "número do item de gerenciar",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 329,
+    "y": 144,
+    "l": 43,
+    "a": 18
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.6)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.6)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.6)",
+    "border-left-color": "rgba(0, 0, 0, 0.6)",
+    "margin-left": "122.75px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.6)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "17.5px",
+    "width": "42.75px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "hover": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "hover+active": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "focus+focus-visible": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "cartão das abas",
+   "achado": true,
+   "tag": "section",
+   "caixa": {
+    "x": 412,
+    "y": 76,
+    "l": 792,
+    "a": 1240
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "1240px",
+    "width": "792px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "aba escolhida",
+   "achado": true,
+   "tag": "a",
+   "caixa": {
+    "x": 436,
+    "y": 76,
+    "l": 154,
+    "a": 48
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "relative",
+    "background-color": "rgba(255, 255, 255, 0)",
+    "color": "rgb(1, 117, 79)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgb(1, 117, 79)",
+    "border-bottom-color": "rgb(1, 117, 79)",
+    "border-left-color": "rgb(1, 117, 79)",
+    "padding-top": "12px",
+    "padding-right": "16px",
+    "padding-bottom": "12px",
+    "padding-left": "16px",
+    "row-gap": "8px",
+    "column-gap": "8px",
+    "transition": "background-color 0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+    "outline-width": "3px",
+    "outline-color": "rgb(1, 117, 79)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "min-height": "48px",
+    "height": "48px",
+    "width": "153.766px",
+    "flex-direction": "row",
+    "align-items": "center",
+    "justify-content": "center"
+   },
+   "estados": {
+    "hover": {
+     "background-color": "rgba(140, 140, 140, 0.1)",
+     "color": "rgb(0, 76, 51)",
+     "border-top-color": "rgb(0, 76, 51)",
+     "border-bottom-color": "rgb(0, 76, 51)",
+     "border-left-color": "rgb(0, 76, 51)",
+     "outline-color": "rgb(0, 76, 51)"
+    },
+    "hover+active": {
+     "background-color": "rgba(140, 140, 140, 0.2)",
+     "color": "rgb(1, 55, 38)",
+     "border-top-color": "rgb(1, 55, 38)",
+     "border-bottom-color": "rgb(1, 55, 38)",
+     "border-left-color": "rgb(1, 55, 38)",
+     "box-shadow": "rgba(255, 255, 255, 0) 0px -4px 0px 0px inset",
+     "outline-color": "rgb(1, 55, 38)"
+    },
+    "focus+focus-visible": {
+     "background-color": "rgba(140, 140, 140, 0.1)",
+     "color": "rgb(0, 76, 51)",
+     "border-top-color": "rgb(0, 76, 51)",
+     "border-bottom-color": "rgb(0, 76, 51)",
+     "border-left-color": "rgb(0, 76, 51)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "rótulo da aba escolhida",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 452,
+    "y": 90,
+    "l": 122,
+    "a": 20
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "color": "rgb(1, 117, 79)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "16px",
+    "font-weight": "600",
+    "line-height": "20px",
+    "border-top-color": "rgb(1, 117, 79)",
+    "border-bottom-color": "rgb(1, 117, 79)",
+    "border-left-color": "rgb(1, 117, 79)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgb(1, 117, 79)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "20px",
+    "width": "121.766px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "hover": {
+     "color": "rgb(0, 76, 51)",
+     "border-top-color": "rgb(0, 76, 51)",
+     "border-bottom-color": "rgb(0, 76, 51)",
+     "border-left-color": "rgb(0, 76, 51)",
+     "outline-color": "rgb(0, 76, 51)"
+    },
+    "hover+active": {
+     "color": "rgb(1, 55, 38)",
+     "border-top-color": "rgb(1, 55, 38)",
+     "border-bottom-color": "rgb(1, 55, 38)",
+     "border-left-color": "rgb(1, 55, 38)",
+     "outline-color": "rgb(1, 55, 38)"
+    },
+    "focus+focus-visible": {
+     "color": "rgb(0, 76, 51)",
+     "border-top-color": "rgb(0, 76, 51)",
+     "border-bottom-color": "rgb(0, 76, 51)",
+     "border-left-color": "rgb(0, 76, 51)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "aba",
+   "achado": true,
+   "tag": "a",
+   "caixa": {
+    "x": 590,
+    "y": 76,
+    "l": 157,
+    "a": 48
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "relative",
+    "background-color": "rgba(255, 255, 255, 0)",
+    "color": "rgba(0, 0, 0, 0.75)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.75)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.75)",
+    "border-left-color": "rgba(0, 0, 0, 0.75)",
+    "padding-top": "12px",
+    "padding-right": "16px",
+    "padding-bottom": "12px",
+    "padding-left": "16px",
+    "row-gap": "8px",
+    "column-gap": "8px",
+    "transition": "background-color 0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.75)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "min-height": "48px",
+    "height": "48px",
+    "width": "157.359px",
+    "flex-direction": "row",
+    "align-items": "center",
+    "justify-content": "center"
+   },
+   "estados": {
+    "hover": {
+     "background-color": "rgba(140, 140, 140, 0.1)",
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "hover+active": {
+     "background-color": "rgba(140, 140, 140, 0.2)",
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "box-shadow": "rgba(255, 255, 255, 0) 0px -4px 0px 0px inset",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "focus+focus-visible": {
+     "background-color": "rgba(140, 140, 140, 0.1)",
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "rótulo da aba",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 606,
+    "y": 90,
+    "l": 125,
+    "a": 20
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.75)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "16px",
+    "font-weight": "600",
+    "line-height": "20px",
+    "border-top-color": "rgba(0, 0, 0, 0.75)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.75)",
+    "border-left-color": "rgba(0, 0, 0, 0.75)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.75)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "20px",
+    "width": "125.359px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "hover": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "hover+active": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "focus+focus-visible": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "cartão da lista de convites",
+   "achado": true,
+   "tag": "section",
+   "caixa": {
+    "x": 412,
+    "y": 140,
+    "l": 792,
+    "a": 379
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "border-top-left-radius": "8px",
+    "border-bottom-left-radius": "8px",
+    "box-shadow": "rgba(140, 140, 140, 0.2) 0px 0px 0px 1px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "hidden",
+    "height": "379px",
+    "width": "792px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "cabeça da lista de convites",
+   "achado": true,
+   "tag": "div",
+   "caixa": {
+    "x": 412,
+    "y": 140,
+    "l": 792,
+    "a": 64
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "padding-top": "8px",
+    "padding-right": "12px",
+    "padding-bottom": "8px",
+    "padding-left": "12px",
+    "row-gap": "8px",
+    "column-gap": "8px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "64px",
+    "width": "792px",
+    "flex-direction": "row",
+    "align-items": "center",
+    "justify-content": "flex-start"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "título da cabeça da lista (16px)",
+   "achado": true,
+   "tag": "h2",
+   "caixa": {
+    "x": 424,
+    "y": 162,
+    "l": 671,
+    "a": 20
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "16px",
+    "font-weight": "400",
+    "line-height": "20px",
+    "border-top-color": "rgba(0, 0, 0, 0.9)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+    "border-left-color": "rgba(0, 0, 0, 0.9)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "20px",
+    "width": "671.406px",
+    "flex-direction": "row"
+   },
+   "estados": {}
+  },
+  {
+   "lugar": "botão «Exibir tudo»",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 1103,
+    "y": 156,
+    "l": 89,
+    "a": 32
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "background-color": "rgba(255, 255, 255, 0)",
+    "color": "rgba(0, 0, 0, 0.75)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.75)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.75)",
+    "border-left-color": "rgba(0, 0, 0, 0.75)",
+    "border-top-left-radius": "4px",
+    "border-bottom-left-radius": "4px",
+    "padding-top": "4px",
+    "padding-right": "8px",
+    "padding-bottom": "4px",
+    "padding-left": "8px",
+    "row-gap": "4px",
+    "column-gap": "4px",
+    "transition": "background-color 0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.75)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "min-height": "32px",
+    "height": "32px",
+    "width": "88.5938px",
+    "flex-direction": "row",
+    "align-items": "center",
+    "justify-content": "center"
+   },
+   "estados": {
+    "hover": {
+     "background-color": "rgba(140, 140, 140, 0.1)",
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "hover+active": {
+     "background-color": "rgba(140, 140, 140, 0.2)",
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "focus+focus-visible": {
+     "background-color": "rgba(140, 140, 140, 0.2)",
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "rótulo do botão «Exibir tudo»",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 1111,
+    "y": 163,
+    "l": 73,
+    "a": 18
+   },
+   "estilo": {
+    "display": "block",
+    "position": "static",
+    "color": "rgba(0, 0, 0, 0.75)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "600",
+    "line-height": "17.5px",
+    "border-top-color": "rgba(0, 0, 0, 0.75)",
+    "border-bottom-color": "rgba(0, 0, 0, 0.75)",
+    "border-left-color": "rgba(0, 0, 0, 0.75)",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.75)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "height": "17.5px",
+    "width": "72.5938px",
+    "flex-direction": "row"
+   },
+   "estados": {
+    "hover": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "hover+active": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-color": "rgba(0, 0, 0, 0.9)"
+    },
+    "focus+focus-visible": {
+     "color": "rgba(0, 0, 0, 0.9)",
+     "border-top-color": "rgba(0, 0, 0, 0.9)",
+     "border-bottom-color": "rgba(0, 0, 0, 0.9)",
+     "border-left-color": "rgba(0, 0, 0, 0.9)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  },
+  {
+   "lugar": "botão contorno «Resolver agora»",
+   "achado": true,
+   "tag": "span",
+   "caixa": {
+    "x": 721,
+    "y": 595,
+    "l": 124,
+    "a": 32
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "background-color": "rgba(255, 255, 255, 0)",
+    "color": "rgb(10, 102, 194)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-color": "rgb(10, 102, 194)",
+    "border-bottom-color": "rgb(10, 102, 194)",
+    "border-left-color": "rgb(10, 102, 194)",
+    "border-top-left-radius": "24px",
+    "border-bottom-left-radius": "24px",
+    "box-shadow": "rgb(10, 102, 194) 0px 0px 0px 1px inset",
+    "padding-top": "4px",
+    "padding-right": "12px",
+    "padding-bottom": "4px",
+    "padding-left": "12px",
+    "row-gap": "4px",
+    "column-gap": "4px",
+    "transition": "box-shadow 0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+    "outline-width": "3px",
+    "outline-color": "rgb(10, 102, 194)",
+    "cursor": "pointer",
+    "opacity": "1",
+    "overflow-y": "visible",
+    "min-height": "32px",
+    "height": "32px",
+    "width": "124.484px",
+    "flex-direction": "row",
+    "align-items": "center",
+    "justify-content": "center"
+   },
+   "estados": {
+    "hover": {
+     "background-color": "rgba(55, 143, 233, 0.1)",
+     "color": "rgb(0, 65, 130)",
+     "border-top-color": "rgb(0, 65, 130)",
+     "border-bottom-color": "rgb(0, 65, 130)",
+     "border-left-color": "rgb(0, 65, 130)",
+     "box-shadow": "rgb(0, 65, 130) 0px 0px 0px 2px inset",
+     "outline-color": "rgb(0, 65, 130)"
+    },
+    "hover+active": {
+     "background-color": "rgba(55, 143, 233, 0.2)",
+     "color": "rgb(0, 65, 130)",
+     "border-top-color": "rgb(0, 65, 130)",
+     "border-bottom-color": "rgb(0, 65, 130)",
+     "border-left-color": "rgb(0, 65, 130)",
+     "box-shadow": "rgb(0, 65, 130) 0px 0px 0px 1px inset",
+     "outline-color": "rgb(0, 65, 130)"
+    },
+    "focus+focus-visible": {
+     "background-color": "rgba(55, 143, 233, 0.2)",
+     "color": "rgb(0, 65, 130)",
+     "border-top-color": "rgb(0, 65, 130)",
+     "border-bottom-color": "rgb(0, 65, 130)",
+     "border-left-color": "rgb(0, 65, 130)",
+     "outline-style": "auto",
+     "outline-width": "1px",
+     "outline-color": "rgb(0, 95, 204)",
+     "outline-offset": "-1px"
+    }
+   }
+  }
+ ],
+ "indice": {
+  "cor": {
+   "rgba(0, 0, 0, 0.9)": "«barra global»",
+   "rgba(0, 0, 0, 0)": "«barra global»",
+   "rgba(0, 0, 0, 0.75)": "«item da barra, parado (botão)»",
+   "rgba(255, 255, 255, 0)": "«campo de busca global»",
+   "rgba(140, 140, 140, 0.1)": "«campo de busca global» (ao passar o mouse)",
+   "rgba(140, 140, 140, 0.2)": "«campo de busca global» (ao clicar)",
+   "rgb(255, 255, 255)": "«selo vermelho do item da barra»",
+   "rgb(10, 102, 194)": "«marca da barra (34px)»",
+   "rgb(203, 17, 45)": "«selo vermelho do item da barra»",
+   "rgba(0, 0, 0, 0.6)": "«item da coluna de gerenciar»",
+   "rgb(128, 128, 128)": "«divisa vertical da barra»",
+   "rgb(1, 117, 79)": "«aba escolhida»",
+   "rgb(0, 76, 51)": "«aba escolhida» (ao passar o mouse)",
+   "rgb(1, 55, 38)": "«aba escolhida» (ao clicar)",
+   "rgb(97, 108, 32)": "svg em (476, 269) 24×24",
+   "rgb(216, 233, 207)": "svg em (476, 269) 24×24",
+   "rgb(0, 65, 130)": "«botão contorno «Resolver agora»» (ao passar o mouse)",
+   "rgba(55, 143, 233, 0.1)": "«botão contorno «Resolver agora»» (ao passar o mouse)",
+   "rgba(55, 143, 233, 0.2)": "«botão contorno «Resolver agora»» (ao clicar)",
+   "rgba(255, 255, 255, 0.6)": "span em (567, 739) 32×32 (ao clicar)"
+  },
+  "fonte": {
+   "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"": "«barra global»"
+  },
+  "tamanho": {
+   "14px": "«barra global»",
+   "16px": "«título do cartão de gerenciar»",
+   "13.3333px": "«item da barra, parado (botão)»",
+   "12px": "«selo vermelho do item da barra»"
+  },
+  "peso": {
+   "400": "«barra global»",
+   "600": "«selo vermelho do item da barra»"
+  },
+  "entrelinha": {
+   "17.5px": "«barra global»",
+   "20px": "«título do cartão de gerenciar»",
+   "normal": "«item da barra, parado (botão)»",
+   "15px": "«selo vermelho do item da barra»"
+  },
+  "raio": {
+   "0px": "«barra global»",
+   "24px": "«botão contorno «Resolver agora»»",
+   "999px": "«campo de busca global»",
+   "12px": "«selo vermelho do item da barra»",
+   "8px": "«cartão da coluna de gerenciar»",
+   "4px": "«botão «Exibir tudo»»"
+  },
+  "sombra": {
+   "none": "«barra global»",
+   "rgba(0, 0, 0, 0.75) 0px 0px 0px 1px inset": "span em (76, 0) 181×32",
+   "rgba(0, 0, 0, 0.9) 0px 0px 0px 2px inset": "span em (76, 0) 181×32 (ao passar o mouse)",
+   "rgba(0, 0, 0, 0.9) 0px 0px 0px 1px inset": "span em (76, 0) 181×32 (ao clicar)",
+   "rgba(140, 140, 140, 0.2) 0px 0px 0px 1px": "«cartão da coluna de gerenciar»",
+   "rgba(255, 255, 255, 0) 0px -4px 0px 0px inset": "«item da coluna de gerenciar» (ao clicar)",
+   "rgb(10, 102, 194) 0px 0px 0px 1px inset": "«botão contorno «Resolver agora»»",
+   "rgb(0, 65, 130) 0px 0px 0px 2px inset": "«botão contorno «Resolver agora»» (ao passar o mouse)",
+   "rgb(0, 65, 130) 0px 0px 0px 1px inset": "«botão contorno «Resolver agora»» (ao clicar)"
+  },
+  "transicao": {
+   "all": "«barra global»",
+   "box-shadow 0.216s cubic-bezier(0.34, 0, 0.21, 1)": "«botão contorno «Resolver agora»»",
+   "background-color 0.216s cubic-bezier(0.34, 0, 0.21, 1)": "«item da coluna de gerenciar»",
+   "width 0.216s cubic-bezier(0.34, 0, 0.21, 1)": "div em (66, 9) 280×34 (com foco)",
+   "transform 0.132s cubic-bezier(0, 0, 0.21, 1)": "div em (82, 18) 16×16",
+   "color 0.216s cubic-bezier(0.34, 0, 0.21, 1)": "«rótulo do item da barra, parado»",
+   "box-shadow 0.132s cubic-bezier(0, 0, 0.21, 1)": "div em (424, 731) 183×278"
+  },
+  "espaco": {
+   "0px": "«barra global»",
+   "normal": "«barra global»",
+   "-1px": "h2 em (31, 867) 1×1",
+   "64px": "div em (76, 0) 1128×72",
+   "76px": "div em (76, 0) 1128×72",
+   "8px": "«campo de busca global»",
+   "4px": "«selo vermelho do item da barra»",
+   "16px": "«campo de busca global»",
+   "20px": "div em (20, 0) 1240×51",
+   "12px": "«campo de busca global»",
+   "2px": "div em (66, 0) 284×51",
+   "40px": "«campo de busca global»",
+   "-8px": "«selo vermelho do item da barra»",
+   "24px": "«título do cartão de gerenciar»",
+   "122.75px": "«número do item de gerenciar»",
+   "162.625px": "span em (355, 288) 17×18",
+   "146.562px": "span em (338, 336) 34×18",
+   "128.109px": "span em (351, 384) 21×18"
+  },
+  "borda": {
+   "1px solid rgba(140, 140, 140, 0.2)": "«divisa vertical da barra»",
+   "1px solid rgba(0, 0, 0, 0.3)": "«campo de busca global»",
+   "2px solid rgb(255, 255, 255)": "svg em (476, 269) 24×24"
+  }
+ }
+}

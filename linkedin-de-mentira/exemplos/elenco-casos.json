@@ -1,0 +1,19 @@
+{
+ "_nota": "Elenco fictício dos casos de aceitação (casos/LEIA.md, «Pessoas fictícias usadas»). Os NOMES vêm de lá; graus, títulos, convite pendente e conversas são SUPOSTOS aqui (o LEIA não os diz): o ensaio de cada caso ajusta pelo controle. Carregar: python controle.py elenco --arquivo exemplos/elenco-casos.json",
+ "pessoas": [
+  {"nome": "Ana Fictícia", "grau": 2, "titulo": "Diretora na Empresa Modelo Ltda"},
+  {"nome": "Bruno Exemplo", "grau": 2, "titulo": "Gerente na Empresa Modelo Ltda"},
+  {"nome": "Carla Modelo", "grau": 1, "titulo": "Sócia na Empresa Modelo Ltda"},
+  {"nome": "Davi Teste", "grau": 3, "titulo": "Analista na Empresa Modelo Ltda"},
+  {"nome": "Elisa Amostra", "grau": 2, "titulo": "Coordenadora na Empresa Modelo Ltda", "convite_pendente": true},
+  {"nome": "Fábio Avulso", "grau": 1, "titulo": "Consultor independente"},
+  {"nome": "Gabriel Solto", "grau": 2, "titulo": "Engenheiro"}
+ ],
+ "conversas": [
+  {"pessoa": "carla-modelo", "de": "eu", "texto": "Olá, Carla. Obrigado por aceitar o convite."},
+  {"pessoa": "fabio-avulso", "de": "fabio-avulso", "texto": "Olá! Vi seu perfil.", "nao_lida": true}
+ ],
+ "patrocinadas": [
+  {"remetente": "Marca Anunciante", "texto": "Conheça a nossa oferta fictícia."}
+ ]
+}

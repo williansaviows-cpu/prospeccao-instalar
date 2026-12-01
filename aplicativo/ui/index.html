@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prospecção</title>
+<link rel="stylesheet" href="regras.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <div class="marca" id="marca" title="Prospecção"></div>
+  <div class="busca" id="busca" role="search">
+    <span id="lupa"></span>
+    <input type="search" data-componente="campo-de-busca" placeholder="Pesquisar" aria-label="Pesquisar contato, campanha ou conversa">
+  </div>
+  <nav class="menu" id="menu" aria-label="Áreas"></nav>
+  <div class="divisa-topo" role="presentation"></div>
+  <div id="chave-parar"></div>
+</header>
+<main id="tela" aria-live="polite"></main>
+<script type="module">
+  import { ICONES } from './icones.js';
+  const pôr = (id, nome) => { const i = ICONES[nome]; const el = document.getElementById(id); if (!i || !el) return;
+    el.outerHTML = `<svg viewBox="${i.viewBox}" fill="${i.fill || 'currentColor'}" aria-hidden="true">${i.corpo}</svg>`; };
+  pôr('lupa', 'magnifying-glass-outline-small');
+  const m = document.getElementById('marca'); const i = ICONES['sales-navigator-medium'];
+  if (i) m.innerHTML = `<svg viewBox="${i.viewBox}" fill="${i.fill || 'currentColor'}" aria-hidden="true">${i.corpo}</svg>`;
+</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

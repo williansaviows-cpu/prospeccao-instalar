@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Prospeccao - acesso ao LinkedIn",
+  "version": "0.17.7",
+  "description": "Le e envia no LinkedIn so o que o motor de prospeccao local pede. Nao le cookie, senha nem a rede.",
+  "minimum_chrome_version": "120",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAha6MPfFfK5Y/gy2uQORF91YBypYG5gNuX3YpgBuDICQEpHijH4xX/jPZ5v+Sxfopf87ndotlQoFHK2jsahybUaEBewPBa+lPJD4hXvgAbh06pDetz9aXf0lalS/GSyKAKyn7Akk9mQmAL5Y5fWYGyqHA1yx7fq8zUC8Vv1S1PRjFJcMyb1O401xSkX4lkSYHZpVX+7gmHF6aEl5uJ3QrXHDQhi/lPuifdvDkEx8xlvCaoSxjjrMKAtpzvuRO98jUDEGMicNMq/XFg9uQCm5cr/416k/JtyE9plcf5aZAo8QmJzJKHFWKal8uxqjwRaDqQd8OnW9yn/seiaHnjiIORQIDAQAB",
+  "permissions": ["nativeMessaging", "storage", "alarms"],
+  "host_permissions": ["https://www.linkedin.com/*", "http://127.0.0.1/*"],
+  "background": { "service_worker": "sw.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/*", "http://127.0.0.1/*"],
+      "js": ["pagina.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

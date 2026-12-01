@@ -1,0 +1,126 @@
+{
+ "pagina": "ajustes-lista-b",
+ "copia": "vigésima quarta medida: paginas-ajustes/privacy.html (cópia local do gerente, fora do repositório), aberta no navegador sem janela em 25/11/2026, janela 1280×900",
+ "lugares": [
+  {
+   "lugar": "cartão do grupo de ajustes",
+   "achado": true,
+   "tag": "div",
+   "caixa": {
+    "x": 400,
+    "y": 68,
+    "l": 720,
+    "a": 380
+   },
+   "estilo": {
+    "display": "flex",
+    "position": "static",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgba(0, 0, 0, 0.9)",
+    "font-family": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+    "font-size": "14px",
+    "font-weight": "400",
+    "line-height": "17.5px",
+    "border-top-width": "1px",
+    "border-top-style": "solid",
+    "border-top-color": "rgba(140, 140, 140, 0.2)",
+    "border-bottom-width": "1px",
+    "border-bottom-style": "solid",
+    "border-bottom-color": "rgba(140, 140, 140, 0.2)",
+    "border-left-width": "1px",
+    "border-left-style": "solid",
+    "border-left-color": "rgba(140, 140, 140, 0.2)",
+    "border-right-width": "1px",
+    "border-top-left-radius": "8px",
+    "border-bottom-left-radius": "8px",
+    "padding-top": "20px",
+    "padding-bottom": "8px",
+    "transition": "all",
+    "outline-width": "3px",
+    "outline-color": "rgba(0, 0, 0, 0.9)",
+    "opacity": "1",
+    "overflow-y": "hidden",
+    "height": "380px",
+    "width": "720px",
+    "flex-direction": "column",
+    "align-items": "stretch",
+    "justify-content": "flex-start"
+   },
+   "estados": {}
+  }
+ ],
+ "indice": {
+  "cor": {
+   "rgba(0, 0, 0, 0.9)": "«cartão do grupo de ajustes»",
+   "rgba(0, 0, 0, 0)": "div em (0, 0) 1280×900",
+   "rgba(0, 0, 0, 0.75)": "span em (76, 0) 255×32",
+   "rgba(255, 255, 255, 0)": "span em (76, 0) 255×32",
+   "rgba(140, 140, 140, 0.1)": "span em (76, 0) 255×32 (ao passar o mouse)",
+   "rgba(140, 140, 140, 0.2)": "span em (76, 0) 255×32 (ao clicar)",
+   "rgb(255, 255, 255)": "«cartão do grupo de ajustes»",
+   "rgb(1, 117, 79)": "a em (0, 352) 240×64",
+   "rgb(0, 76, 51)": "::after em (0, 352) 4×64 (ao passar o mouse)",
+   "rgb(1, 55, 38)": "::after em (0, 352) 4×64 (ao clicar)",
+   "rgb(10, 102, 194)": "svg em (24, 9) 34×34",
+   "rgb(244, 242, 238)": "div em (256, 52) 1008×1576",
+   "rgb(128, 128, 128)": "hr em (401, 174) 718×1",
+   "rgba(0, 0, 0, 0.6)": "div em (1021, 350) 54×20"
+  },
+  "fonte": {
+   "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"": "«cartão do grupo de ajustes»"
+  },
+  "tamanho": {
+   "14px": "«cartão do grupo de ajustes»",
+   "16px": "span em (92, 6) 223×20",
+   "30px": "p em (76, 69) 140×75",
+   "20px": "p em (401, 89) 718×33",
+   "12px": "p em (327, 1652) 94×15"
+  },
+  "peso": {
+   "400": "«cartão do grupo de ajustes»",
+   "600": "span em (92, 6) 223×20"
+  },
+  "entrelinha": {
+   "17.5px": "«cartão do grupo de ajustes»",
+   "20px": "span em (92, 6) 223×20",
+   "37.5px": "p em (76, 69) 140×75",
+   "25px": "p em (401, 89) 718×33",
+   "15px": "p em (327, 1652) 94×15"
+  },
+  "raio": {
+   "0px": "div em (0, 0) 1280×900",
+   "24px": "span em (76, 0) 255×32",
+   "999px": "figure em (24, 69) 40×40",
+   "8px": "«cartão do grupo de ajustes»"
+  },
+  "sombra": {
+   "none": "«cartão do grupo de ajustes»",
+   "rgba(0, 0, 0, 0.75) 0px 0px 0px 1px inset": "span em (76, 0) 255×32",
+   "rgba(0, 0, 0, 0.9) 0px 0px 0px 2px inset": "span em (76, 0) 255×32 (ao passar o mouse)",
+   "rgba(0, 0, 0, 0.9) 0px 0px 0px 1px inset": "span em (76, 0) 255×32 (ao clicar)",
+   "rgba(255, 255, 255, 0) 0px -4px 0px 0px inset": "a em (0, 160) 240×64 (ao clicar)"
+  },
+  "transicao": {
+   "all": "«cartão do grupo de ajustes»",
+   "box-shadow 0.216s cubic-bezier(0.34, 0, 0.21, 1)": "span em (76, 0) 255×32",
+   "background-color 0.216s cubic-bezier(0.34, 0, 0.21, 1)": "span em (1164, 0) 32×32"
+  },
+  "espaco": {
+   "0px": "«cartão do grupo de ajustes»",
+   "normal": "div em (0, 0) 1280×900",
+   "-1px": "h2 em (31, 867) 1×1",
+   "64px": "div em (76, 0) 1128×32",
+   "76px": "div em (76, 0) 1128×32",
+   "8px": "«cartão do grupo de ajustes»",
+   "4px": "span em (76, 0) 255×32",
+   "16px": "span em (76, 0) 255×32",
+   "1px": "div em (0, 52) 240×848",
+   "24px": "div em (0, 53) 240×107",
+   "12px": "div em (0, 53) 240×107",
+   "20px": "«cartão do grupo de ajustes»"
+  },
+  "borda": {
+   "1px solid rgba(140, 140, 140, 0.2)": "«cartão do grupo de ajustes»"
+  }
+ }
+}

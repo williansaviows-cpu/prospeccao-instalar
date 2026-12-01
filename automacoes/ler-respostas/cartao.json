@@ -1,0 +1,40 @@
+{
+  "identificador": "ler-respostas",
+  "esquema": "cartao-de-automacao/1 (rascunho da casa: o esquema e os modelos de grupo do devkit ainda não existem; ver motor/LEIA.md, seção «Rotinas»)",
+  "grupos": [
+    "rotina agendada"
+  ],
+  "casa": "prospeccao",
+  "o_que_faz": "Cada chamada faz no máximo uma ação no canal, depois da pausa: abre a próxima conversa com novidade, ou lê a página de convites pendentes (aceites), ou lê a lista de conversas; pelo comando, cada chamada é um passo. Rodando sozinha, com o aplicativo aberto, quando a leitura da lista mostra conversa com novidade, a mesma rodada continua e abre essas conversas, uma por vez, cada uma depois da pausa entre ações; a chave de parar tudo, o acesso desligado, fora do horário e a parada pedida pelo LinkedIn acabam a rodada; quando a pausa é maior que o intervalo das rotinas, a abertura cai na rodada seguinte. Novidade é o trecho e a hora do item diferentes do último estado guardado, lida ou não; ler a lista não abre conversa nem muda lida ou não lida. Abre só a conversa de campanha com novidade (ou a de fora, com a sugestão fora de campanha ligada), confere pelo perfil de quem ela é e nunca pelo nome; conversa patrocinada é deixada de lado. No modo com aprovação, para a sequência e devolve a conversa à pessoa, com sugestão; no modo direto, a IA responde com as travas. Leitura que falha fica registrada com o motivo e não vira «ninguém respondeu».",
+  "o_que_dispara": "no intervalo das rotinas, que a pessoa escolhe na tela (padrão em «parametros»), dentro do horário de trabalho; mudar o intervalo vale a partir da rodada seguinte; quando a leitura da lista mostra conversa com novidade, a mesma rodada continua quando a pausa entre ações acaba",
+  "tipo_de_maquina": "a máquina de cada pessoa que instalar o aplicativo (Mac ou Windows); nunca o servidor",
+  "le": [
+    "a lista de conversas e a página de convites pendentes (pelo acesso ligado)",
+    "as conversas de campanha com novidade"
+  ],
+  "depende_de": [
+    "o motor (motor/, comando prospeccao)",
+    "o banco local da instalação (pasta de dados do usuário)"
+  ],
+  "ao_disparar": "prospeccao rotina ler-respostas",
+  "ao_falhar": "pedido de verificação ou aviso de limite param o motor e chamam a pessoa; outro erro fica no registro",
+  "registro_de_cada_rodada": "tabela «registro» do banco local (tipo «rotina», com o resultado da rodada); ver «prospeccao registro»",
+  "confere": "o que se vê (estado do banco e respostas do canal); não julga sentido",
+  "parametros": {
+    "intervalo_minutos": {
+      "padrao": 30
+    }
+  },
+  "menor_alcance_do_desligar": "esta rotina, só ela, nesta instalação",
+  "por_onde_liga_desliga": "ligar é só da pessoa, na tela (o item «rotina:ler-respostas», e a chave de rodar sozinha com o aplicativo aberto em Regras › Rotinas); por comando, ligar é recusado e nada muda, pelos dois caminhos (prospeccao rotina ligar --nome ler-respostas e prospeccao itens ligar --item rotina:ler-respostas): «Ligar uma rotina é só da pessoa, na tela: por comando é recusado e nada muda (oitavo acréscimo (am), como a D55).»; por comando, a rotina se desliga (prospeccao rotina desligar --nome ler-respostas, ou prospeccao itens desligar --item rotina:ler-respostas; a chave de rodar sozinha, prospeccao rotina sozinha --nome ler-respostas --ligada nao) ou se manda rodar uma vez (prospeccao rotina ler-respostas). Desligar uma não mexe nas outras (caso C60-01); ligar por comando recusado e desligar aceito: casos C60-03 e C72-11.",
+  "padrao": "ligada no banco; NÃO instalada em agendador nenhum (a cópia que roda e o agendamento ficam para a parte 7, com o OK do operador)",
+  "rotina_agendada": {
+    "hora": "no intervalo das rotinas (padrão em «parametros»), dentro do horário de trabalho",
+    "fuso": "o fuso local da máquina da pessoa (o relógio do sistema operacional)",
+    "rodada_perdida": "a próxima rodada lê o que ficou (a novidade fica marcada na lista)",
+    "aviso_de_falha": "erro de rodada fica no registro; o aviso à pessoa só sai quando pede ação (item 44): verificação, limite, resposta esperando, erro da IA acima do número dela"
+  },
+  "documento": "motor/LEIA.md",
+  "fonte": "fonte.json (o comando que roda) — nesta pasta",
+  "teste": "teste.md — nesta pasta (casos C60-01, C26-03 e os casos da rotina no programa de ensaio do motor; o C60-02 no ensaio da tela)"
+}

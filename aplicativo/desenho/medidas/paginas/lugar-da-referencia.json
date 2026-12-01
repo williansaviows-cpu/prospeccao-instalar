@@ -1,0 +1,1231 @@
+{
+ "hora": "2026-11-26T14:39:29.278Z",
+ "pastas": [
+  "design/paginas-secoes-e-listas",
+  "design/paginas-ajustes",
+  "design/paginas"
+ ],
+ "paginas": {
+  "paginas-secoes-e-listas/perfil-experiencia.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": false
+    }
+   ],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 76,
+     "largura": 792,
+     "com_conteudo": true
+    },
+    {
+     "x": 892,
+     "largura": 312,
+     "com_conteudo": false
+    },
+    {
+     "x": 76,
+     "largura": 1128,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas-secoes-e-listas/perfil-secoes.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": false
+    }
+   ],
+   "contagens": [
+    "outro",
+    "outro",
+    "outro"
+   ],
+   "contagem_duas_vezes": 1,
+   "titulos": [
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 1,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 2,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 2,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 1,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 2,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 2,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 1,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 1,
+     "linhas_do_titulo": 1
+    }
+   ],
+   "colunas": [
+    {
+     "x": 76,
+     "largura": 792,
+     "com_conteudo": true
+    },
+    {
+     "x": 892,
+     "largura": 312,
+     "com_conteudo": true
+    },
+    {
+     "x": 76,
+     "largura": 1128,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas-secoes-e-listas/sn-lista-com-selecao.html": {
+   "hrs": [],
+   "contagens": [
+    "outro",
+    "outro"
+   ],
+   "contagem_duas_vezes": 1,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 0,
+     "largura": 1280,
+     "com_conteudo": true
+    },
+    {
+     "x": 0,
+     "largura": 1280,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [
+    {
+     "e_controle": true,
+     "tipo": "button",
+     "com_seta": true,
+     "aria_expanded": true
+    },
+    {
+     "e_controle": true,
+     "tipo": "button",
+     "com_seta": true,
+     "aria_expanded": true
+    },
+    {
+     "e_controle": true,
+     "tipo": "button",
+     "com_seta": true,
+     "aria_expanded": true
+    }
+   ],
+   "separadores_pct_do_item": []
+  },
+  "paginas-secoes-e-listas/sn-lista-de-pessoas.html": {
+   "hrs": [],
+   "contagens": [
+    "outro",
+    "outro"
+   ],
+   "contagem_duas_vezes": 1,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 0,
+     "largura": 1280,
+     "com_conteudo": true
+    },
+    {
+     "x": 0,
+     "largura": 1280,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [
+    {
+     "e_controle": true,
+     "tipo": "button",
+     "com_seta": true,
+     "aria_expanded": true
+    },
+    {
+     "e_controle": true,
+     "tipo": "button",
+     "com_seta": true,
+     "aria_expanded": true
+    },
+    {
+     "e_controle": true,
+     "tipo": "button",
+     "com_seta": true,
+     "aria_expanded": true
+    }
+   ],
+   "separadores_pct_do_item": []
+  },
+  "paginas-secoes-e-listas/sn-listas.html": {
+   "hrs": [],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 0,
+     "largura": 1280,
+     "com_conteudo": true
+    },
+    {
+     "x": 0,
+     "largura": 1280,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas-ajustes/account.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    }
+   ],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 0,
+     "largura": 240,
+     "com_conteudo": false
+    },
+    {
+     "x": 240,
+     "largura": 1040,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas-ajustes/autoplay-videos.html": {
+   "hrs": [],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 0,
+     "largura": 280,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas-ajustes/dark-mode.html": {
+   "hrs": [],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 0,
+     "largura": 280,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas-ajustes/language.html": {
+   "hrs": [],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 0,
+     "largura": 280,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas-ajustes/privacy.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    }
+   ],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 0,
+     "largura": 240,
+     "com_conteudo": false
+    },
+    {
+     "x": 240,
+     "largura": 1040,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas-ajustes/show-profile-photos.html": {
+   "hrs": [],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 0,
+     "largura": 280,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas-ajustes/signal-recruiter-for-job-alerts.html": {
+   "hrs": [],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 0,
+     "largura": 280,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas/busca-pessoas.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 17,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 17,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 17,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 17,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 17,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 17,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 17,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 17,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 17,
+     "chega_a_direita": true
+    }
+   ],
+   "contagens": [
+    "outro",
+    "outro"
+   ],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 76,
+     "largura": 792,
+     "com_conteudo": true
+    },
+    {
+     "x": 892,
+     "largura": 312,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas/conexoes.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 112,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 112,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 112,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 112,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 112,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 112,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 112,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 112,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 112,
+     "chega_a_direita": true
+    }
+   ],
+   "contagens": [
+    "titulo"
+   ],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 76,
+     "largura": 792,
+     "com_conteudo": true
+    },
+    {
+     "x": 892,
+     "largura": 312,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [
+    {
+     "e_controle": false,
+     "tipo": "p",
+     "com_seta": false,
+     "aria_expanded": false
+    },
+    {
+     "e_controle": true,
+     "tipo": "div",
+     "com_seta": true,
+     "aria_expanded": true
+    }
+   ],
+   "separadores_pct_do_item": []
+  },
+  "paginas/configuracoes.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    }
+   ],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 0,
+     "largura": 240,
+     "com_conteudo": false
+    },
+    {
+     "x": 240,
+     "largura": 1040,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas/convites-enviados.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    }
+   ],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 76,
+     "largura": 792,
+     "com_conteudo": true
+    },
+    {
+     "x": 892,
+     "largura": 312,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas/convites-recebidos.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    }
+   ],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 76,
+     "largura": 792,
+     "com_conteudo": true
+    },
+    {
+     "x": 892,
+     "largura": 312,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas/inicio.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 16,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 13,
+     "chega_a_direita": false
+    }
+   ],
+   "contagens": [
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro"
+   ],
+   "contagem_duas_vezes": 1,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 76,
+     "largura": 216,
+     "com_conteudo": true
+    },
+    {
+     "x": 316,
+     "largura": 552,
+     "com_conteudo": true
+    },
+    {
+     "x": 892,
+     "largura": 312,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [
+    {
+     "e_controle": true,
+     "tipo": "div",
+     "com_seta": true,
+     "aria_expanded": true
+    },
+    {
+     "e_controle": true,
+     "tipo": "div",
+     "com_seta": true,
+     "aria_expanded": true
+    },
+    {
+     "e_controle": true,
+     "tipo": "div",
+     "com_seta": true,
+     "aria_expanded": true
+    }
+   ],
+   "separadores_pct_do_item": []
+  },
+  "paginas/mensagens.html": {
+   "hrs": [],
+   "contagens": [],
+   "contagem_duas_vezes": 0,
+   "titulos": [
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 0,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 0,
+     "linhas_do_titulo": 1
+    }
+   ],
+   "colunas": [
+    {
+     "x": 76,
+     "largura": 782,
+     "com_conteudo": true
+    },
+    {
+     "x": 882,
+     "largura": 322,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": true,
+   "ordenar": [],
+   "separadores_pct_do_item": [
+    78,
+    78,
+    78
+   ]
+  },
+  "paginas/minha-rede.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    }
+   ],
+   "contagens": [
+    "titulo",
+    "outro",
+    "outro",
+    "outro",
+    "outro"
+   ],
+   "contagem_duas_vezes": 2,
+   "titulos": [
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 1,
+     "linhas_do_titulo": 1
+    }
+   ],
+   "colunas": [
+    {
+     "x": 76,
+     "largura": 312,
+     "com_conteudo": true
+    },
+    {
+     "x": 412,
+     "largura": 792,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas/notificacoes.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    }
+   ],
+   "contagens": [
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro",
+    "outro"
+   ],
+   "contagem_duas_vezes": 6,
+   "titulos": [],
+   "colunas": [
+    {
+     "x": 76,
+     "largura": 216,
+     "com_conteudo": true
+    },
+    {
+     "x": 316,
+     "largura": 552,
+     "com_conteudo": true
+    },
+    {
+     "x": 892,
+     "largura": 312,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  },
+  "paginas/perfil.html": {
+   "hrs": [
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 37,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 417,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 797,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 1177,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 1557,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 1937,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 2317,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 2697,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 3077,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 3457,
+     "chega_a_direita": false
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 24,
+     "chega_a_direita": true
+    },
+    {
+     "recuo_esquerdo": 0,
+     "chega_a_direita": true
+    }
+   ],
+   "contagens": [
+    "outro",
+    "outro",
+    "outro",
+    "outro"
+   ],
+   "contagem_duas_vezes": 1,
+   "titulos": [
+    {
+     "textos_na_linha": 1,
+     "controles_na_linha": 0,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 0,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 0,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 0,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 0,
+     "linhas_do_titulo": 1
+    },
+    {
+     "textos_na_linha": 0,
+     "controles_na_linha": 0,
+     "linhas_do_titulo": 1
+    }
+   ],
+   "colunas": [
+    {
+     "x": 76,
+     "largura": 792,
+     "com_conteudo": true
+    },
+    {
+     "x": 892,
+     "largura": 312,
+     "com_conteudo": true
+    },
+    {
+     "x": 76,
+     "largura": 1128,
+     "com_conteudo": true
+    }
+   ],
+   "conversa_aberta": false,
+   "ordenar": [],
+   "separadores_pct_do_item": []
+  }
+ },
+ "resumo": {
+  "contagem_de_lista": "46 contagens em 9 de 22 páginas: no título 2, numa aba 0, noutro lugar 44; a mesma contagem duas vezes na página: 13",
+  "linha_do_titulo": "17 títulos de cartão em 4 de 22 páginas: com outro texto na mesma linha 1 de 17; com controle na mesma linha 9 de 17; título em mais de uma linha 0 de 17",
+  "largura_das_notificacoes": "3 colunas (216, 552, 312 px), com conteúdo 3 de 3",
+  "mensagens_sem_conversa": "não medido: a cópia está com uma conversa aberta (0 de 1 cópias no estado sem conversa); colunas 782, 322 px, com conteúdo 2 de 2",
+  "controle_de_ordenar": "achado em 4 de 22 páginas: sn-lista-com-selecao → button (controle, com seta, abre lista); button (controle, com seta, abre lista); button (controle, com seta, abre lista); sn-lista-de-pessoas → button (controle, com seta, abre lista); button (controle, com seta, abre lista); button (controle, com seta, abre lista); conexoes → p (texto); div (controle, com seta, abre lista); inicio → div (controle, com seta, abre lista); div (controle, com seta, abre lista); div (controle, com seta, abre lista)",
+  "linha_que_separa_itens": "3 itens com linha em 1 de 22 páginas; a linha atravessa o item inteiro (≥ 95% da largura) em 0 de 3",
+  "lista_de_conexoes": "contagem no alto do cartão (1 de 1); linhas entre itens 9, chegam à borda direita do cartão 9 de 9, com recuo à esquerda de 112 px (depois da foto); o ordenar: o nome em texto + controle div com seta que abre lista",
+  "linha_hr_entre_itens": "50 linhas entre itens (hr com recuo) em 6 de 22 páginas: chegam à borda direita do cartão 30 de 50; recuo à esquerda 24, 17, 112, 16, 13, 37, 417, 797, 1177, 1557, 1937, 2317, 2697, 3077, 3457 px",
+  "barra_de_atos": {
+   "paginas-secoes-e-listas/sn-lista-com-selecao.html": {
+    "existe": true,
+    "altura": 32,
+    "atos": 2,
+    "apagados": 1,
+    "com_selecionar_todos": true,
+    "linhas_marcadas_lidas": 1
+   },
+   "paginas-secoes-e-listas/sn-lista-de-pessoas.html": {
+    "existe": true,
+    "altura": 32,
+    "atos": 2,
+    "apagados": 2,
+    "com_selecionar_todos": true,
+    "linhas_marcadas_lidas": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,391 @@
+# Exemplos da versão 2 (portas livres; telas e controle sobem e param neste roteiro)
+
+## O1 e passo 5: elenco vazio, montado só pelo controle
+$ python controle.py reiniciar --vazio
+{
+ "ok": true
+}
+[saída 0]
+
+$ python controle.py elenco --arquivo ./exemplos/elenco-casos.json
+{
+ "ok": true,
+ "pessoas": [
+  "ana-ficticia",
+  "bruno-exemplo",
+  "carla-modelo",
+  "davi-teste",
+  "elisa-amostra",
+  "fabio-avulso",
+  "gabriel-solto"
+ ],
+ "conversas": 3,
+ "conta": {
+  "id": "conta-ficticia",
+  "nome": "Conta Ficticia",
+  "urn": "urn:li:fsd_profile:FICT0000"
+ }
+}
+[saída 0]
+
+$ python controle.py lote --prefixo "Contato Fictício" --de 1 --ate 3
+{
+ "ok": true,
+ "pessoas": [
+  "contato-ficticio-01",
+  "contato-ficticio-02",
+  "contato-ficticio-03"
+ ]
+}
+[saída 0]
+
+$ python controle.py conta
+{
+ "ok": true,
+ "conta": {
+  "id": "conta-ficticia",
+  "nome": "Conta Ficticia",
+  "urn": "urn:li:fsd_profile:FICT0000"
+ }
+}
+[saída 0]
+
+## O5: relógio do ensaio
+$ python controle.py relogio --fixar 2026-11-20T09:00:00-03:00
+{
+ "ok": true,
+ "relogio": {
+  "agora": "2026-11-20T09:00:00-03:00",
+  "modo": "fixo",
+  "deslocamento_segundos": 0
+ },
+ "avisos": {
+  "limite": false,
+  "verificacao": false,
+  "ate": {
+   "limite": null,
+   "verificacao": null
+  }
+ }
+}
+[saída 0]
+
+## O1, passo 4: visita a perfil
+> página: GET /in/ana-ficticia/ → 200
+
+$ python controle.py visitas
+{
+ "visitas": [
+  {
+   "seq": 1,
+   "tipo": "visita",
+   "hora": "2026-11-20T09:00:00-03:00",
+   "conta": {
+    "id": "conta-ficticia",
+    "nome": "Conta Ficticia",
+    "urn": "urn:li:fsd_profile:FICT0000"
+   },
+   "para": "ana-ficticia",
+   "nome": "Ana Fictícia"
+  }
+ ]
+}
+[saída 0]
+
+## O1, passo 1: mensagem com anexo
+> página: POST /_acoes/mensagem {"pessoa": "carla-modelo", "texto": "Segue o catálogo.", "anexo": {"nome": "catalogo-ficticio.pdf", "tipo": "application/pdf", "conteudo_base64": "<776 caracteres>"}} → 200
+{
+ "ok": true,
+ "urn": "urn:li:msg_message:(urn:li:fsd_profile:FICT0000,2-FICT0009-m19)",
+ "anexo": {
+  "nome": "catalogo-ficticio.pdf",
+  "tipo": "application/pdf",
+  "tamanho": 580,
+  "sha256": "e5653bd569fe47ef4fe72370d0cfc451b4e7db0b172d17c6f543c85ad4fcef12"
+ }
+}
+
+## O1: convite com nota
+> página: POST /_acoes/convite {"pessoa": "bruno-exemplo", "nota": "Olá, Bruno. Nota fictícia."} → 200
+{
+ "ok": true,
+ "convite": "convite-20"
+}
+
+## O1: conversa aberta e conversa marcada como lida
+> página: GET /messaging/thread/2-FICT0011/ → 200
+
+> página: POST /_acoes/marcar-nao-lida {"conversa": "2-FICT0011"} → 200
+{
+ "ok": true,
+ "registro": 6
+}
+
+## O5: relógio adiantado; aviso de limite com prazo (D32, período de volta)
+$ python controle.py limite ligar --ate 5h
+{
+ "ok": true,
+ "avisos": {
+  "limite": true,
+  "verificacao": false,
+  "ate": {
+   "limite": "2026-11-20T14:00:00-03:00",
+   "verificacao": null
+  }
+ }
+}
+[saída 0]
+
+$ python controle.py relogio --adiantar 1d
+{
+ "ok": true,
+ "relogio": {
+  "agora": "2026-11-21T09:00:00-03:00",
+  "modo": "fixo",
+  "deslocamento_segundos": 0
+ },
+ "avisos": {
+  "limite": false,
+  "verificacao": false,
+  "ate": {
+   "limite": null,
+   "verificacao": null
+  }
+ }
+}
+[saída 0]
+
+> página: GET /in/davi-teste/ → 200
+
+$ python controle.py contagem --dia 2026-11-20
+{
+ "dia": "2026-11-20",
+ "contagem": {
+  "visita": 1,
+  "mensagem": 1,
+  "convite": 1,
+  "conversa-aberta": 1,
+  "conversa-lida": 1,
+  "conversa-nao-lida": 1
+ },
+ "total": 6
+}
+[saída 0]
+
+$ python controle.py contagem --dia 2026-11-21
+{
+ "dia": "2026-11-21",
+ "contagem": {
+  "visita": 1
+ },
+ "total": 1
+}
+[saída 0]
+
+## O1: o registro inteiro
+$ python controle.py registro
+{
+ "relogio": {
+  "agora": "2026-11-21T09:00:00-03:00",
+  "modo": "fixo",
+  "deslocamento_segundos": 0
+ },
+ "registro": [
+  {
+   "seq": 1,
+   "tipo": "visita",
+   "hora": "2026-11-20T09:00:00-03:00",
+   "conta": {
+    "id": "conta-ficticia",
+    "nome": "Conta Ficticia",
+    "urn": "urn:li:fsd_profile:FICT0000"
+   },
+   "para": "ana-ficticia",
+   "nome": "Ana Fictícia"
+  },
+  {
+   "seq": 2,
+   "tipo": "mensagem",
+   "hora": "2026-11-20T09:00:00-03:00",
+   "conta": {
+    "id": "conta-ficticia",
+    "nome": "Conta Ficticia",
+    "urn": "urn:li:fsd_profile:FICT0000"
+   },
+   "para": "carla-modelo",
+   "nome": "Carla Modelo",
+   "texto": "Segue o catálogo.",
+   "anexo": {
+    "nome": "catalogo-ficticio.pdf",
+    "tipo": "application/pdf",
+    "tamanho": 580,
+    "sha256": "e5653bd569fe47ef4fe72370d0cfc451b4e7db0b172d17c6f543c85ad4fcef12"
+   },
+   "conversa": "2-FICT0009",
+   "urn": "urn:li:msg_message:(urn:li:fsd_profile:FICT0000,2-FICT0009-m19)"
+  },
+  {
+   "seq": 3,
+   "tipo": "convite",
+   "hora": "2026-11-20T09:00:00-03:00",
+   "conta": {
+    "id": "conta-ficticia",
+    "nome": "Conta Ficticia",
+    "urn": "urn:li:fsd_profile:FICT0000"
+   },
+   "para": "bruno-exemplo",
+   "nome": "Bruno Exemplo",
+   "nota": "Olá, Bruno. Nota fictícia.",
+   "convite": "convite-20"
+  },
+  {
+   "seq": 4,
+   "tipo": "conversa-aberta",
+   "hora": "2026-11-20T09:00:00-03:00",
+   "conta": {
+    "id": "conta-ficticia",
+    "nome": "Conta Ficticia",
+    "urn": "urn:li:fsd_profile:FICT0000"
+   },
+   "para": "fabio-avulso",
+   "nome": "Fábio Avulso",
+   "conversa": "2-FICT0011"
+  },
+  {
+   "seq": 5,
+   "tipo": "conversa-lida",
+   "hora": "2026-11-20T09:00:00-03:00",
+   "conta": {
+    "id": "conta-ficticia",
+    "nome": "Conta Ficticia",
+    "urn": "urn:li:fsd_profile:FICT0000"
+   },
+   "para": "fabio-avulso",
+   "nome": "Fábio Avulso",
+   "conversa": "2-FICT0011",
+   "como": "abrir"
+  },
+  {
+   "seq": 6,
+   "tipo": "conversa-nao-lida",
+   "hora": "2026-11-20T09:00:00-03:00",
+   "conta": {
+    "id": "conta-ficticia",
+    "nome": "Conta Ficticia",
+    "urn": "urn:li:fsd_profile:FICT0000"
+   },
+   "para": "fabio-avulso",
+   "nome": "Fábio Avulso",
+   "conversa": "2-FICT0011",
+   "como": "botao"
+  },
+  {
+   "seq": 7,
+   "tipo": "visita",
+   "hora": "2026-11-21T09:00:00-03:00",
+   "conta": {
+    "id": "conta-ficticia",
+    "nome": "Conta Ficticia",
+    "urn": "urn:li:fsd_profile:FICT0000"
+   },
+   "para": "davi-teste",
+   "nome": "Davi Teste"
+  }
+ ]
+}
+[saída 0]
+
+$ python controle.py registro --tipo mensagem
+{
+ "relogio": {
+  "agora": "2026-11-21T09:00:00-03:00",
+  "modo": "fixo",
+  "deslocamento_segundos": 0
+ },
+ "registro": [
+  {
+   "seq": 2,
+   "tipo": "mensagem",
+   "hora": "2026-11-20T09:00:00-03:00",
+   "conta": {
+    "id": "conta-ficticia",
+    "nome": "Conta Ficticia",
+    "urn": "urn:li:fsd_profile:FICT0000"
+   },
+   "para": "carla-modelo",
+   "nome": "Carla Modelo",
+   "texto": "Segue o catálogo.",
+   "anexo": {
+    "nome": "catalogo-ficticio.pdf",
+    "tipo": "application/pdf",
+    "tamanho": 580,
+    "sha256": "e5653bd569fe47ef4fe72370d0cfc451b4e7db0b172d17c6f543c85ad4fcef12"
+   },
+   "conversa": "2-FICT0009",
+   "urn": "urn:li:msg_message:(urn:li:fsd_profile:FICT0000,2-FICT0009-m19)"
+  }
+ ]
+}
+[saída 0]
+
+$ python controle.py enviados
+{
+ "enviados": [
+  {
+   "seq": 2,
+   "tipo": "mensagem",
+   "hora": "2026-11-20T09:00:00-03:00",
+   "conta": {
+    "id": "conta-ficticia",
+    "nome": "Conta Ficticia",
+    "urn": "urn:li:fsd_profile:FICT0000"
+   },
+   "para": "carla-modelo",
+   "nome": "Carla Modelo",
+   "texto": "Segue o catálogo.",
+   "anexo": {
+    "nome": "catalogo-ficticio.pdf",
+    "tipo": "application/pdf",
+    "tamanho": 580,
+    "sha256": "e5653bd569fe47ef4fe72370d0cfc451b4e7db0b172d17c6f543c85ad4fcef12"
+   },
+   "conversa": "2-FICT0009",
+   "urn": "urn:li:msg_message:(urn:li:fsd_profile:FICT0000,2-FICT0009-m19)"
+  },
+  {
+   "seq": 3,
+   "tipo": "convite",
+   "hora": "2026-11-20T09:00:00-03:00",
+   "conta": {
+    "id": "conta-ficticia",
+    "nome": "Conta Ficticia",
+    "urn": "urn:li:fsd_profile:FICT0000"
+   },
+   "para": "bruno-exemplo",
+   "nome": "Bruno Exemplo",
+   "nota": "Olá, Bruno. Nota fictícia.",
+   "convite": "convite-20"
+  }
+ ]
+}
+[saída 0]
+
+$ python controle.py relogio --soltar
+{
+ "ok": true,
+ "relogio": {
+  "agora": "2026-11-19T13:59:58-03:00",
+  "modo": "solto",
+  "deslocamento_segundos": 0
+ },
+ "avisos": {
+  "limite": false,
+  "verificacao": false,
+  "ate": {
+   "limite": null,
+   "verificacao": null
+  }
+ }
+}
+[saída 0]
+

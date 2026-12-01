@@ -1,0 +1,555 @@
+/* Folha de estilo da tela, versão 3: cópia da montagem do LinkedIn, página por página, e SÓ com papéis.
+   Nenhum valor de aparência é escrito aqui: tamanho, cor, espaço, raio, sombra, transição e letra vêm de
+   var(--…), os papéis da casa única das regras (desenho/regras.json, gerada em ui/regras.css por
+   testes/gerar-regras.mjs, cada papel com o lugar medido na página de referência). O conferente
+   (testes/conferir-regras.mjs) falha se um valor aparecer aqui. Papel novo: medir, pôr em regras.json, gerar.
+   Abreviações nos comentários: [rede] minha-rede · [conv] convites-recebidos · [env] convites-enviados ·
+   [cnx] conexoes · [msg] mensagens · [not] notificacoes · [cfg] configuracoes · [bus] busca-pessoas ·
+   [ini] inicio. */
+
+/* ---------- base [rede] corpo ---------- */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--cor-fundo-pagina);
+  color: var(--cor-texto);
+  font-family: var(--fonte-sistema);
+  font-size: var(--letra-corpo-tamanho);
+  font-weight: var(--letra-corpo-peso);
+  line-height: var(--letra-corpo-entrelinha);
+}
+* { box-sizing: border-box; }
+h1, h2, h3, p, ul, li, ol, figure { margin: 0; padding: 0; }
+h1, h2, h3 { font-size: var(--letra-corpo-tamanho); font-weight: var(--letra-corpo-peso); line-height: var(--letra-corpo-entrelinha); }
+strong { font-weight: var(--letra-corpo-forte-peso); }
+ul { list-style: none; }
+button, input, select, textarea { font-family: inherit; font-size: var(--letra-corpo-tamanho); font-weight: var(--letra-corpo-peso); line-height: var(--letra-corpo-entrelinha); color: var(--cor-texto); margin: 0; }
+button { background-color: var(--cor-transparente); border: 0; padding: 0; cursor: pointer; }
+svg { display: block; flex-shrink: 0; }
+.so-leitor { position: absolute; width: var(--tamanho-fio); height: var(--tamanho-fio); overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- barra global [rede] topo ---------- */
+.topo {
+  position: sticky; top: 0; z-index: 3;
+  height: var(--tamanho-barra);
+  background-color: var(--cor-fundo-cartao);
+  border-bottom: var(--borda-separador);
+  display: flex; align-items: center;
+  padding: 0px 0px 0px var(--espaco-5);
+}
+.marca { width: var(--tamanho-marca); height: var(--tamanho-marca); color: var(--cor-acao); }
+.marca svg { width: var(--tamanho-marca); height: var(--tamanho-marca); }
+.busca { position: relative; width: var(--tamanho-busca); margin: 0px 0px 0px var(--espaco-3); flex-shrink: 1; min-width: 0px; }
+.busca svg { position: absolute; left: var(--tamanho-lupa-esquerda); top: var(--tamanho-lupa-alto); width: var(--tamanho-icone-pequeno); height: var(--tamanho-icone-pequeno); color: var(--cor-texto); }
+.busca input {
+  width: 100%; height: var(--tamanho-marca);
+  border: var(--borda-campo-apagado); border-radius: var(--raio-redondo);
+  padding: 0px var(--espaco-2) 0px var(--espaco-recuo-icone-no-campo);
+  background-color: var(--cor-transparente);
+}
+.busca input::placeholder { color: var(--cor-texto-apoio); }
+.menu { display: flex; height: var(--tamanho-barra); padding: 0px 0px 0px var(--espaco-2); }
+.menu-item {
+  position: relative;
+  width: var(--tamanho-item-da-barra); height: var(--tamanho-barra);
+  display: flex; flex-direction: column; align-items: center;
+  color: var(--cor-texto-medio);
+  padding: var(--espaco-meio-passo) 0px 0px 0px;
+}
+.menu-item svg { width: var(--tamanho-icone); height: var(--tamanho-icone); }
+.menu-item .rotulo-menu { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); transition: color var(--transicao-padrao); }
+.menu-item:hover, .menu-item[aria-current="page"] { color: var(--cor-texto); }
+.menu-item[aria-current="page"]::after { content: ""; position: absolute; left: 0px; bottom: 0px; width: var(--tamanho-item-da-barra); height: var(--tamanho-traco); background-color: var(--cor-texto); }
+.selo {
+  position: absolute; top: var(--tamanho-selo-alto); left: var(--tamanho-selo-esquerda);
+  min-width: var(--tamanho-selo); height: var(--tamanho-selo);
+  padding: 0px var(--espaco-1);
+  border-radius: var(--raio-selo);
+  background-color: var(--cor-erro); color: var(--cor-sobre-acao);
+  font-size: var(--letra-selo-tamanho); font-weight: var(--letra-selo-peso); line-height: var(--letra-selo-entrelinha);
+  text-align: center;
+}
+.divisa-topo { width: var(--tamanho-fio); height: var(--tamanho-barra); border-left: var(--borda-separador); margin: 0px 0px 0px var(--espaco-2); }
+.topo .menu-item.largo { width: var(--tamanho-item-da-barra-largo); }
+.resultados-busca {
+  position: absolute; top: var(--tamanho-abaixo-da-busca); left: 0px; z-index: 4;
+  width: var(--tamanho-resultados-da-busca);
+  background-color: var(--cor-fundo-cartao);
+  border-radius: var(--raio-cartao);
+  box-shadow: var(--sombra-lista-que-abre);
+  padding: var(--espaco-2) 0px var(--espaco-2) 0px;
+}
+
+/* ---------- moldura e colunas [rede] [conv] [not] [msg] ---------- */
+/* as colunas com conteúdo no meio da página: a página que não tem uma das colunas da página medida não deixa a coluna vazia ao lado (ordem prospeccao-desenho-lugar-de-cada-coisa@1, passo 3) */
+.pagina { width: var(--tamanho-pagina); max-width: calc(100% - 2 * var(--espaco-6)); margin: var(--espaco-6) auto 0px auto; display: flex; justify-content: center; align-items: flex-start; column-gap: var(--espaco-6); padding: 0px 0px var(--espaco-6) 0px; }
+.col-216 { width: var(--tamanho-coluna-esquerda); flex-shrink: 0; }
+.col-312 { width: var(--tamanho-coluna-direita); flex-shrink: 0; }
+.col-322 { width: var(--tamanho-coluna-direita-conversas); flex-shrink: 0; }
+.col-552 { width: var(--tamanho-coluna-meio); flex-shrink: 1; min-width: 0px; }
+.col-782 { width: var(--tamanho-coluna-larga-conversas); flex-shrink: 1; min-width: 0px; }
+.col-792 { width: var(--tamanho-coluna-larga); flex-shrink: 1; min-width: 0px; }
+/* janela menor que a página medida (1128 + 24 de cada lado): só a coluna do meio encolhe; as laterais
+   ficam com a largura medida e nada sai da janela (a menor janela do aplicativo é 1024) */
+.faixas { width: var(--tamanho-pagina); max-width: calc(100% - 2 * var(--espaco-6)); margin: var(--espaco-6) auto 0px auto; }
+.faixas + .pagina { margin: var(--espaco-2) auto 0px auto; }
+
+/* ---------- cartão [rede] seção ---------- */
+.cartao {
+  background-color: var(--cor-fundo-cartao);
+  border-radius: var(--raio-cartao);
+  box-shadow: var(--sombra-cartao);
+  margin: 0px 0px var(--espaco-2) 0px;
+}
+.pilha-16 > .cartao { margin: 0px 0px var(--espaco-4) 0px; }
+.cartao-titulo { font-size: var(--letra-titulo-lista-tamanho); font-weight: var(--letra-titulo-lista-peso); line-height: var(--letra-titulo-lista-entrelinha); padding: var(--espaco-4) var(--espaco-6) var(--espaco-4) var(--espaco-6); }
+.cartao-titulo-18 { font-size: var(--letra-titulo-cartao-tamanho); font-weight: var(--letra-titulo-cartao-peso); line-height: var(--letra-titulo-cartao-entrelinha); padding: var(--espaco-3) var(--espaco-5) var(--espaco-3) var(--espaco-5); }
+.cabeca-lista { display: flex; align-items: center; justify-content: space-between; column-gap: var(--espaco-2); padding: var(--espaco-2) var(--espaco-3) var(--espaco-2) var(--espaco-3); min-height: var(--tamanho-linha-alta); }
+.cabeca-lista h2 { font-size: var(--letra-corpo-tamanho); font-weight: var(--letra-corpo-peso); line-height: var(--letra-corpo-entrelinha); }
+.bloco { padding: var(--espaco-3) var(--espaco-6) var(--espaco-3) var(--espaco-6); }
+.linha-de-baixo { border-bottom: var(--borda-separador); }
+.linha-de-cima { border-top: var(--borda-separador); }
+
+/* ---------- itens da coluna de gerenciar [rede] «Conexões 1.087» ---------- */
+.item-esq {
+  width: 100%;
+  display: flex; align-items: center; column-gap: var(--espaco-2);
+  min-height: var(--tamanho-linha);
+  padding: var(--espaco-3) var(--espaco-4) var(--espaco-3) var(--espaco-4);
+  color: var(--cor-texto-apoio);
+  text-align: left;
+  transition: background-color var(--transicao-padrao);
+}
+.item-esq svg { width: var(--tamanho-icone); height: var(--tamanho-icone); }
+.item-esq .rotulo-esq { flex: 1; font-size: var(--letra-corpo-forte-tamanho); font-weight: var(--letra-corpo-forte-peso); line-height: var(--letra-corpo-forte-entrelinha); }
+.item-esq .conta-esq { padding: 0px var(--espaco-1) 0px var(--espaco-1); border-radius: var(--raio-selo); }
+.item-esq:hover { background-color: var(--cor-fundo-sobre); }
+.item-esq:active { background-color: var(--cor-fundo-clique); }
+/* item escolhido: o da coluna de configurações [cfg] «Preferências da conta» */
+.item-esq[aria-current="true"] { position: relative; color: var(--cor-escolhido); }
+.item-esq[aria-current="true"]::after { content: ""; position: absolute; left: 0px; bottom: 0px; width: var(--tamanho-barra-do-escolhido); height: 100%; background-color: var(--cor-escolhido); }
+
+/* ---------- abas [rede] «Amplie sua rede / Fique por dentro» e [conv] «Recebidos / Enviados» ---------- */
+.abas { display: flex; min-height: var(--tamanho-linha); padding: 0px 0px 0px var(--espaco-6); }
+.abas.junto { padding: 0px 0px 0px 0px; }
+.aba {
+  position: relative;
+  min-height: var(--tamanho-linha);
+  display: flex; align-items: center; justify-content: center; column-gap: var(--espaco-2);
+  padding: var(--espaco-3) var(--espaco-4) var(--espaco-3) var(--espaco-4);
+  color: var(--cor-texto-medio);
+  font-size: var(--letra-corpo-forte-tamanho); font-weight: var(--letra-corpo-forte-peso); line-height: var(--letra-corpo-forte-entrelinha);
+  transition: background-color var(--transicao-padrao);
+}
+.aba:hover { background-color: var(--cor-fundo-sobre); color: var(--cor-texto); }
+.aba:active { background-color: var(--cor-fundo-clique); }
+.aba[aria-selected="true"] { color: var(--cor-escolhido); }
+.aba[aria-selected="true"]:hover { color: var(--cor-escolhido-sobre); }
+.aba[aria-selected="true"]:active { color: var(--cor-escolhido-clique); }
+.aba[aria-selected="true"]::after { content: ""; position: absolute; left: 0px; bottom: 0px; width: 100%; height: var(--tamanho-traco); background-color: var(--cor-escolhido); }
+
+/* ---------- pílulas de filtro [conv] «Prioritárias / Verificados», [not] «Todas / Vagas» ---------- */
+.pilulas { display: flex; flex-wrap: wrap; column-gap: var(--espaco-2); row-gap: var(--espaco-2); padding: var(--espaco-3) var(--espaco-6) var(--espaco-3) var(--espaco-6); }
+.pilulas.no-cartao { padding: var(--espaco-3) var(--espaco-4) var(--espaco-3) var(--espaco-4); }
+.pilula {
+  min-height: var(--tamanho-controle);
+  display: inline-flex; align-items: center; justify-content: center; column-gap: var(--espaco-1);
+  padding: var(--espaco-1) var(--espaco-3) var(--espaco-1) var(--espaco-3);
+  border-radius: var(--raio-pilula);
+  font-size: var(--letra-apoio-forte-tamanho); font-weight: var(--letra-apoio-forte-peso); line-height: var(--letra-apoio-forte-entrelinha);
+  color: var(--cor-texto-medio);
+  background-color: var(--cor-transparente);
+  box-shadow: var(--sombra-contorno-pilula);
+  transition: var(--transicao-padrao);
+}
+.pilula:hover { background-color: var(--cor-fundo-sobre-pilula); color: var(--cor-texto); box-shadow: var(--sombra-contorno-pilula-sobre); }
+.pilula:active { background-color: var(--cor-fundo-clique-pilula); box-shadow: var(--sombra-contorno-pilula-clique); }
+.pilula[aria-pressed="true"] { background-color: var(--cor-escolhido); color: var(--cor-sobre-acao); box-shadow: none; }
+.pilula[aria-pressed="true"]:hover { background-color: var(--cor-escolhido-sobre); box-shadow: var(--sombra-contorno-escolhido-sobre); }
+.pilula[aria-pressed="true"]:active { color: var(--cor-sobre-acao-clique); }
+
+/* ---------- botões [conv] «Aceitar» e «Ignorar», [bus] «Comece já», [msg] «Enviar» desligado ---------- */
+.bt-azul, .bt-contorno, .bt-fantasma {
+  min-height: var(--tamanho-controle);
+  display: inline-flex; align-items: center; justify-content: center; column-gap: var(--espaco-1);
+  font-size: var(--letra-corpo-forte-tamanho); font-weight: var(--letra-corpo-forte-peso); line-height: var(--letra-corpo-forte-entrelinha);
+}
+.bt-azul {
+  padding: var(--espaco-1) var(--espaco-4) var(--espaco-1) var(--espaco-4); border-radius: var(--raio-botao);
+  background-color: var(--cor-acao); color: var(--cor-sobre-acao);
+  transition: background-color var(--transicao-padrao);
+}
+.bt-azul:hover { background-color: var(--cor-acao-sobre); }
+.bt-azul:active { color: var(--cor-sobre-acao-clique); }
+.bt-contorno {
+  padding: var(--espaco-1) var(--espaco-4) var(--espaco-1) var(--espaco-4); border-radius: var(--raio-botao);
+  color: var(--cor-acao);
+  box-shadow: var(--sombra-contorno-acao);
+  transition: box-shadow var(--transicao-padrao);
+}
+.bt-contorno:hover { background-color: var(--cor-acao-fundo-sobre); color: var(--cor-acao-sobre); box-shadow: var(--sombra-contorno-acao-sobre); }
+.bt-contorno:active { background-color: var(--cor-acao-fundo-clique); box-shadow: var(--sombra-contorno-acao-clique); }
+/* botão discreto: a folga, o raio e o fundo ao passar o mouse e ao clicar são os do botão de texto [conv] «Ignorar»;
+   a cor parada é a do link no texto da página de um ajuste [ajustes-interruptor-desligado] (16/20, peso 600, cor de
+   ação): o texto cinza em negrito não se mostrava clicável parado (D133), e a forma de link é a que a referência usa
+   para ação só de texto */
+.bt-fantasma {
+  padding: var(--espaco-1) var(--espaco-2) var(--espaco-1) var(--espaco-2); border-radius: var(--raio-campo);
+  color: var(--cor-acao);
+  transition: background-color var(--transicao-padrao);
+}
+.bt-fantasma:hover { background-color: var(--cor-fundo-sobre); color: var(--cor-acao-sobre); }
+.bt-fantasma:active { background-color: var(--cor-fundo-clique); }
+/* tamanho 14: [cnx] «Enviar mensagem», [rede] «Exibir tudo», [bus] «Conectar» */
+.p14 { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); padding: var(--espaco-1) var(--espaco-3) var(--espaco-1) var(--espaco-3); }
+.bt-fantasma.p14 { padding: var(--espaco-1) var(--espaco-2) var(--espaco-1) var(--espaco-2); }
+.bt-azul svg, .bt-contorno svg, .bt-fantasma svg { width: var(--tamanho-icone-pequeno); height: var(--tamanho-icone-pequeno); }
+/* desligado: [msg] «Enviar» sem texto */
+.bt-azul:disabled, .bt-contorno:disabled {
+  background-color: var(--cor-fundo-clique); color: var(--cor-texto-apagado); box-shadow: none; cursor: default;
+}
+/* botão de ícone [msg] «Ver mais opções» */
+.bt-icone {
+  width: var(--tamanho-controle); height: var(--tamanho-controle); border-radius: var(--raio-redondo);
+  display: inline-flex; align-items: center; justify-content: center;
+  color: var(--cor-texto-medio);
+  transition: background-color var(--transicao-icone), box-shadow var(--transicao-icone), color var(--transicao-icone);
+}
+.bt-icone.g40 { width: var(--tamanho-controle-grande); height: var(--tamanho-controle-grande); }
+.bt-icone svg { width: var(--tamanho-icone); height: var(--tamanho-icone); }
+.bt-icone:hover { background-color: var(--cor-fundo-sobre); color: var(--cor-texto); }
+.bt-icone:active { background-color: var(--cor-fundo-clique); }
+.link-azul { color: var(--cor-acao); font-weight: var(--letra-corpo-forte-peso); }
+.link-azul:hover { text-decoration: underline; }
+.bloco .bloco, .config-bloco .bloco, .config-linha .bloco, .linha-convite .bloco, .linha-not .bloco { padding: var(--espaco-3) 0px 0px 0px; }
+.bt-azul, .bt-contorno, .bt-fantasma { white-space: nowrap; }
+.acoes { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--espaco-2); row-gap: var(--espaco-2); }
+
+/* ---------- interruptor [ajustes-interruptor-ligado] e [ajustes-interruptor-desligado] (vigésima quarta medida): a palavra
+   do estado à esquerda (letra de apoio; a referência usa 12px, e a regra da letra pede 14), o trilho de 48×32 à
+   direita com o botão redondo de 24 a 4 da borda, a caixa de marcar de verdade por cima do trilho, invisível. NÃO
+   medido nas cópias (dito em ORIGEM.md): ao passar o mouse e ao clicar (a tela não muda nada); sem poder mexer (a
+   tela usa o fundo e a cor do botão desligado [msg] «Enviar»); com foco, o contorno do próprio navegador, que é o
+   que as cópias mostram ---------- */
+.interruptor { position: relative; display: inline-flex; align-items: center; column-gap: var(--tamanho-palavra-ate-o-trilho); cursor: pointer; flex-shrink: 0; }
+.interruptor-palavra { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); font-weight: var(--letra-apoio-peso); color: var(--cor-texto-apoio); white-space: nowrap; }
+.interruptor-trilho {
+  position: relative; display: block; flex-shrink: 0;
+  width: var(--tamanho-trilho-largura); height: var(--tamanho-trilho-altura); border-radius: var(--raio-trilho);
+  background-color: var(--cor-transparente); box-shadow: var(--sombra-trilho-desligado);
+  transition: background-color var(--transicao-rapida), box-shadow var(--transicao-rapida);
+}
+.interruptor-trilho::after {
+  content: ""; position: absolute; top: var(--tamanho-folga-do-botao-redondo); left: var(--tamanho-folga-do-botao-redondo);
+  width: var(--tamanho-botao-redondo); height: var(--tamanho-botao-redondo); border-radius: var(--raio-trilho);
+  background-color: var(--cor-interruptor-desligado);
+  transition: left var(--transicao-rapida), background-color var(--transicao-rapida);
+}
+.interruptor-caixa { position: absolute; right: 0px; top: 0px; z-index: 1; width: var(--tamanho-trilho-largura); height: var(--tamanho-trilho-altura); margin: 0px; opacity: 0; cursor: pointer; }
+.interruptor-caixa:checked + .interruptor-trilho { background-color: var(--cor-ligado); box-shadow: none; }
+.interruptor-caixa:checked + .interruptor-trilho::after { left: var(--tamanho-curso-do-botao-redondo); background-color: var(--cor-sobre-acao); }
+.interruptor-caixa:focus-visible + .interruptor-trilho { outline-style: auto; }
+.interruptor-caixa:disabled { cursor: default; }
+.interruptor-caixa:disabled + .interruptor-trilho { background-color: var(--cor-fundo-clique); box-shadow: none; }
+.interruptor-caixa:disabled + .interruptor-trilho::after { background-color: var(--cor-texto-apagado); }
+/* a chave de parar tudo na barra do topo: o interruptor, no meio da altura da barra */
+.chave-da-barra { display: flex; align-items: center; height: var(--tamanho-barra); padding: 0px var(--espaco-4) 0px var(--espaco-4); }
+/* a linha em que o interruptor mora: o rótulo à esquerda (o da linha de ajuste) e o interruptor à direita */
+.linha-interruptor { display: flex; align-items: center; justify-content: space-between; column-gap: var(--espaco-1); }
+
+/* ---------- linha que abre outro lugar [ajustes-lista-a] (vigésima quarta medida): a linha inteira é o controle,
+   folga 16×24, rótulo à esquerda (corpo, cor média), o valor de agora à direita (corpo, cor de apoio), a seta
+   «arrow-right-outline-small» de 16 a 4 do valor, separador entre linhas. Ao passar o mouse e ao clicar: NÃO medido
+   na lista de ajustes; a tela usa o fundo do item da coluna de gerenciar [rede], a outra linha inteira que leva a
+   outro lugar na referência ---------- */
+.linha-que-abre, .linha-info {
+  width: 100%; display: flex; align-items: center; column-gap: var(--espaco-1);
+  padding: var(--espaco-4) var(--espaco-6) var(--espaco-4) var(--espaco-6);
+  text-align: left; color: var(--cor-texto-medio);
+}
+.linha-que-abre { transition: background-color var(--transicao-padrao); }
+.linha-que-abre + .linha-que-abre, .linha-info + .linha-que-abre, .linha-que-abre + .linha-info, .linha-info + .linha-info { border-top: var(--borda-separador); }
+.linha-que-abre:hover { background-color: var(--cor-fundo-sobre); }
+.linha-que-abre:active { background-color: var(--cor-fundo-clique); }
+.linha-que-abre .linha-icone, .linha-info .linha-icone { width: var(--tamanho-icone); height: var(--tamanho-icone); margin: 0px var(--espaco-1) 0px 0px; }
+.linha-rotulo { flex: 1 1 0%; min-width: 0px; }
+.linha-valor { flex: 0 1 auto; max-width: 50%; color: var(--cor-texto-apoio); text-align: right; }
+.linha-seta { width: var(--tamanho-icone-pequeno); height: var(--tamanho-icone-pequeno); color: var(--cor-texto-medio); }
+.caixa-de-marcar { cursor: pointer; }
+
+/* ---------- linhas de lista ---------- */
+/* convite [conv]: 16 de folga, foto 72, linha de cima 12px, linha do nome 16px */
+.linha-convite { display: flex; align-items: flex-start; column-gap: var(--espaco-2); padding: var(--espaco-4) var(--espaco-4) var(--espaco-4) var(--espaco-4); border-bottom: var(--borda-separador); }
+.linha-convite .corpo { flex: 1; padding: 0px 0px 0px var(--espaco-2); }
+.sobre { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto-apoio); }
+.frase { font-size: var(--letra-corpo-tamanho); line-height: var(--letra-corpo-entrelinha); }
+.frase strong, .forte { font-weight: var(--letra-corpo-forte-peso); }
+/* caixa da nota do convite [env] */
+.nota {
+  background-color: var(--cor-fundo-cartao);
+  border-radius: var(--raio-cartao);
+  box-shadow: var(--sombra-cartao);
+  padding: var(--espaco-2) var(--espaco-2) var(--espaco-2) var(--espaco-3);
+  margin: var(--espaco-2) 0px 0px 0px;
+  font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha);
+  white-space: pre-wrap;
+}
+/* conexão [cnx]: 8×24 de folga, vão 16, nome 16/600 com 4 abaixo */
+.linha-conexao { position: relative; display: flex; align-items: center; column-gap: var(--espaco-4); padding: var(--espaco-2) var(--espaco-6) var(--espaco-2) var(--espaco-6); }
+.linha-conexao .corpo { flex: 1; padding: var(--espaco-2) 0px var(--espaco-2) 0px; align-self: stretch; }
+/* a linha entre os itens começa depois da foto e chega à borda direita do cartão, passando sob os botões, como a linha da lista de conexões medida (recuo de 112 = margem, foto de 72 e espaço; chega à borda direita em 9 de 9); antes parava no fim do texto, antes dos botões (ordem prospeccao-desenho-lugar-de-cada-coisa@1, passo 6) */
+.linha-conexao::after { content: ""; position: absolute; left: calc(var(--espaco-6) + var(--tamanho-foto-72) + var(--espaco-4)); right: 0px; bottom: 0px; border-bottom: var(--borda-separador); }
+.nome-16 { font-size: var(--letra-corpo-forte-tamanho); font-weight: var(--letra-corpo-forte-peso); line-height: var(--letra-corpo-forte-entrelinha); margin: 0px 0px var(--espaco-1) 0px; }
+.cinza { color: var(--cor-texto-apoio); }
+/* resultado de busca de pessoas [bus]: foto 48, nome 16/600, «• 2º», cargo, local, linha 12px */
+.linha-pessoa { display: flex; align-items: flex-start; column-gap: var(--espaco-2); padding: var(--espaco-3) var(--espaco-4) var(--espaco-3) var(--espaco-4); border-bottom: var(--borda-separador); }
+.linha-pessoa .corpo { flex: 1; padding: 0px 0px 0px var(--espaco-2); }
+.linha-pessoa .nome-link { font-size: var(--letra-corpo-forte-tamanho); font-weight: var(--letra-corpo-forte-peso); line-height: var(--letra-corpo-forte-entrelinha); }
+.linha-pessoa .miuda { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto-apoio); margin: var(--espaco-2) 0px 0px 0px; }
+.linha-pessoa.fora .corpo { opacity: 0.6; }
+.caixa-sel { width: var(--tamanho-icone); height: var(--tamanho-linha); display: flex; align-items: center; justify-content: center; }
+/* notificação [not]: 16×12×16×24, foto 48, texto 14/20, hora 12px */
+.linha-not { display: flex; align-items: flex-start; column-gap: var(--espaco-2); padding: var(--espaco-4) var(--espaco-3) var(--espaco-4) var(--espaco-6); border-bottom: var(--borda-separador); background-color: var(--cor-fundo-cartao); }
+.linha-not .corpo { flex: 1; line-height: var(--letra-corpo-entrelinha); }
+.linha-not .hora { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto-apoio); }
+.linha-not .via { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto-via); margin: var(--espaco-1) 0px 0px 0px; }
+
+/* fotos: círculo com as iniciais (o fundo é o do círculo de seleção da lista de mensagens [msg]) */
+.foto { border-radius: var(--raio-redondo); background-color: var(--cor-fundo-pagina); color: var(--cor-texto-apoio); display: flex; align-items: center; justify-content: center; font-weight: var(--letra-corpo-forte-peso); flex-shrink: 0; }
+.f72 { width: var(--tamanho-foto-72); height: var(--tamanho-foto-72); font-size: var(--letra-iniciais-72-tamanho); line-height: var(--letra-iniciais-72-entrelinha); }
+.f56 { width: var(--tamanho-foto-56); height: var(--tamanho-foto-56); font-size: var(--letra-iniciais-48-tamanho); line-height: var(--letra-iniciais-48-entrelinha); }
+.f48 { width: var(--tamanho-foto-48); height: var(--tamanho-foto-48); font-size: var(--letra-iniciais-48-tamanho); line-height: var(--letra-iniciais-48-entrelinha); }
+.f40 { width: var(--tamanho-controle-grande); height: var(--tamanho-controle-grande); font-size: var(--letra-iniciais-40-tamanho); line-height: var(--letra-iniciais-40-entrelinha); }
+
+/* ---------- campos ---------- */
+/* campo de texto [cnx] «Pesquisar nome»: 32 de altura, borda 1px 0.75, raio 4 */
+.campo, .area {
+  width: 100%;
+  border: var(--borda-campo); border-radius: var(--raio-campo);
+  padding: var(--espaco-1) var(--espaco-3) var(--espaco-1) var(--espaco-3);
+  background-color: var(--cor-transparente);
+  min-height: var(--tamanho-controle);
+}
+.area { min-height: var(--tamanho-linha-alta); resize: vertical; }
+.campo::placeholder, .area::placeholder { color: var(--cor-texto-apoio); }
+.campo:disabled, .area:disabled { border: var(--borda-campo-apagado); color: var(--cor-texto-apoio); }
+/* caixa de escolha: o motor de navegador do Safari (o da janela do aplicativo no Mac) desenha a caixa nativa com
+   canto de 5px e a seta dele, por cima do raio pedido; sem a aparência nativa, os dois motores desenham igual: o
+   raio do campo [cnx] e a seta para baixo do próprio LinkedIn (ícone «chevron-down-outline-small», 16, na cor do
+   texto), a 8 da borda direita, com o recuo de 32 à direita para o texto não passar por baixo dela */
+/* a caixa de escolha fica na letra de apoio (14): a opção escolhida não quebra linha, e as opções longas de hoje não
+   cabem na caixa com a letra de 16 (o texto das opções é da rodada seguinte) */
+select.campo {
+  font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha);
+  appearance: none; -webkit-appearance: none;
+  padding: var(--espaco-1) var(--espaco-8) var(--espaco-1) var(--espaco-2);
+  background-image: var(--imagem-seta-da-escolha);
+  background-repeat: no-repeat; background-position: right var(--espaco-2) center; background-size: var(--tamanho-icone-pequeno) var(--tamanho-icone-pequeno);
+}
+.rotulo { display: block; font-size: var(--letra-apoio-forte-tamanho); font-weight: var(--letra-apoio-forte-peso); line-height: var(--letra-apoio-forte-entrelinha); color: var(--cor-texto-medio); margin: var(--espaco-3) 0px var(--espaco-1) 0px; }
+.ajuda { display: block; font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto-apoio); margin: var(--espaco-1) 0px 0px 0px; }
+/* o aviso embaixo do campo (link que não é endereço, contador acima do limite): a cor de erro do recado [erro] */
+.ajuda.erro { color: var(--cor-erro); }
+.indisponivel { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto-apoio); margin: var(--espaco-1) 0px 0px 0px; }
+.indisponivel strong { font-weight: var(--letra-corpo-forte-peso); }
+
+/* ---------- mensagens [msg] ---------- */
+.msg-cartao { background-color: var(--cor-fundo-cartao); border-radius: var(--raio-cartao); box-shadow: var(--sombra-cartao); display: flex; flex-direction: column; height: calc(100vh - var(--tamanho-barra) - var(--espaco-6)); }
+.msg-cabeca { display: flex; align-items: center; min-height: var(--tamanho-linha); border-bottom: var(--borda-separador); padding: 0px var(--espaco-2) 0px 0px; }
+.msg-cabeca h1 { font-size: var(--letra-titulo-conversa-tamanho); font-weight: var(--letra-titulo-conversa-peso); line-height: var(--letra-titulo-conversa-entrelinha); padding: 0px var(--espaco-1) 0px var(--espaco-4); }
+.msg-busca { position: relative; flex: 1; }
+.msg-busca svg { position: absolute; left: var(--tamanho-lupa-conversas-esquerda); top: var(--tamanho-lupa-conversas-alto); width: var(--tamanho-icone-pequeno); height: var(--tamanho-icone-pequeno); color: var(--cor-texto-medio); }
+/* o campo de busca das conversas na letra de apoio (14), a do campo medido [msg]: com 16, a dica não cabe nos 214 */
+.msg-busca input { width: var(--tamanho-busca-de-conversas); height: var(--tamanho-controle); border: 0; border-radius: var(--raio-campo); background-color: var(--cor-fundo-escolhido); padding: 0px var(--espaco-recuo-busca-de-conversas) 0px var(--espaco-8); margin: var(--espaco-2) 0px var(--espaco-2) 0px; font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); transition: box-shadow var(--transicao-rapida); }
+.msg-busca input:hover { box-shadow: var(--sombra-contorno-campo-sobre); }
+.msg-filtros { display: flex; align-items: center; column-gap: var(--espaco-1); min-height: var(--tamanho-linha); border-bottom: var(--borda-separador); padding: 0px var(--espaco-2) 0px var(--espaco-4); }
+.msg-dentro { display: flex; flex: 1; min-height: 0px; }
+.msg-lista { width: var(--tamanho-coluna-direita); border-right: var(--borda-separador); overflow-y: auto; }
+/* sem conversa aberta, a lista ocupa o cartão (passo 3: nada de painel branco ao lado) */
+.msg-dentro > .msg-lista:only-child { flex: 1; border-right: 0px; }
+.msg-item {
+  width: 100%; display: flex; align-items: flex-start; text-align: left;
+  padding: 0px 0px 0px var(--espaco-3);
+  background-color: var(--cor-transparente);
+}
+.msg-item:hover { background-color: var(--cor-fundo-sobre-conversa); }
+.msg-item[aria-current="true"] { background-color: var(--cor-fundo-escolhido); box-shadow: var(--sombra-barra-do-escolhido); }
+.msg-item .foto { margin: var(--espaco-foto-na-lista-de-conversas) 0px 0px 0px; }
+.msg-item .corpo { flex: 1; padding: var(--espaco-3) var(--espaco-2) var(--espaco-3) var(--espaco-2); border-bottom: var(--borda-separador); min-width: 0px; }
+.msg-item .topo-item { display: flex; justify-content: space-between; column-gap: var(--espaco-1); font-size: var(--letra-corpo-conversa-tamanho); line-height: var(--letra-corpo-conversa-entrelinha); }
+.msg-item .quando { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto-apoio); }
+.msg-item .trecho { color: var(--cor-texto-apoio); line-height: var(--letra-corpo-entrelinha); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.msg-conversa { flex: 1; display: flex; flex-direction: column; min-width: 0px; }
+.msg-conversa-cabeca { min-height: var(--tamanho-cabeca-da-conversa); border-bottom: var(--borda-separador); padding: var(--espaco-fio) var(--espaco-3) var(--espaco-fio) var(--espaco-3); }
+.msg-conversa-cabeca h2 { font-weight: var(--letra-corpo-forte-peso); line-height: var(--letra-corpo-forte-entrelinha); padding: var(--espaco-fio) var(--espaco-2) var(--espaco-fio) var(--espaco-fio); }
+.msg-conversa-cabeca .cinza { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); }
+.fio { flex: 1; overflow-y: auto; padding: var(--espaco-2) 0px var(--espaco-2) 0px; }
+.grupo { display: flex; align-items: center; column-gap: var(--espaco-2); padding: 0px 0px 0px var(--espaco-2); margin: var(--espaco-3) 0px var(--espaco-1) 0px; }
+.grupo-nome { font-weight: var(--letra-corpo-forte-peso); line-height: var(--letra-corpo-forte-entrelinha); }
+.grupo-hora { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto-apoio); }
+.balao { line-height: var(--letra-corpo-entrelinha); padding: 0px var(--espaco-3) 0px var(--espaco-recuo-balao); margin: var(--espaco-1) 0px var(--espaco-1) 0px; white-space: pre-wrap; }
+.balao.cinza { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); }
+.dia { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto-apoio); text-align: center; margin: var(--espaco-3) 0px var(--espaco-1) 0px; }
+.msg-rodape { border-top: var(--borda-separador); padding: var(--espaco-rodape-conversa) var(--espaco-3) var(--espaco-rodape-conversa) var(--espaco-3); }
+.msg-escrever { border-radius: var(--raio-cartao); background-color: var(--cor-fundo-pagina); color: var(--cor-texto-apoio); padding: var(--espaco-3) var(--espaco-3) var(--espaco-3) var(--espaco-3); line-height: var(--letra-corpo-entrelinha); margin: var(--espaco-3) 0px var(--espaco-3) 0px; }
+.msg-pilula {
+  min-height: var(--tamanho-controle); display: inline-flex; align-items: center; column-gap: var(--espaco-1);
+  padding: var(--espaco-2) var(--espaco-3) var(--espaco-2) var(--espaco-3); border-radius: var(--raio-pilula-de-conversas);
+  font-size: var(--letra-corpo-forte-tamanho); font-weight: var(--letra-corpo-forte-peso); line-height: var(--letra-corpo-forte-entrelinha);
+  color: var(--cor-texto-medio);
+  box-shadow: var(--sombra-contorno-pilula);
+  transition: background-color var(--transicao-icone), box-shadow var(--transicao-icone), color var(--transicao-icone);
+}
+.msg-pilula:hover { background-color: var(--cor-fundo-sobre); color: var(--cor-texto); box-shadow: var(--sombra-contorno-pilula-sobre); }
+.msg-pilula:active { background-color: var(--cor-fundo-clique); }
+.msg-pilula[aria-pressed="true"] { background-color: var(--cor-escolhido); color: var(--cor-sobre-acao); box-shadow: none; padding: var(--espaco-meio-passo) var(--espaco-4) var(--espaco-meio-passo) var(--espaco-4); border-radius: var(--raio-redondo); line-height: var(--letra-corpo-entrelinha); }
+.msg-pilula[aria-pressed="true"]:hover { background-color: var(--cor-escolhido-sobre); }
+
+/* ---------- configurações [cfg] ---------- */
+.config { display: flex; align-items: stretch; min-height: calc(100vh - var(--tamanho-barra)); }
+.config-lado { width: var(--tamanho-coluna-ajustes); flex-shrink: 0; background-color: var(--cor-fundo-cartao); padding: var(--espaco-fio) 0px 0px 0px; }
+.config-titulo { display: flex; align-items: flex-start; column-gap: var(--espaco-3); padding: var(--espaco-4) var(--espaco-6) var(--espaco-4) var(--espaco-6); font-size: var(--letra-titulo-pagina-tamanho); font-weight: var(--letra-titulo-pagina-peso); line-height: var(--letra-titulo-pagina-entrelinha); }
+.config-lado .item-esq { min-height: var(--tamanho-linha-alta); padding: var(--espaco-5) var(--espaco-2) var(--espaco-5) var(--espaco-4); color: var(--cor-texto); }
+.config-lado .item-esq[aria-current="true"] { color: var(--cor-escolhido); }
+.config-meio { flex: 1; padding: 0px var(--espaco-4) 0px var(--espaco-4); }
+.config-faixas { width: var(--tamanho-cartao-ajustes); margin: var(--espaco-4) auto 0px auto; }
+.config-faixas > .cartao { margin: 0px 0px 0px 0px; }
+.config-cartao {
+  width: var(--tamanho-cartao-ajustes); margin: var(--espaco-4) auto 0px auto;
+  background-color: var(--cor-fundo-cartao);
+  border: var(--borda-separador); border-radius: var(--raio-cartao);
+  padding: var(--espaco-5) 0px var(--espaco-2) 0px;
+}
+.config-cartao > h2 { font-size: var(--letra-titulo-secao-tamanho); font-weight: var(--letra-titulo-secao-peso); line-height: var(--letra-titulo-secao-entrelinha); color: var(--cor-texto-medio); padding: var(--espaco-1) var(--espaco-6) var(--espaco-1) var(--espaco-6); }
+.config-linha { display: flex; align-items: center; column-gap: var(--espaco-2); padding: var(--espaco-4) var(--espaco-6) var(--espaco-4) var(--espaco-6); border-bottom: var(--borda-separador); }
+.config-linha:last-child { border-bottom: 0; }
+/* dentro de um bloco do formulário (tipos de resposta da campanha): sem o recuo lateral do cartão de configurações */
+.bloco > .config-linha { padding: var(--espaco-3) 0px var(--espaco-3) 0px; }
+.config-linha .rotulo-cfg { flex: 1; min-width: 0px; font-size: var(--letra-corpo-tamanho); line-height: var(--letra-corpo-entrelinha); color: var(--cor-texto-medio); }
+/* o valor de agora à direita fica com no máximo 40% da linha e quebra dentro disso: com a letra de 16, o valor longo
+   (o horário de trabalho) espremia o rótulo e os campos dele */
+.config-linha .valor-cfg { font-size: var(--letra-corpo-tamanho); line-height: var(--letra-corpo-entrelinha); color: var(--cor-texto-apoio); max-width: 40%; text-align: right; }
+.config-linha svg { width: var(--tamanho-icone-pequeno); height: var(--tamanho-icone-pequeno); color: var(--cor-texto-medio); }
+.config-edita { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--espaco-2); row-gap: var(--espaco-2); width: 100%; }
+.config-edita .campo { width: var(--tamanho-campo-curto); }
+.config-bloco { padding: var(--espaco-4) var(--espaco-6) var(--espaco-4) var(--espaco-6); }
+
+/* ---------- avisos e recados no alto (cartão [rede]) ---------- */
+.recado { padding: var(--espaco-3) var(--espaco-6) var(--espaco-3) var(--espaco-6); font-size: var(--letra-corpo-tamanho); line-height: var(--letra-corpo-entrelinha); }
+.recado.erro { color: var(--cor-erro); }
+.vazio { padding: var(--espaco-4) var(--espaco-6) var(--espaco-4) var(--espaco-6); color: var(--cor-texto-apoio); }
+.carregando { padding: var(--espaco-4) var(--espaco-6) var(--espaco-4) var(--espaco-6); color: var(--cor-texto-apoio); }
+
+/* ---------- números (cartão [ini] «Visualizações do perfil 17») ---------- */
+.numeros { display: flex; column-gap: var(--espaco-6); padding: var(--espaco-3) var(--espaco-6) var(--espaco-3) var(--espaco-6); }
+.numero { font-size: var(--letra-numero-tamanho); font-weight: var(--letra-numero-peso); line-height: var(--letra-numero-entrelinha); color: var(--cor-acao); }
+
+/* ---------- passos da campanha (caixa da nota [env]) ---------- */
+.passo { background-color: var(--cor-fundo-cartao); border-radius: var(--raio-cartao); box-shadow: var(--sombra-cartao); padding: var(--espaco-3) var(--espaco-3) var(--espaco-3) var(--espaco-3); margin: var(--espaco-2) 0px 0px 0px; }
+.passo-cabeca { display: flex; align-items: center; justify-content: space-between; column-gap: var(--espaco-2); }
+.grade-2 { display: flex; column-gap: var(--espaco-2); }
+.grade-2 > div { flex: 1; }
+
+/* ---------- modal [modal] o modal de confirmação de verdade «Retirar convite» (vigésima terceira medida, na
+   caixa do gerente; medidas sem texto em desenho/medidas/paginas/modal-confirmacao.json). Um <dialog> aberto no
+   próprio documento. Medido: fundo atrás, caixa (fundo, raio, sombra, sem borda, 320 de largura, largura
+   máxima a da janela), cabeçalho (50 de altura, recuo, linha de baixo, título), botão de fechar (32×32, raio,
+   recuo, a 12 do topo e da direita, cor), texto do corpo, botões (na mesma linha, à direita, 8 entre eles, o
+   último a 16 da borda, os de .bt-contorno e .bt-azul, que são os mesmos valores medidos). NÃO medido, dito
+   em ORIGEM.md: a posição e a altura em janela grande (fica o centro, padrão do navegador para o <dialog>), o
+   recuo do corpo e da linha dos botões fora da direita, e o efeito ao passar o mouse (o dos mesmos botões
+   nas outras páginas). ---------- */
+.modal {
+  width: var(--tamanho-modal); max-width: 100%;
+  padding: 0px; border: 0px;
+  border-radius: var(--raio-cartao);
+  background-color: var(--cor-fundo-cartao); color: var(--cor-texto);
+  box-shadow: var(--sombra-modal);
+}
+/* texto comprido (o texto fixo inteiro no aviso de aprovar): a caixa não passa da altura da janela, como na medida
+   («com a altura da janela» na janela pequena), e só o corpo rola; cabeçalho e botões ficam à vista */
+.modal[open] { display: flex; flex-direction: column; max-height: 100%; }
+.modal-cabeca, .modal-botoes { flex: none; }
+.modal-corpo { overflow-y: auto; }
+.modal .nota { overflow-wrap: anywhere; }
+.modal::backdrop { background-color: var(--cor-fundo-atras-do-modal); }
+.modal-cabeca {
+  position: relative;
+  height: var(--tamanho-cabeca-do-modal);
+  padding: var(--espaco-3) var(--espaco-recuo-fechar-modal) var(--espaco-3) var(--espaco-6);
+  border-bottom: var(--borda-separador);
+}
+.modal-cabeca h2 { font-size: var(--letra-titulo-secao-tamanho); font-weight: var(--letra-titulo-secao-peso); line-height: var(--letra-titulo-secao-entrelinha); color: var(--cor-texto); }
+.modal-fechar { position: absolute; top: var(--tamanho-fechar-modal); right: var(--tamanho-fechar-modal); width: var(--tamanho-controle); height: var(--tamanho-controle); border-radius: var(--raio-botao); padding: var(--espaco-2); }
+.modal-fechar svg { width: var(--tamanho-icone-pequeno); height: var(--tamanho-icone-pequeno); }
+.modal-corpo { padding: var(--espaco-4) var(--espaco-6) 0px var(--espaco-6); }
+.modal-texto { font-size: var(--letra-corpo-tamanho); font-weight: var(--letra-corpo-peso); line-height: var(--letra-corpo-entrelinha); color: var(--cor-texto); overflow-wrap: anywhere; }
+.modal-texto + .modal-texto { padding: var(--espaco-2) 0px 0px 0px; }
+.modal-escolha .campo { width: 100%; }
+.modal-botoes { display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: var(--espaco-2); row-gap: var(--espaco-2); padding: var(--espaco-4) var(--espaco-4) var(--espaco-4) var(--espaco-4); }
+
+/* ---------- a folha de amostras (só no endereço #amostras): a amostra de cada cor e a linha de cada amostra ---------- */
+.amostra-grade { display: flex; flex-wrap: wrap; column-gap: var(--espaco-4); row-gap: var(--espaco-2); }
+.amostra-linha { display: flex; align-items: center; column-gap: var(--espaco-2); }
+.amostra-cor { width: var(--tamanho-controle); height: var(--tamanho-controle); border-radius: var(--raio-campo); box-shadow: var(--sombra-cartao); }
+
+/* ordem prospeccao-desenho-telas-nomes-e-textos@2, passo 5: a explicação que o saber mais pediu, na Ajuda, com o fundo da
+   linha escolhida (mensagens · item escolhido) */
+[data-em-foco="sim"] { background-color: var(--cor-fundo-escolhido); }
+
+/* passo 6: a página de um ajuste só (ajustes-interruptor-ligado: o cabeçalho com voltar e a borda de baixo, o título 16/20
+   peso 600, a frase 14 / 17.5) */
+.cabeca-do-ajuste { padding: var(--espaco-3) var(--espaco-6); border-bottom: var(--borda-separador); }
+.cabeca-do-ajuste .link-azul { display: inline-flex; align-items: center; gap: var(--espaco-2); }
+.corpo-do-ajuste { padding: var(--espaco-4) var(--espaco-6) 0; }
+.titulo-do-ajuste { font-size: var(--letra-titulo-ajuste-tamanho); line-height: var(--letra-titulo-ajuste-entrelinha); font-weight: var(--letra-titulo-ajuste-peso); margin: 0; }
+.frase-do-ajuste { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto-apoio); margin: var(--espaco-1) 0 0; }
+
+/* passo 6: o nome da chave do sistema na barra (a palavra do estado vem do interruptor) */
+.rotulo-da-barra { font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto-apoio); margin-right: var(--espaco-2); }
+
+/* passo 6: na barra do topo, o interruptor do sistema vai sem a palavra do estado (o nome Sistema fica à esquerda, e o trilho
+   e a faixa de sistema desativado dizem o estado), para a busca não ficar espremida na janela de 1024 */
+.chave-da-barra .interruptor-palavra { display: none; }
+
+/* passo 7: o aviso como a notificação da referência (notificacoes · linha): a linha inteira é o controle; ao passar o mouse e
+   ao clicar, o fundo do item da coluna de gerenciar (na notificação não medido); o dispensar é o botão de ícone */
+.aviso-da-lista { display: flex; align-items: flex-start; border-bottom: var(--borda-separador); }
+.notificacao-que-abre { flex: 1; min-width: 0; text-align: left; border: 0; border-bottom: 0; font: inherit; color: inherit; cursor: pointer; transition: background-color var(--transicao-padrao); }
+.notificacao-que-abre:hover { background-color: var(--cor-fundo-sobre); }
+.notificacao-que-abre:active { background-color: var(--cor-fundo-clique); }
+.notificacao-que-abre .corpo p { margin: 0 0 var(--espaco-1) 0; overflow-wrap: anywhere; }
+.aviso-da-lista .bt-icone { margin: var(--espaco-3) var(--espaco-3) 0 0; }
+
+/* passo 8: a data e a hora inteiras na lista de conversas não se cortam */
+.msg-item .quando { white-space: nowrap; flex-shrink: 0; }
+.msg-item .topo-item > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+
+/* passo 9: nada passa do cartão no Registro (endereço, e-mail e texto sem espaço quebram na caixa) */
+.linha-not .corpo, .linha-not .nota { min-width: 0; overflow-wrap: anywhere; }
+.linha-not .hora { white-space: nowrap; flex-shrink: 0; }
+
+/* passo 10: a barra de seleção acima da lista de pessoas (lista-de-pessoas · barra de atos da lista: folga 8 16, fundo do
+   cartão; selecionar todos com o rótulo à vista, 28 de recuo do rótulo até a caixa) */
+.barra-de-selecao { display: flex; align-items: center; justify-content: space-between; column-gap: var(--espaco-4); padding: var(--espaco-2) var(--espaco-4); background-color: var(--cor-fundo-cartao); }
+.selecionar-todos { display: inline-flex; align-items: center; column-gap: var(--espaco-2); font-size: var(--letra-apoio-tamanho); line-height: var(--letra-apoio-entrelinha); color: var(--cor-texto); }
+[data-situacao-membro] p { margin: 0; }
+
+/* passo 10 (regra f): a lista sem nada mostra, no lugar do primeiro item e no mesmo desenho (secao-com-itens · item da lista
+   com imagem: folga 12 0, a foto de 48 e 8 até o texto), um link que cria o primeiro */
+.item-vazio { display: flex; align-items: center; column-gap: var(--espaco-2); padding: var(--espaco-3) 0; list-style: none; }
+.foto-vazia { width: var(--tamanho-foto-48); height: var(--tamanho-foto-48); border-radius: var(--raio-redondo); background-color: var(--cor-fundo-clique); flex-shrink: 0; }
+
+/* passo 10: as abas das partes do formulário da campanha (as abas da referência, minha-rede · aba escolhida) */
+.abas-do-formulario { margin: 0 0 var(--espaco-3) 0; }
+[data-parte][hidden] { display: none; }
+
+/* passo 10: a caixa de selecionar todos leva o rótulo ao lado, e por isso não tem a largura fixa da caixa de cada linha */
+.caixa-sel.selecionar-todos { width: auto; height: auto; justify-content: flex-start; }
+
+/* passo 11: a opção escolhida que não cabe na caixa de escolha termina em reticências (o nome longo de uma campanha) */
+select.campo { text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
+/* passo 11 (R9, nada amontoado): o saber mais fica na linha dele, embaixo do campo ou do controle */
+[data-saber-mais] { display: block; margin-top: var(--espaco-1); }
+.frase-do-ajuste [data-saber-mais] { display: inline; margin-top: 0; }
+.aviso-da-lista .bt-icone { margin-left: var(--espaco-2); }

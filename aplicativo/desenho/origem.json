@@ -1,0 +1,788 @@
+{
+ "_leia": "Casa única dos valores visuais da tela (versão 2, cópia da montagem do LinkedIn página por página). GERADO por testes/gerar-origem.mjs; não editar à mão. Cada valor aponta para a página de referência (cópia local do gerente, fora do repositório) e o lugar nela; as medidas sem texto estão em desenho/medidas/paginas/. O teste testes/percorrer-telas.mjs confere cada estilo computado da tela contra «valores».",
+ "arquivos": {
+  "minha-rede": "medidas/paginas/minha-rede.json (cópia minha-rede.html da caixa do gerente, aberta no navegador sem janela em 20/11/2026, janela 1280×900)",
+  "convites-recebidos": "medidas/paginas/convites-recebidos.json (cópia convites-recebidos.html da caixa do gerente, aberta no navegador sem janela em 20/11/2026, janela 1280×900)",
+  "convites-enviados": "medidas/paginas/convites-enviados.json (cópia convites-enviados.html da caixa do gerente, aberta no navegador sem janela em 20/11/2026, janela 1280×900)",
+  "conexoes": "medidas/paginas/conexoes.json (cópia conexoes.html da caixa do gerente, aberta no navegador sem janela em 20/11/2026, janela 1280×900)",
+  "mensagens": "medidas/paginas/mensagens.json (cópia mensagens.html da caixa do gerente, aberta no navegador sem janela em 20/11/2026, janela 1280×900)",
+  "notificacoes": "medidas/paginas/notificacoes.json (cópia notificacoes.html da caixa do gerente, aberta no navegador sem janela em 20/11/2026, janela 1280×900)",
+  "configuracoes": "medidas/paginas/configuracoes.json (cópia configuracoes.html da caixa do gerente, aberta no navegador sem janela em 20/11/2026, janela 1280×900)",
+  "busca-pessoas": "medidas/paginas/busca-pessoas.json (cópia busca-pessoas.html da caixa do gerente, aberta no navegador sem janela em 20/11/2026, janela 1280×900)",
+  "inicio": "medidas/paginas/inicio.json (cópia inicio.html da caixa do gerente, aberta no navegador sem janela em 20/11/2026, janela 1280×900)",
+  "perfil": "medidas/paginas/perfil.json (cópia perfil.html da caixa do gerente, aberta no navegador sem janela em 20/11/2026, janela 1280×900)",
+  "modal-confirmacao": "medidas/paginas/modal-confirmacao.json (vigésima terceira medida do gerente (medidas-pagina-de-verdade/2026-11-19-envio-a-mao-contato-1.md, na caixa do gerente, fora do repositório): o modal de confirmação de verdade «Retirar convite», aberto na lista de convites enviados e fechado por «Cancelar», sem retirar; página de verdade, janela 564×507, 20/11/2026)"
+ },
+ "valores": [
+  {
+   "prop": "borda",
+   "valor": "1px solid rgba(0, 0, 0, 0.3)",
+   "uso": "input",
+   "fonte": "minha-rede · «campo de busca global»; mensagens · «divisa entre pílulas»"
+  },
+  {
+   "prop": "borda",
+   "valor": "1px solid rgba(0, 0, 0, 0.75)",
+   "uso": "input#pesquisar-contato.campo",
+   "fonte": "conexoes · «campo «Pesquisar nome»»; perfil · select em (411, 3187) 323×32"
+  },
+  {
+   "prop": "borda",
+   "valor": "1px solid rgba(140, 140, 140, 0.2)",
+   "uso": "header.topo",
+   "fonte": "minha-rede · «divisa vertical da barra»; conexoes · «divisa do cabeçalho»"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgb(0, 65, 130)",
+   "uso": "button#ok-fila.bt-azul",
+   "fonte": "minha-rede · «botão contorno «Resolver agora»» (ao passar o mouse); convites-recebidos · «botão «Aceitar»» (ao passar o mouse)"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgb(0, 76, 51)",
+   "uso": "button.aba",
+   "fonte": "minha-rede · «aba escolhida» (ao passar o mouse); convites-recebidos · «aba escolhida «Recebidos»» (ao passar o mouse)"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgb(1, 117, 79)",
+   "uso": "button.aba",
+   "fonte": "minha-rede · «aba escolhida»; convites-recebidos · «aba escolhida «Recebidos»»"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgb(1, 55, 38)",
+   "uso": "button.aba",
+   "fonte": "minha-rede · «aba escolhida» (ao clicar); convites-recebidos · «aba escolhida «Recebidos»» (ao clicar)"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgb(10, 102, 194)",
+   "uso": "div#marca.marca",
+   "fonte": "minha-rede · «marca da barra (34px)»; convites-recebidos · «botão «Aceitar»»"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgb(102, 102, 102)",
+   "uso": "p.via",
+   "fonte": "notificacoes · «linha «Via Premium» (12px)»; inicio · p em (912, 173) 35×18"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgb(203, 17, 45)",
+   "uso": "span.selo",
+   "fonte": "minha-rede · «selo vermelho do item da barra»; convites-recebidos · span em (402, 4) 16×16"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgb(237, 243, 248)",
+   "uso": "input",
+   "fonte": "mensagens · «campo «Pesquisar mensagens»»; inicio · div em (317, 2045) 550×70"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgb(244, 242, 238)",
+   "uso": "html",
+   "fonte": "mensagens · «círculo de seleção 28»; configuracoes · «pilha de cartões»"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgb(255, 255, 255)",
+   "uso": "header.topo",
+   "fonte": "minha-rede · «selo vermelho do item da barra»; convites-recebidos · «faixa das pílulas»"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgb(5, 118, 66)",
+   "uso": "papel --cor-ligado",
+   "fonte": "ajustes-interruptor-ligado · «trilho do interruptor ligado»"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(0, 0, 0, 0.08)",
+   "uso": "button.msg-item",
+   "fonte": "mensagens · div em (76, 172) 312×92 (ao passar o mouse)"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(0, 0, 0, 0.3)",
+   "uso": "button#trazer-busca-contatos.bt-contorno.p14",
+   "fonte": "mensagens · «botão «Enviar» desligado»; inicio · figure em (317, 1495) 550×550"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(0, 0, 0, 0.6)",
+   "uso": "p.sobre",
+   "fonte": "minha-rede · «item da coluna de gerenciar»; convites-recebidos · «linha de cima (12px)»"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(0, 0, 0, 0.75)",
+   "uso": "button.menu-item",
+   "fonte": "minha-rede · «item da barra, parado (botão)»; convites-recebidos · «aba «Enviados»»"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(0, 0, 0, 0.9)",
+   "uso": "html",
+   "fonte": "minha-rede · «barra global»; convites-recebidos · «cartão do cabeçalho «Gerenciar convites»»"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(0, 0, 0, 0)",
+   "uso": "div#marca.marca",
+   "fonte": "minha-rede · «barra global»; convites-recebidos · «cartão do cabeçalho «Gerenciar convites»»"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(140, 140, 140, 0.1)",
+   "uso": "button.bt-icone",
+   "fonte": "minha-rede · «campo de busca global» (ao passar o mouse); convites-recebidos · «aba escolhida «Recebidos»» (ao passar o mouse)"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(140, 140, 140, 0.2)",
+   "uso": "button.bt-icone",
+   "fonte": "minha-rede · «campo de busca global» (ao clicar); convites-recebidos · «aba escolhida «Recebidos»» (ao clicar)"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(140, 140, 140, 0.3)",
+   "uso": "button.pilula",
+   "fonte": "convites-recebidos · «pílula» (ao passar o mouse); notificacoes · «pílula «Vagas»» (ao passar o mouse)"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(140, 140, 140, 0.4)",
+   "uso": "button.pilula",
+   "fonte": "convites-recebidos · «pílula» (ao clicar); notificacoes · «pílula «Vagas»» (ao clicar)"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(255, 255, 255, 0.6)",
+   "uso": "button.pilula",
+   "fonte": "convites-recebidos · «pílula escolhida» (ao clicar); mensagens · «pílula escolhida «Focadas»» (ao clicar)"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(255, 255, 255, 0)",
+   "uso": "input",
+   "fonte": "minha-rede · «campo de busca global»; convites-recebidos · «aba escolhida «Recebidos»»"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(55, 143, 233, 0.1)",
+   "uso": "button#montar-fila.bt-contorno.p14",
+   "fonte": "minha-rede · «botão contorno «Resolver agora»» (ao passar o mouse); convites-recebidos · «botão «Aceitar»» (ao passar o mouse)"
+  },
+  {
+   "prop": "cor",
+   "valor": "rgba(55, 143, 233, 0.2)",
+   "uso": "button#montar-fila.bt-contorno.p14",
+   "fonte": "minha-rede · «botão contorno «Resolver agora»» (ao clicar); convites-recebidos · «botão «Aceitar»» (ao clicar)"
+  },
+  {
+   "prop": "entrelinha",
+   "valor": "15px",
+   "uso": "span.selo",
+   "fonte": "minha-rede · «selo vermelho do item da barra»; convites-recebidos · «linha de cima (12px)»"
+  },
+  {
+   "prop": "entrelinha",
+   "valor": "16px",
+   "uso": "button.msg-pilula",
+   "fonte": "mensagens · «pílula «Vagas»»"
+  },
+  {
+   "prop": "entrelinha",
+   "valor": "17.5px",
+   "uso": "html",
+   "fonte": "minha-rede · «barra global»; convites-recebidos · «cartão do cabeçalho «Gerenciar convites»»"
+  },
+  {
+   "prop": "entrelinha",
+   "valor": "18px",
+   "uso": "p.cinza",
+   "fonte": "mensagens · «cargo na cabeça da conversa»; inicio · p em (912, 173) 35×18"
+  },
+  {
+   "prop": "entrelinha",
+   "valor": "20px",
+   "uso": "button.aba",
+   "fonte": "minha-rede · «título do cartão de gerenciar»; convites-recebidos · «rótulo da aba escolhida»"
+  },
+  {
+   "prop": "entrelinha",
+   "valor": "21px",
+   "uso": "papel --letra-linha-do-item",
+   "fonte": "secao-com-itens · «segunda linha do item»"
+  },
+  {
+   "prop": "entrelinha",
+   "valor": "22.5px",
+   "uso": "h1.cartao-titulo-18",
+   "fonte": "convites-recebidos · «título «Gerenciar convites» (18px)»; conexoes · «título «N conexões» (18px)»"
+  },
+  {
+   "prop": "entrelinha",
+   "valor": "24px",
+   "uso": "h1",
+   "fonte": "mensagens · «cartão das mensagens»"
+  },
+  {
+   "prop": "entrelinha",
+   "valor": "25px",
+   "uso": "div.foto.f72",
+   "fonte": "notificacoes · «nome do perfil (20px)»; configuracoes · «título do cartão (20px)»"
+  },
+  {
+   "prop": "entrelinha",
+   "valor": "37.5px",
+   "uso": "div.config-titulo",
+   "fonte": "configuracoes · «título «Configurações» (30px)»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "0px",
+   "uso": "html",
+   "fonte": "minha-rede · «barra global»; convites-recebidos · «cartão do cabeçalho «Gerenciar convites»»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "10px",
+   "uso": "div.msg-rodape",
+   "fonte": "mensagens · «rodapé»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "12px",
+   "uso": "div#busca.busca",
+   "fonte": "minha-rede · «campo de busca global»; convites-recebidos · «folga do cabeçalho»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "16px",
+   "uso": "button.aba",
+   "fonte": "minha-rede · «campo de busca global»; convites-recebidos · «folga do cabeçalho»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "18px",
+   "uso": "div.foto.f56",
+   "fonte": "mensagens · item em y 172; foto 56 em y 190"
+  },
+  {
+   "prop": "espaco",
+   "valor": "1px",
+   "uso": "div.msg-conversa-cabeca",
+   "fonte": "mensagens · «campo «Pesquisar mensagens»»; configuracoes · «coluna lateral 240»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "20px",
+   "uso": "header.topo",
+   "fonte": "convites-recebidos · «folga do cabeçalho»; conexoes · «título «N conexões» (18px)»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "24px",
+   "uso": "div.pagina",
+   "fonte": "minha-rede · «título do cartão de gerenciar»; convites-recebidos · «faixa das pílulas»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "28px",
+   "uso": "input",
+   "fonte": "mensagens · «campo «Pesquisar mensagens»»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "32px",
+   "uso": "input",
+   "fonte": "conexoes · «campo «Pesquisar nome»»; mensagens · «campo «Pesquisar mensagens»»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "40px",
+   "uso": "input",
+   "fonte": "minha-rede · «campo de busca global»; convites-recebidos · input em (66, 9) 280×34"
+  },
+  {
+   "prop": "espaco",
+   "valor": "48px",
+   "uso": "header.modal-cabeca",
+   "fonte": "mensagens · «caixa de escrever»; busca-pessoas · «faixa da linha 12px»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "4px",
+   "uso": "span.selo",
+   "fonte": "minha-rede · «selo vermelho do item da barra»; convites-recebidos · «linha do título»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "56px",
+   "uso": "p.balao",
+   "fonte": "mensagens · «balão de texto»; perfil · div em (972, 209) 106×40"
+  },
+  {
+   "prop": "espaco",
+   "valor": "6px",
+   "uso": "button.menu-item",
+   "fonte": "mensagens · «pílula escolhida «Focadas»»"
+  },
+  {
+   "prop": "espaco",
+   "valor": "8px",
+   "uso": "input",
+   "fonte": "minha-rede · «campo de busca global»; convites-recebidos · «linha do título»"
+  },
+  {
+   "prop": "fonte",
+   "valor": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Ubuntu, Oxygen, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"",
+   "uso": "html",
+   "fonte": "minha-rede · «barra global»; convites-recebidos · «cartão do cabeçalho «Gerenciar convites»»"
+  },
+  {
+   "prop": "peso",
+   "valor": "400",
+   "uso": "html",
+   "fonte": "minha-rede · «barra global»; convites-recebidos · «cartão do cabeçalho «Gerenciar convites»»"
+  },
+  {
+   "prop": "peso",
+   "valor": "600",
+   "uso": "span.selo",
+   "fonte": "minha-rede · «selo vermelho do item da barra»; convites-recebidos · «rótulo da aba escolhida»"
+  },
+  {
+   "prop": "raio",
+   "valor": "0px",
+   "uso": "html",
+   "fonte": "minha-rede · «barra global»; convites-recebidos · «cartão do cabeçalho «Gerenciar convites»»"
+  },
+  {
+   "prop": "raio",
+   "valor": "12px",
+   "uso": "span.selo",
+   "fonte": "minha-rede · «selo vermelho do item da barra»; convites-recebidos · span em (402, 4) 16×16"
+  },
+  {
+   "prop": "raio",
+   "valor": "16px",
+   "uso": "button.pilula",
+   "fonte": "convites-recebidos · «pílula escolhida»; notificacoes · «pílula escolhida «Todas»»"
+  },
+  {
+   "prop": "raio",
+   "valor": "19.9px",
+   "uso": "button.msg-pilula",
+   "fonte": "mensagens · «pílula «Vagas»»"
+  },
+  {
+   "prop": "raio",
+   "valor": "24px",
+   "uso": "button#ok-fila.bt-azul",
+   "fonte": "minha-rede · «botão contorno «Resolver agora»»; convites-recebidos · «botão «Aceitar»»"
+  },
+  {
+   "prop": "raio",
+   "valor": "4px",
+   "uso": "button.bt-fantasma",
+   "fonte": "minha-rede · «botão «Exibir tudo»»; convites-recebidos · «botão «Ignorar»»"
+  },
+  {
+   "prop": "raio",
+   "valor": "8px",
+   "uso": "section.cartao",
+   "fonte": "minha-rede · «cartão da coluna de gerenciar»; convites-enviados · «caixa da nota do convite»"
+  },
+  {
+   "prop": "raio",
+   "valor": "999px",
+   "uso": "input",
+   "fonte": "minha-rede · «campo de busca global»; convites-recebidos · «botão por fora do «Ignorar»»"
+  },
+  {
+   "prop": "sombra",
+   "valor": "none",
+   "uso": "html",
+   "fonte": "minha-rede · «barra global»; convites-recebidos · «cartão do cabeçalho «Gerenciar convites»»"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgb(0, 65, 130) 0px 0px 0px 1px inset",
+   "uso": "button#montar-fila.bt-contorno.p14",
+   "fonte": "minha-rede · «botão contorno «Resolver agora»» (ao clicar); convites-recebidos · «botão «Aceitar»» (ao clicar)"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgb(0, 65, 130) 0px 0px 0px 2px inset",
+   "uso": "button#montar-fila.bt-contorno.p14",
+   "fonte": "minha-rede · «botão contorno «Resolver agora»» (ao passar o mouse); convites-recebidos · «botão «Aceitar»» (ao passar o mouse)"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgb(0, 76, 51) 0px 0px 0px 1px inset",
+   "uso": "button.pilula",
+   "fonte": "convites-recebidos · «pílula escolhida» (ao passar o mouse); notificacoes · «pílula escolhida «Todas»» (ao passar o mouse)"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgb(1, 117, 79) 4px 0px 0px 0px inset",
+   "uso": "button.msg-item",
+   "fonte": "mensagens · div em (76, 172) 312×92"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgb(10, 102, 194) 0px 0px 0px 1px inset",
+   "uso": "button#montar-fila.bt-contorno.p14",
+   "fonte": "minha-rede · «botão contorno «Resolver agora»»; convites-recebidos · «botão «Aceitar»»"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgba(0, 0, 0, 0.3) 0px 0px 0px 1px inset",
+   "uso": "button.pilula",
+   "fonte": "convites-recebidos · «pílula»; mensagens · «pílula «Vagas»»"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgba(0, 0, 0, 0.45) 0px 0px 0px 1px inset",
+   "uso": "button.pilula",
+   "fonte": "convites-recebidos · «pílula» (ao clicar); notificacoes · «pílula «Vagas»» (ao clicar)"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgba(0, 0, 0, 0.45) 0px 0px 0px 2px inset",
+   "uso": "button.pilula",
+   "fonte": "convites-recebidos · «pílula» (ao passar o mouse); mensagens · «pílula «Vagas»» (ao passar o mouse)"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgba(0, 0, 0, 0.6) 0px 0px 0px 1px inset",
+   "uso": "papel --sombra-anel-da-opcao",
+   "fonte": "ajustes-escolha-a · «anel da opção»"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgba(0, 0, 0, 0.75) 0px 0px 0px 1px inset",
+   "uso": "papel --sombra-trilho-desligado",
+   "fonte": "ajustes-interruptor-desligado · «trilho do interruptor desligado»"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgba(0, 0, 0, 0.9) 0px 0px 0px 2px inset",
+   "uso": "papel --sombra-contorno-campo-sobre",
+   "fonte": "mensagens · «campo «Pesquisar mensagens»» (ao passar o mouse)"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgba(140, 140, 140, 0.2) 0px 0px 0px 1px",
+   "uso": "section.cartao",
+   "fonte": "minha-rede · «cartão da coluna de gerenciar»; convites-enviados · «caixa da nota do convite»"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgba(140, 140, 140, 0.2) 0px 0px 0px 1px, rgba(0, 0, 0, 0.3) 0px 4px 4px 0px",
+   "uso": "div#resultados-busca.resultados-busca",
+   "fonte": "mensagens · «menu flutuante (sombra)»"
+  },
+  {
+   "prop": "sombra",
+   "valor": "rgba(140, 140, 140, 0.2) 0px 0px 1px 0px, rgba(0, 0, 0, 0.3) 0px 4px 12px 0px",
+   "uso": "dialog#modal.modal",
+   "fonte": "modal-confirmacao · «caixa do modal (dialog)»; inicio · span em (819, 206) 32×32"
+  },
+  {
+   "prop": "tamanho",
+   "valor": "12px",
+   "uso": "span.selo",
+   "fonte": "minha-rede · «selo vermelho do item da barra»; convites-recebidos · «linha de cima (12px)»"
+  },
+  {
+   "prop": "tamanho",
+   "valor": "14px",
+   "uso": "html",
+   "fonte": "minha-rede · «barra global»; convites-recebidos · «cartão do cabeçalho «Gerenciar convites»»"
+  },
+  {
+   "prop": "tamanho",
+   "valor": "16px",
+   "uso": "button.aba",
+   "fonte": "minha-rede · «título do cartão de gerenciar»; convites-recebidos · «rótulo da aba escolhida»"
+  },
+  {
+   "prop": "tamanho",
+   "valor": "18px",
+   "uso": "h1.cartao-titulo-18",
+   "fonte": "convites-recebidos · «título «Gerenciar convites» (18px)»; conexoes · «título «N conexões» (18px)»"
+  },
+  {
+   "prop": "tamanho",
+   "valor": "20px",
+   "uso": "div.foto.f72",
+   "fonte": "notificacoes · «nome do perfil (20px)»; configuracoes · «título do cartão (20px)»"
+  },
+  {
+   "prop": "tamanho",
+   "valor": "30px",
+   "uso": "div.config-titulo",
+   "fonte": "configuracoes · «título «Configurações» (30px)»"
+  },
+  {
+   "prop": "transicao",
+   "valor": "0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+   "uso": "button.pilula",
+   "fonte": "convites-recebidos · «pílula escolhida»; notificacoes · «pílula escolhida «Todas»»"
+  },
+  {
+   "prop": "transicao",
+   "valor": "all 0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+   "uso": "papel --transicao-padrao",
+   "fonte": "minha-rede · «botão contorno «Resolver agora»» (box-shadow 0.216s cubic-bezier(0.34, 0, 0.21, 1))"
+  },
+  {
+   "prop": "transicao",
+   "valor": "background-color 0.084s cubic-bezier(0.34, 0, 0.21, 1)",
+   "uso": "papel --transicao-rapida",
+   "fonte": "ajustes-interruptor-ligado · «trilho do interruptor ligado»"
+  },
+  {
+   "prop": "transicao",
+   "valor": "background-color 0.167s cubic-bezier(0.4, 0, 0.2, 1)",
+   "uso": "button.bt-icone",
+   "fonte": "mensagens · «botão de ícone 40»"
+  },
+  {
+   "prop": "transicao",
+   "valor": "background-color 0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+   "uso": "button.aba",
+   "fonte": "minha-rede · «item da coluna de gerenciar»; convites-recebidos · «aba escolhida «Recebidos»»"
+  },
+  {
+   "prop": "transicao",
+   "valor": "box-shadow 0.084s cubic-bezier(0.34, 0, 0.21, 1)",
+   "uso": "input",
+   "fonte": "mensagens · «campo «Pesquisar mensagens»»"
+  },
+  {
+   "prop": "transicao",
+   "valor": "box-shadow 0.167s cubic-bezier(0.4, 0, 0.2, 1)",
+   "uso": "button.bt-icone",
+   "fonte": "mensagens · «botão de ícone 40»"
+  },
+  {
+   "prop": "transicao",
+   "valor": "box-shadow 0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+   "uso": "button#montar-fila.bt-contorno.p14",
+   "fonte": "minha-rede · «botão contorno «Resolver agora»»; convites-recebidos · «botão «Aceitar»»"
+  },
+  {
+   "prop": "transicao",
+   "valor": "color 0.167s cubic-bezier(0.4, 0, 0.2, 1)",
+   "uso": "button.bt-icone",
+   "fonte": "mensagens · «botão de ícone 40»"
+  },
+  {
+   "prop": "transicao",
+   "valor": "color 0.216s cubic-bezier(0.34, 0, 0.21, 1)",
+   "uso": "span.rotulo-menu",
+   "fonte": "minha-rede · «rótulo do item da barra, parado»; convites-recebidos · span em (383, 30) 30×16"
+  },
+  {
+   "prop": "transicao",
+   "valor": "left 0.084s cubic-bezier(0.34, 0, 0.21, 1)",
+   "uso": "papel --transicao-rapida",
+   "fonte": "ajustes-interruptor-ligado · «trilho do interruptor ligado»"
+  }
+ ],
+ "medidas_de_caixa": [
+  {
+   "o_que": "traço embaixo da aba escolhida",
+   "valor": "2px de altura, fundo rgb(1, 117, 79), largura da aba, embaixo",
+   "fonte": "minha-rede · aba escolhida «Amplie sua rede», ::after (153,766×2, absolute, bottom 0px, left 0px)"
+  },
+  {
+   "o_que": "traço embaixo do item escolhido da barra",
+   "valor": "80px × 2px, fundo rgba(0, 0, 0, 0.9)",
+   "fonte": "minha-rede · item da barra «Minha rede», ::after (80×2, absolute, bottom 0px, left 0px; transição transform 0.216s cubic-bezier(0.34, 0, 0.21, 1))"
+  },
+  {
+   "o_que": "barra à esquerda do item escolhido da coluna",
+   "valor": "4px de largura, altura do item (64px), fundo rgb(1, 117, 79)",
+   "fonte": "configuracoes · item escolhido «Preferências da conta», ::after (4×64, absolute, bottom 0px, left 0px)"
+  },
+  {
+   "o_que": "lupa dentro do campo de busca global",
+   "valor": "left 16px, top 9px",
+   "fonte": "minha-rede · lupa 16×16 em (82, 18); campo em (66, 9): 82−66 = 16; 18−9 = 9"
+  },
+  {
+   "o_que": "selo vermelho sobre o ícone do item da barra",
+   "valor": "left 44px, top 4px",
+   "fonte": "minha-rede · selo 16×16 em (402, 4); item em (358, 0): 402−358 = 44"
+  },
+  {
+   "o_que": "lupa dentro do campo «Pesquisar mensagens»",
+   "valor": "left 9px, top 16px",
+   "fonte": "mensagens · lupa em (204, 92); campo em (195, 84); faixa da cabeça em y 76: 204−195 = 9; 92−76 = 16"
+  },
+  {
+   "o_que": "lista que abre embaixo do campo de busca global",
+   "valor": "top 34px (logo abaixo do campo de 34px), largura 552px, sombra do menu flutuante",
+   "fonte": "minha-rede e mensagens · campo de busca global 280×34; menu flutuante das mensagens (sombra rgba(140, 140, 140, 0.2) 0px 0px 0px 1px, rgba(0, 0, 0, 0.3) 0px 4px 4px 0px); largura da coluna 552 de notificações"
+  },
+  {
+   "o_que": "altura do cartão das mensagens",
+   "valor": "100vh − 76px",
+   "fonte": "mensagens · cartão das mensagens em y 76 com 824 de altura na janela de 900: vai até o pé da janela"
+  },
+  {
+   "o_que": "altura da coluna lateral das configurações",
+   "valor": "100vh − 52px",
+   "fonte": "configuracoes · coluna lateral 240 em y 52 com 848 de altura na janela de 900"
+  },
+  {
+   "o_que": "folga do alto da página",
+   "valor": "24px",
+   "fonte": "minha-rede · barra global até y 52; primeiro cartão em y 76: 76−52 = 24"
+  },
+  {
+   "o_que": "vão entre colunas",
+   "valor": "24px",
+   "fonte": "minha-rede · coluna de gerenciar de 76 a 388; coluna principal em 412: 412−388 = 24"
+  },
+  {
+   "o_que": "vão entre cartões da coluna estreita",
+   "valor": "8px",
+   "fonte": "inicio · cartão 216 até y 318; próximo em y 326"
+  },
+  {
+   "o_que": "vão entre cartões da coluna principal de «Minha rede»",
+   "valor": "16px",
+   "fonte": "minha-rede · cartão das abas até y 124; cartão de convites em y 140"
+  },
+  {
+   "o_que": "folga do alto da foto no item da lista de conversas",
+   "valor": "18px",
+   "fonte": "mensagens · item em y 172; foto 56 em y 190"
+  },
+  {
+   "o_que": "campo de busca global depois da marca",
+   "valor": "12px",
+   "fonte": "minha-rede · marca 34 de x 20 a 54; campo em x 66"
+  },
+  {
+   "o_que": "divisa vertical depois dos itens da barra",
+   "valor": "8px",
+   "fonte": "minha-rede · a lista de itens da barra começa com folga de 8px à esquerda; a divisa usa a mesma folga (a posição exata da divisa no LinkedIn depende do «Eu», que não existe aqui)"
+  }
+ ],
+ "icones": [
+  {
+   "icone": "magnifying-glass-outline-small",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "house-fill-medium",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "people-two-outline-medium",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "message-outline-medium",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "bell-outline-medium",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "chevron-right-outline-small",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "xmark-outline-small",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "video-outline-medium",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "paper-plane-diagonal-outline-feed-compact",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "plus-outline-small",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "square-info-outline-small",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "close-medium",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "bell-fill-medium",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "compose-medium",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "sales-navigator-medium",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "house-outline-medium",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "gear-outline-medium",
+   "fonte": "medidas/linkedin-icones.json"
+  },
+  {
+   "icone": "clock-outline-small",
+   "fonte": "medidas/paginas/icones.json (cópia busca-pessoas)"
+  },
+  {
+   "icone": "people-two-fill-medium",
+   "fonte": "medidas/paginas/icones.json (cópia conexoes)"
+  },
+  {
+   "icone": "person-outline-medium",
+   "fonte": "medidas/paginas/icones.json (cópia configuracoes)"
+  },
+  {
+   "icone": "newspaper-outline-medium",
+   "fonte": "medidas/paginas/icones.json (cópia configuracoes)"
+  },
+  {
+   "icone": "eye-outline-medium",
+   "fonte": "medidas/paginas/icones.json (cópia configuracoes)"
+  },
+  {
+   "icone": "arrow-right-outline-small",
+   "fonte": "medidas/paginas/icones.json (cópia configuracoes)"
+  },
+  {
+   "icone": "lock-outline-medium",
+   "fonte": "medidas/paginas/icones.json (cópia configuracoes)"
+  },
+  {
+   "icone": "shield-check-outline-medium",
+   "fonte": "medidas/paginas/icones.json (cópia minha-rede)"
+  },
+  {
+   "icone": "arrow-left-outline-medium",
+   "fonte": "medidas/paginas/icones.json (cópia perfil-experiencia)"
+  }
+ ]
+}

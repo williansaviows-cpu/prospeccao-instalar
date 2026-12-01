@@ -1,0 +1,38 @@
+[package]
+name = "prospeccao-motor"
+version = "0.1.0"
+edition = "2021"
+description = "Motor do sistema de prospecção (parte 3): biblioteca e linha de comando, sem tela."
+publish = false
+
+[lib]
+name = "motor"
+path = "src/lib.rs"
+
+[[bin]]
+name = "prospeccao"
+path = "src/bin/prospeccao.rs"
+
+# O programa de ensaio (casos de aceitação contra o LinkedIn de mentira e os mutantes) só existe
+# com a característica «mutantes»: o programa de uso nunca leva o código dos mutantes.
+[[bin]]
+name = "ensaio"
+path = "src/bin/ensaio.rs"
+required-features = ["mutantes"]
+
+[features]
+default = []
+mutantes = []
+
+# Versões exatas; o arquivo de trava (Cargo.lock) guarda a soma de cada uma.
+[dependencies]
+rusqlite = { version = "=0.32.1", features = ["bundled"] }
+serde_json = "=1.0.132"
+chrono = { version = "=0.4.38", default-features = false, features = ["clock", "std"] }
+keyring = { version = "=3.6.1", features = ["apple-native", "windows-native"] }
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+debug = 0

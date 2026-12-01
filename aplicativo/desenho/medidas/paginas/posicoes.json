@@ -1,0 +1,21 @@
+{
+ "_leia": "Medidas que não são estilo de um elemento só: pseudo-elementos (o traço da aba e do item escolhidos, lidos por getComputedStyle(el, '::after') no ponto) e posições tiradas da diferença entre caixas medidas. Cada uma diz a página, o lugar e a conta. Medido em 20/11/2026 nas cópias do gerente, janela 1280×900.",
+ "medidas": [
+  {"o_que": "traço embaixo da aba escolhida", "valor": "2px de altura, fundo rgb(1, 117, 79), largura da aba, embaixo", "pagina": "minha-rede", "lugar": "aba escolhida «Amplie sua rede», ::after (153,766×2, absolute, bottom 0px, left 0px)"},
+  {"o_que": "traço embaixo do item escolhido da barra", "valor": "80px × 2px, fundo rgba(0, 0, 0, 0.9)", "pagina": "minha-rede", "lugar": "item da barra «Minha rede», ::after (80×2, absolute, bottom 0px, left 0px; transição transform 0.216s cubic-bezier(0.34, 0, 0.21, 1))"},
+  {"o_que": "barra à esquerda do item escolhido da coluna", "valor": "4px de largura, altura do item (64px), fundo rgb(1, 117, 79)", "pagina": "configuracoes", "lugar": "item escolhido «Preferências da conta», ::after (4×64, absolute, bottom 0px, left 0px)"},
+  {"o_que": "lupa dentro do campo de busca global", "valor": "left 16px, top 9px", "pagina": "minha-rede", "lugar": "lupa 16×16 em (82, 18); campo em (66, 9): 82−66 = 16; 18−9 = 9"},
+  {"o_que": "selo vermelho sobre o ícone do item da barra", "valor": "left 44px, top 4px", "pagina": "minha-rede", "lugar": "selo 16×16 em (402, 4); item em (358, 0): 402−358 = 44"},
+  {"o_que": "lupa dentro do campo «Pesquisar mensagens»", "valor": "left 9px, top 16px", "pagina": "mensagens", "lugar": "lupa em (204, 92); campo em (195, 84); faixa da cabeça em y 76: 204−195 = 9; 92−76 = 16"},
+  {"o_que": "lista que abre embaixo do campo de busca global", "valor": "top 34px (logo abaixo do campo de 34px), largura 552px, sombra do menu flutuante", "pagina": "minha-rede e mensagens", "lugar": "campo de busca global 280×34; menu flutuante das mensagens (sombra rgba(140, 140, 140, 0.2) 0px 0px 0px 1px, rgba(0, 0, 0, 0.3) 0px 4px 4px 0px); largura da coluna 552 de notificações"},
+  {"o_que": "altura do cartão das mensagens", "valor": "100vh − 76px", "pagina": "mensagens", "lugar": "cartão das mensagens em y 76 com 824 de altura na janela de 900: vai até o pé da janela"},
+  {"o_que": "altura da coluna lateral das configurações", "valor": "100vh − 52px", "pagina": "configuracoes", "lugar": "coluna lateral 240 em y 52 com 848 de altura na janela de 900"},
+  {"o_que": "folga do alto da página", "valor": "24px", "pagina": "minha-rede", "lugar": "barra global até y 52; primeiro cartão em y 76: 76−52 = 24"},
+  {"o_que": "vão entre colunas", "valor": "24px", "pagina": "minha-rede", "lugar": "coluna de gerenciar de 76 a 388; coluna principal em 412: 412−388 = 24"},
+  {"o_que": "vão entre cartões da coluna estreita", "valor": "8px", "pagina": "inicio", "lugar": "cartão 216 até y 318; próximo em y 326"},
+  {"o_que": "vão entre cartões da coluna principal de «Minha rede»", "valor": "16px", "pagina": "minha-rede", "lugar": "cartão das abas até y 124; cartão de convites em y 140"},
+  {"o_que": "folga do alto da foto no item da lista de conversas", "valor": "18px", "pagina": "mensagens", "lugar": "item em y 172; foto 56 em y 190"},
+  {"o_que": "campo de busca global depois da marca", "valor": "12px", "pagina": "minha-rede", "lugar": "marca 34 de x 20 a 54; campo em x 66"},
+  {"o_que": "divisa vertical depois dos itens da barra", "valor": "8px", "pagina": "minha-rede", "lugar": "a lista de itens da barra começa com folga de 8px à esquerda; a divisa usa a mesma folga (a posição exata da divisa no LinkedIn depende do «Eu», que não existe aqui)"}
+ ]
+}

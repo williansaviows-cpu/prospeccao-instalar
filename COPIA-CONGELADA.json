@@ -1,0 +1,968 @@
+{
+ "formato": 1,
+ "o_que_e": "Marca de cópia congelada do sistema de prospecção: esta pasta foi montada por lista de arquivos permitidos, sem histórico e com a instância vazia. Não se atualiza sozinha.",
+ "montada_em": "2026-12-01T10:19:59-03:00",
+ "versao": {
+  "commit": "11a53ade6df461b5fd86916a56a47309d40528ea",
+  "descricao": "11a53ad",
+  "data_do_commit": "2026-12-01T10:05:00-03:00"
+ },
+ "casa_viva": "https://github.com/williansaviows-cpu/prospeccao.git",
+ "lista_de_permitidos": {
+  "origem": "copia/lista-de-permitidos.json do commit",
+  "sha256": "022ac357d56cdafab26f570e5eba47a1c28c2a2d8f8c35ec533f34737ce73d51"
+ },
+ "arquivos": [
+  {
+   "caminho": "CLAUDE.md",
+   "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+   "bytes": 11
+  },
+  {
+   "caminho": "agenda-de-mentira/LEIA.md",
+   "sha256": "926c65171cbdf509ee98499f049546d3114de6009cfeb10370afb9424177872d",
+   "bytes": 8526
+  },
+  {
+   "caminho": "agenda-de-mentira/servidor.py",
+   "sha256": "0d021d3336f4acda5e9a159e516b211609212969134ea206cbcf2ceb3d5c3f6b",
+   "bytes": 44296
+  },
+  {
+   "caminho": "agenda-de-mentira/testes/test_agenda.py",
+   "sha256": "651002d0cad7da27b2df7bda62f7db37d6f1df3e2745214292660f1c49911a47",
+   "bytes": 33241
+  },
+  {
+   "caminho": "aplicativo/Cargo.lock",
+   "sha256": "ce750b0188fc23da64ee6e1c611d2c97c41d2a0f351f7b92d803a219223f3cf0",
+   "bytes": 126466
+  },
+  {
+   "caminho": "aplicativo/Cargo.toml",
+   "sha256": "4ac900a0236576e7220250c61ba898f539b9fe0a93524cbf7d0e655141e8cca6",
+   "bytes": 1628
+  },
+  {
+   "caminho": "aplicativo/LEIA.md",
+   "sha256": "554907569c7e494487b42ba3351d25965dfff0b03f42bb8d07b2a43412bfec1d",
+   "bytes": 89375
+  },
+  {
+   "caminho": "aplicativo/build.rs",
+   "sha256": "487059eaf8a947b80f20a9aacac038a5047b2ad69d2401b827376c67d6fe847f",
+   "bytes": 39
+  },
+  {
+   "caminho": "aplicativo/capabilities/default.json",
+   "sha256": "05c2d9cbcab101aea86d4c41ff7daa9c1d1ec72f62b8588d0c53aff94d546767",
+   "bytes": 88
+  },
+  {
+   "caminho": "aplicativo/cartoes-dos-comandos.md",
+   "sha256": "b83f806940e952e3203f6a7ac0ca74e858991d8ee1a18660b999ead1fb1e4aec",
+   "bytes": 25649
+  },
+  {
+   "caminho": "aplicativo/desenho/ORIGEM.md",
+   "sha256": "4b06c4cc36bc56b4286b179179fd89a92134e8224fb13f8580483df555547e21",
+   "bytes": 52984
+  },
+  {
+   "caminho": "aplicativo/desenho/excecoes.json",
+   "sha256": "148b7eadc7be15a8725cbcac79999a22d807dc1822b8b9ae540113f5e033dec9",
+   "bytes": 16
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/facebook-entrar.json",
+   "sha256": "6a687e87e6119cb81faa60cb86dadc13d3665525bf4b6a2484dab98043613f14",
+   "bytes": 39966
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/instagram-entrar.json",
+   "sha256": "34f166909d74d08562fcdf09de876db541f0cb8704faf9aa706ef31d6169f922",
+   "bytes": 37082
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/linkedin-entrar.json",
+   "sha256": "e285ebef090834fc1a923cc1d7c80cdfe4a33bf42207a3d962ed06a9df214c59",
+   "bytes": 7212
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/linkedin-feed.json",
+   "sha256": "1335943a90ff22ec76b131107394673ad5a2ff3f5d730510d68ff31943e8abd1",
+   "bytes": 5164
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/linkedin-icones.json",
+   "sha256": "b2939a4fefc6fc6fbb7edad6319e98a8518aefd08d06154c166338f8dd13c373",
+   "bytes": 64707
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/linkedin-inicio-publico.json",
+   "sha256": "f38b8a78ec8b18e604b501f45d1e9cbb639f15b062c1cbc9a16e5df68c448fe7",
+   "bytes": 7202
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/linkedin-mensagens-componentes.json",
+   "sha256": "24175b17d3ad6a401f4902172539373d555122f603037315dd68af470a5b4112",
+   "bytes": 9110
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/linkedin-minha-rede.json",
+   "sha256": "35be778938df8cbafb4e833b8460944cea68410736e466d253a2e97de84175fb",
+   "bytes": 2655
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/ajustes-caixa-de-escolha.json",
+   "sha256": "9857a00b9d8a45bc5e2171b64aa503699056831c28727f65c56ace2db01d442c",
+   "bytes": 9548
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/ajustes-escolha-a.json",
+   "sha256": "eef659e7f439895aeb18da108255844964374d6bc329d0e010cfd4cc0f80ebff",
+   "bytes": 12342
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/ajustes-escolha-b.json",
+   "sha256": "02ed6b9c329f47089eac0cfae43f5c626319468ddb94615cf17229583876ae76",
+   "bytes": 7869
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/ajustes-interruptor-desligado.json",
+   "sha256": "d5a1a60b13b13941e70a98465117f48069ed24e665e3e37ac949bac3cf8e0a15",
+   "bytes": 13046
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/ajustes-interruptor-ligado.json",
+   "sha256": "9c6c41cc0ecba8114b3115882d851a93e8e2257d0c0c65cc6f862cfcc7cedee5",
+   "bytes": 19884
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/ajustes-lista-a.json",
+   "sha256": "627d161d14cb71eff90fe4a38afbef1a3ed3c7c03a6160763a9a86f0c72990a1",
+   "bytes": 15390
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/ajustes-lista-b.json",
+   "sha256": "411e78af889de16e0e69ab6b1c8426edc7fa5250c552fc6f68fe63f965ae5c5d",
+   "bytes": 4766
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/busca-pessoas.json",
+   "sha256": "8533af8219ed17cb78904171e308a7f51592e0a923bfa615493a5d39f20ae21b",
+   "bytes": 27673
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/conexoes.json",
+   "sha256": "b51da178f307c4ea8428cbe0345f33abcbc1082f11771046d60d3e44467aaa6f",
+   "bytes": 24516
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/configuracoes.json",
+   "sha256": "1775f70a047c66e6f0e8805371d38f2ef64531b21b9d902bad7cb79669625303",
+   "bytes": 24285
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/convites-enviados.json",
+   "sha256": "aa3239afaae568b918a25e091bf8b473413725b1539c2f2e40fecc7cb577b9aa",
+   "bytes": 13797
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/convites-recebidos.json",
+   "sha256": "7ecc2ed82ee61ac69389f52091d8fbc1a90c8d8c1cfc89b4fd436cbb30d0726b",
+   "bytes": 36984
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/funcao-da-referencia.json",
+   "sha256": "ba33cf674a69a1216ebb71811255129ee1332ea374f13831bbbda847c56ad495",
+   "bytes": 9543
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/icones.json",
+   "sha256": "686a21914aca73927f1b26b9dab8d086e4fc82a3e017a3ea9222335aa9205a6d",
+   "bytes": 7434
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/inicio.json",
+   "sha256": "9e0d4c2864ff75f2abbb34cd769257fab632342683860f6b8a97d84db10bd7d8",
+   "bytes": 15611
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/lista-com-selecao.json",
+   "sha256": "d170bb1b5ec77b280750e91e19920b207e9f400d8a1da686746471f86f207563",
+   "bytes": 14137
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/lista-de-listas.json",
+   "sha256": "5ff054e7e84a4fe34fdab8f5ce60ba2803679f6e8daf132f5193b92b59bfe5a2",
+   "bytes": 11022
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/lista-de-pessoas.json",
+   "sha256": "5f315c512c06d7d31074733241ddd7fff792398b70c44b859940c0992f6a028d",
+   "bytes": 23610
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/lugar-da-referencia.json",
+   "sha256": "d59c87ef2ca48c9dc1ac746e6b38f0a995bf6b4f9dc625d806541e67a2bb604a",
+   "bytes": 22762
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/mensagens.json",
+   "sha256": "9a129031746f573c091899ceea2712294a21769870fc3bb342e3ec227da8a4aa",
+   "bytes": 65202
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/minha-rede.json",
+   "sha256": "46acf279ac22a370a847e5a9bad2682b32ced5f35aaeb650264fd5c7997cab49",
+   "bytes": 48974
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/modal-confirmacao.json",
+   "sha256": "50d52b8b31614443d02afa5df35fb227eafc50151760565003ae675864a21fb4",
+   "bytes": 4915
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/notificacoes.json",
+   "sha256": "81d846bd41c71ba058702ff0cb4a3c7ea0632854e4c8f79d4e2ec0e183a3233c",
+   "bytes": 25296
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/perfil-alto.json",
+   "sha256": "26279b5ca5fdc7cf7dd98d71fc027987d8a4e46ac5f08b378005f0a44b80691d",
+   "bytes": 9967
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/perfil.json",
+   "sha256": "29d93d8794fda8d6e33e6d42abe5acd95c4f1f74842a5d4192f6b99eb11f5598",
+   "bytes": 9601
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/posicoes.json",
+   "sha256": "57d061ca163bdfec9688ba5b36baf55c65f84c586acdcaab3baed162202cc76f",
+   "bytes": 3751
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/paginas/secao-com-itens.json",
+   "sha256": "d8f0440709e28067083d631e8ed3d561db049674c43b072dfd3f6bc4c5eb8951",
+   "bytes": 27180
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/whatsapp-web.json",
+   "sha256": "ab2509af8ce3a8d04ee7079523eb5d0a0208659e1d4cadfc6df44bf219167560",
+   "bytes": 11422
+  },
+  {
+   "caminho": "aplicativo/desenho/medidas/youtube-inicio.json",
+   "sha256": "4a87315f1e7a131bfd16bac32161e02d9568145a2c24dbef64bf3ebabe28a12b",
+   "bytes": 54483
+  },
+  {
+   "caminho": "aplicativo/desenho/origem.json",
+   "sha256": "efb652546a9d05e7044479d089ad67c06dca3d793d3312158d51976cf3a68e54",
+   "bytes": 27614
+  },
+  {
+   "caminho": "aplicativo/icons/icon.png",
+   "sha256": "da2149b30073fcc650596801c4fd942979be27e13572a3c1bbbbd4d6e341eca8",
+   "bytes": 856
+  },
+  {
+   "caminho": "aplicativo/rust-toolchain.toml",
+   "sha256": "928f2ced7ea12731b9a5551f06f6088f9994577f32322b008a37007be103082e",
+   "bytes": 52
+  },
+  {
+   "caminho": "aplicativo/src/bin/local.rs",
+   "sha256": "755872eb4a87db7f61b67259c904fa8e21d627a244d160653eabe8b4d3e828ff",
+   "bytes": 2931
+  },
+  {
+   "caminho": "aplicativo/src/bin/ponte.rs",
+   "sha256": "f60d731a5a036f31dd6aba62362022a7b87563306bef0f76c1f708cbca738a99",
+   "bytes": 35827
+  },
+  {
+   "caminho": "aplicativo/src/lib.rs",
+   "sha256": "42c4316f40806b58ed5daab229caf60d9930c9d7861a25ef5a79d4da0e49bd51",
+   "bytes": 2465
+  },
+  {
+   "caminho": "aplicativo/src/main.rs",
+   "sha256": "12d1afd3cc603f163bea588e7250196f00d2028bf02c1a4be371ba6332c7907d",
+   "bytes": 9105
+  },
+  {
+   "caminho": "aplicativo/src/servidor.rs",
+   "sha256": "48db7181e501f3cb1d6ed7843929d2ede2ae84e681eb9d4e84ea45639f907b71",
+   "bytes": 6235
+  },
+  {
+   "caminho": "aplicativo/src/tela.rs",
+   "sha256": "4c561ad0a28bef82213e181c97d87ab41358eeabd223e23a4c8424b00089427a",
+   "bytes": 122879
+  },
+  {
+   "caminho": "aplicativo/src/uma_copia.rs",
+   "sha256": "5f8c528df630458752ec8d3830baff2088c3790883a5a679f4aa4edf48b94b25",
+   "bytes": 4573
+  },
+  {
+   "caminho": "aplicativo/tauri.conf.json",
+   "sha256": "b6dceefeef1dae68ed8991f0dc4eb1e4c5b00f003dae74b3d6822e8009a9843c",
+   "bytes": 528
+  },
+  {
+   "caminho": "aplicativo/testes/comunicacao-e-nomes.mjs",
+   "sha256": "4c138587c9817f0631de03cccfd4366afef429a58e784f2d111b559c20a8c076",
+   "bytes": 47171
+  },
+  {
+   "caminho": "aplicativo/testes/conferir-regras.mjs",
+   "sha256": "c0b063a502bf376c47e1b35981bdc3bc5f0196becc4841dc867c797565f92233",
+   "bytes": 35583
+  },
+  {
+   "caminho": "aplicativo/testes/desenho-regras.mjs",
+   "sha256": "30c6c56078bff920969611b95d987ec5d74ba91dcc223e3faa2c3442507bddd9",
+   "bytes": 53601
+  },
+  {
+   "caminho": "aplicativo/testes/erros-e-modelo.mjs",
+   "sha256": "25b630a67f7f0bce82b36418124e5ebf3c6a8ac5161d8e3d6ace73487e048468",
+   "bytes": 15025
+  },
+  {
+   "caminho": "aplicativo/testes/gerar-icones.mjs",
+   "sha256": "b8c215f1df596b59ee4d6d668f309199e789c9e2788b6e7cbf4f52701b3fe603",
+   "bytes": 1666
+  },
+  {
+   "caminho": "aplicativo/testes/gerar-origem.mjs",
+   "sha256": "c1fd46962a5f591bd0285b3474fcfae941b2b5e2d21ea15246dc5fdc4b43ff20",
+   "bytes": 16035
+  },
+  {
+   "caminho": "aplicativo/testes/gerar-regras.mjs",
+   "sha256": "f08856c47b8216069456ed197523ee6bd65560a73641f5d62f6e15132b02bdb2",
+   "bytes": 8364
+  },
+  {
+   "caminho": "aplicativo/testes/ia-de-mentira.sh",
+   "sha256": "488277e8dc96184871b85dca1a4b135d8207454635c4e3b33124ecf69d4d2614",
+   "bytes": 4736
+  },
+  {
+   "caminho": "aplicativo/testes/juncao10.mjs",
+   "sha256": "98f30de587ad40eba254aaf260372403c99f036fddb889bac5c7ea7debf0bd50",
+   "bytes": 18638
+  },
+  {
+   "caminho": "aplicativo/testes/juncao11.mjs",
+   "sha256": "c723eeac6e1c4b8eeba697ecea7ed6b080c69a7d21fe364928943373b0916680",
+   "bytes": 27349
+  },
+  {
+   "caminho": "aplicativo/testes/juncao12.mjs",
+   "sha256": "cb88a583d581328efe756834cf9e35bab8a3e93a2b1b2c0a00f482377b3fb75c",
+   "bytes": 21493
+  },
+  {
+   "caminho": "aplicativo/testes/juncao13.mjs",
+   "sha256": "76d33790234eb23ef0b37f351ac2fc0e2a6cdc7038f7fed998bc790b8ae6c58b",
+   "bytes": 16423
+  },
+  {
+   "caminho": "aplicativo/testes/juncao14.mjs",
+   "sha256": "f99ba9b4de3e427dd63e1194dc20ba1875a9dbb03bdcb2544c74b79eb88e9c32",
+   "bytes": 15168
+  },
+  {
+   "caminho": "aplicativo/testes/juncao15.mjs",
+   "sha256": "3e35f1ef72377f06197a62967ccf5f9f82e6d1ebea37bab3bd85bc3680b46e5e",
+   "bytes": 39124
+  },
+  {
+   "caminho": "aplicativo/testes/juncao17.mjs",
+   "sha256": "c6950af79bb5b9994913bf40eef1e66ca5030d07bbbca6a5f1270d89ceb3df77",
+   "bytes": 23613
+  },
+  {
+   "caminho": "aplicativo/testes/juncao18.mjs",
+   "sha256": "7db88a114992aacf76bbd139af27b0d2aec1f37a7a05b6e351e3a469aeb67cf3",
+   "bytes": 3975
+  },
+  {
+   "caminho": "aplicativo/testes/medir-funcao-da-referencia.mjs",
+   "sha256": "1e4e3e1f90c86396759b5591c98048720c46b91f14c52b93dfb85e2ad37712c7",
+   "bytes": 10679
+  },
+  {
+   "caminho": "aplicativo/testes/medir-funcao.mjs",
+   "sha256": "47f43ac18e1388662368808b38c232c2a19280484c4da202213ca94ad8cb096b",
+   "bytes": 19135
+  },
+  {
+   "caminho": "aplicativo/testes/medir-lugar-da-referencia.mjs",
+   "sha256": "d60e801edad8a037accad65a038f772ca460f6b7121279db62eb69d23530fb0a",
+   "bytes": 13785
+  },
+  {
+   "caminho": "aplicativo/testes/medir-lugar.mjs",
+   "sha256": "a26fb74d5d1b5ee182f4b83309b0f95ab36707569e401046beca5cb1a2f71261",
+   "bytes": 24836
+  },
+  {
+   "caminho": "aplicativo/testes/medir-paginas.mjs",
+   "sha256": "158fb4eeb7024e836671ac93e209ee3982524372bab31600205358d1ae2e53f5",
+   "bytes": 6105
+  },
+  {
+   "caminho": "aplicativo/testes/medir-referencias.mjs",
+   "sha256": "01f1a6dcb1cd5c02ab77489c44de69883565623c3ac8423079540f2105484e41",
+   "bytes": 6645
+  },
+  {
+   "caminho": "aplicativo/testes/nomes-do-motor.mjs",
+   "sha256": "716027d9eb5b2c839ed533d148e869e72e6b036feb0d5ba3b4aad13ce6011434",
+   "bytes": 11988
+  },
+  {
+   "caminho": "aplicativo/testes/package-lock.json",
+   "sha256": "3ca8565ec590ab245e5df42a1948960989557345f7e16b3ea78382eaf254ad20",
+   "bytes": 712
+  },
+  {
+   "caminho": "aplicativo/testes/package.json",
+   "sha256": "192ba2d003728372f56e927ba1e4413e6f006e05c726726008324f20be331fde",
+   "bytes": 335
+  },
+  {
+   "caminho": "aplicativo/testes/percorrer-telas.mjs",
+   "sha256": "a8a6b15132d2638af170466526160034d4b30d29b14e70b23efe6cb7f7699c2e",
+   "bytes": 422972
+  },
+  {
+   "caminho": "aplicativo/testes/recortar-medidas.mjs",
+   "sha256": "1bd2a6106abbf1bed93e6bf7a2c925eeb717ddcda852f5c8c98f9dc927f27579",
+   "bytes": 25910
+  },
+  {
+   "caminho": "aplicativo/testes/resumir-funcao.mjs",
+   "sha256": "17080c8673e6d94469e6443a3d466a35c5a2091c3e72f6beef7e47698d854577",
+   "bytes": 1658
+  },
+  {
+   "caminho": "aplicativo/testes/resumir-levantamento.mjs",
+   "sha256": "d1f3a373ed14d52fa832a1810c37a569581012292af480fe4aec835d114e6f41",
+   "bytes": 5610
+  },
+  {
+   "caminho": "aplicativo/testes/resumir-lugar.mjs",
+   "sha256": "a5dd9d23a8b0574fdc5d61092ca685aece943278cbfc762968d5b8d5de824164",
+   "bytes": 1555
+  },
+  {
+   "caminho": "aplicativo/testes/revisao-de-desenho.mjs",
+   "sha256": "8873fdcdbc94599750dd4c6f3e7e7b1c18fe5401b0e44a1a67c07c4491eb9e44",
+   "bytes": 9086
+  },
+  {
+   "caminho": "aplicativo/testes/uma-copia.sh",
+   "sha256": "af46abd6d63f17556149a813bb0cb4bb88d2af190c3125307b9f4d61026a1e0a",
+   "bytes": 4247
+  },
+  {
+   "caminho": "aplicativo/ui/app.js",
+   "sha256": "30dba873dd11c4cef34d4dab6e2ffa5f7dde9bb4e38449d473f412c033ea57dc",
+   "bytes": 333176
+  },
+  {
+   "caminho": "aplicativo/ui/estilo.css",
+   "sha256": "fca78036ad03826f9297c7d8f52645e5399619ddd06bd38df4a5629ed48b6723",
+   "bytes": 46840
+  },
+  {
+   "caminho": "aplicativo/ui/icones.js",
+   "sha256": "b85277fec13cdc803680aef2f6f5b991fdabe23372579e02d462faf2d9cef170",
+   "bytes": 58599
+  },
+  {
+   "caminho": "aplicativo/ui/index.html",
+   "sha256": "fa4b3ecb823e1bb3be0c939de1f0b9aecd1b3b53ad2169a7032f2089f0ead5c1",
+   "bytes": 1400
+  },
+  {
+   "caminho": "aplicativo/ui/regras.css",
+   "sha256": "788e78c13c3cf1ab207c4859d815314f7c838ced9ca7382a821556d1c75ac4e6",
+   "bytes": 7424
+  },
+  {
+   "caminho": "automacoes/LEIA.md",
+   "sha256": "a28028d4a09e7675fe5ab4d675d579f4b765f957a8107b2cfc1512801783ccf8",
+   "bytes": 1172
+  },
+  {
+   "caminho": "automacoes/enviar/cartao.json",
+   "sha256": "b3f362bc45db816e973132c39a59bdf590d7e36b15ad0b25ff9320d490e60153",
+   "bytes": 3310
+  },
+  {
+   "caminho": "automacoes/enviar/fonte.json",
+   "sha256": "d2bbc908362e18b58abe3d94433c80394c4e82d22cb5e078bcb816492d48d6df",
+   "bytes": 180
+  },
+  {
+   "caminho": "automacoes/enviar/teste.md",
+   "sha256": "d2a1cfce2048548126c29227596590cf55db65ced0b9832df4a1a65257ef9e58",
+   "bytes": 1128
+  },
+  {
+   "caminho": "automacoes/ler-respostas/cartao.json",
+   "sha256": "9d304a557bd57563796e5fc84b44e7466e630af4d4de71f7ec7d140fa8dc3baf",
+   "bytes": 4454
+  },
+  {
+   "caminho": "automacoes/ler-respostas/fonte.json",
+   "sha256": "78204379adbed7709917b2905d62d752045b67fd505a8d50408517efdba04b2a",
+   "bytes": 187
+  },
+  {
+   "caminho": "automacoes/ler-respostas/teste.md",
+   "sha256": "3eb414b81508a6880928e8d43a3f31ea867bc49ea2592375fcb5bede9e4f72f6",
+   "bytes": 2062
+  },
+  {
+   "caminho": "automacoes/montar-fila/cartao.json",
+   "sha256": "2af47942910b48ec73aeb0ed1c1058f13aec1783ceee030680d87043bb4c14cc",
+   "bytes": 3243
+  },
+  {
+   "caminho": "automacoes/montar-fila/fonte.json",
+   "sha256": "fdfe4d70f67831a4f9f8ed4aa0e6c376c82ed0dbc43b3b75adc8cec8e8f7c3c8",
+   "bytes": 185
+  },
+  {
+   "caminho": "automacoes/montar-fila/teste.md",
+   "sha256": "8f06b8deec0dc921c3c8cdddad533f7e24117507e851c7162e77cec481b3155e",
+   "bytes": 1310
+  },
+  {
+   "caminho": "extensao/LEIA.md",
+   "sha256": "f8e4a0481a6a678a50631efe9ee81e66549e8af536a583245654742486dc107a",
+   "bytes": 89417
+  },
+  {
+   "caminho": "extensao/cartoes-dos-comandos.md",
+   "sha256": "d1e7d985609f27a8d0e9e57bceef21d80779e3036a206548f4b07c4d82c9415c",
+   "bytes": 8565
+  },
+  {
+   "caminho": "extensao/ligacao/Cargo.lock",
+   "sha256": "c2e745997d67836ebdb8957750d969c2eb4923cfdb27ad9f606dc05a1d1583c9",
+   "bytes": 18032
+  },
+  {
+   "caminho": "extensao/ligacao/Cargo.toml",
+   "sha256": "f239c2d5c2dfb63b9ac10b0ed7e36c7fbee102545ed94e48aadd01444e535b3e",
+   "bytes": 931
+  },
+  {
+   "caminho": "extensao/ligacao/rust-toolchain.toml",
+   "sha256": "928f2ced7ea12731b9a5551f06f6088f9994577f32322b008a37007be103082e",
+   "bytes": 52
+  },
+  {
+   "caminho": "extensao/ligacao/src/bin/ensaio_extensao.rs",
+   "sha256": "e646d32b03d72c1ade4f258c8a2e9cb79c07818e75d6357295454a6eab193349",
+   "bytes": 38801
+  },
+  {
+   "caminho": "extensao/ligacao/src/bin/ponte.rs",
+   "sha256": "bc89c42e1fe7c90281c092ebf07e4d44cd89f86864186e336562741c25bf6281",
+   "bytes": 12479
+  },
+  {
+   "caminho": "extensao/ligacao/src/lib.rs",
+   "sha256": "8cd5a0d0cc326bdc608bd457efe5592873f19bc6ea8c24b0da0bd7cd07e64448",
+   "bytes": 91081
+  },
+  {
+   "caminho": "extensao/manifest.json",
+   "sha256": "28c136ee59dee638a0d284270681ccceb4664e6e90bdb29b46b7472ca22fc20c",
+   "bytes": 1007
+  },
+  {
+   "caminho": "extensao/pagina.js",
+   "sha256": "bd8d551979ef1dd33a7d2f45dcf5eb35933fde69f6f18550b782c3c8bb575b23",
+   "bytes": 105004
+  },
+  {
+   "caminho": "extensao/sw.js",
+   "sha256": "5ec31ca233d8e68f24560e48a73020dd3e5b649bc02d59dcbf8c8ee919c2ce25",
+   "bytes": 68275
+  },
+  {
+   "caminho": "extensao/testes/apoio.mjs",
+   "sha256": "8a12421e88392e4c711021c33ce0168d2db9555c0347e9b5790f7dcbfeb329f8",
+   "bytes": 6736
+  },
+  {
+   "caminho": "extensao/testes/package-lock.json",
+   "sha256": "a936da6c2be6a3ca432939ceb7e26c4bfe42900c83af3913c6f5189899fa8f85",
+   "bytes": 11579
+  },
+  {
+   "caminho": "extensao/testes/package.json",
+   "sha256": "e37c9c54df1cc8b0b6a6fdcdbc3fbe1fe968a2f83014e326ef8b1933da8b05f4",
+   "bytes": 296
+  },
+  {
+   "caminho": "extensao/testes/testes.mjs",
+   "sha256": "c0ba1f2d8cae304c6b2cd1ce9636d6dbf285e14fd8a55a6112f8da5f059ef7c2",
+   "bytes": 293646
+  },
+  {
+   "caminho": "instalar/APRENDIZADOS.md",
+   "sha256": "46c806c00b7447ca3113f1eaa3c7b96c5adde7cec2f92f0b20c032d5d99b5155",
+   "bytes": 14724
+  },
+  {
+   "caminho": "instalar/INSTALAR.md",
+   "sha256": "7975ba4ccd1f3bbcc041ba4a7c363bc3bd3466c6b8343f48c5a3280e8f834935",
+   "bytes": 55650
+  },
+  {
+   "caminho": "instalar/dependencias.json",
+   "sha256": "09c1ce3ef8bcb07152077ca5892c43edaee83a62ad3ebcf27c1bc1d49e6e688c",
+   "bytes": 27956
+  },
+  {
+   "caminho": "instalar/instalar-aplicativo.cartao.md",
+   "sha256": "f1b3fae35b3f3626cde77993702e84ef9687bca86637b56570e76d0cc0a74e56",
+   "bytes": 6069
+  },
+  {
+   "caminho": "instalar/instalar-aplicativo.sh",
+   "sha256": "d5120d3247fcb96c8da2a640f8cc65cd69b17aef5f6a2fbe3827946d3e23ccdf",
+   "bytes": 26174
+  },
+  {
+   "caminho": "instalar/instalar.ps1",
+   "sha256": "6ea3a6d3350dcea6e528427d6436d821864fe14cfd39e7abf8342f7b91ae6fe6",
+   "bytes": 4993
+  },
+  {
+   "caminho": "instalar/instalar.sh",
+   "sha256": "505773540c72cf8614e1eda0c0a57f4fab264773ac3eefcb9883c80885a0e81a",
+   "bytes": 5122
+  },
+  {
+   "caminho": "instalar/reconhecer-maquina.ps1",
+   "sha256": "6bb9de007589ba3a64e6b1556c1a489cfcb3e3f69c1073567a31001fc6a196f3",
+   "bytes": 8503
+  },
+  {
+   "caminho": "instalar/reconhecer-maquina.sh",
+   "sha256": "1b4a1870cd225eb1804d20cfde4f964afa7daca9d5a7f58f9c6a9492f66f31d1",
+   "bytes": 9853
+  },
+  {
+   "caminho": "instalar/testes/aplicativo-instalado.sh",
+   "sha256": "dce5cc5319dd5928a77fb222875b57c4c1b9f5d29af82b6a631cbd42884ee993",
+   "bytes": 13068
+  },
+  {
+   "caminho": "instalar/testes/espaco.sh",
+   "sha256": "a627615bdc53f31cfc0ba67d42d0ccbf2b3d3bf9e9c8f26902b259534af4c1d5",
+   "bytes": 6346
+  },
+  {
+   "caminho": "instalar/testes/instalado-sem-a-pasta.sh",
+   "sha256": "3d6e7b0d7e230786f66763387ae33999213a1076af758d162710055e1cc3bea5",
+   "bytes": 19592
+  },
+  {
+   "caminho": "linkedin-de-mentira/LEIA.md",
+   "sha256": "6a5f8cecf4c6370d851a083b103099e2bf578605c5354b24fb20a1038110c808",
+   "bytes": 17265
+  },
+  {
+   "caminho": "linkedin-de-mentira/TELAS.md",
+   "sha256": "e8c1ed2b2aa35b96e39d5aaaf084169cc90c82ce5c151d3324c9319290a271ef",
+   "bytes": 78032
+  },
+  {
+   "caminho": "linkedin-de-mentira/controle.py",
+   "sha256": "883b59cdbd2d2ab760da098e985fbd4ea493ceabd497289d0544e8e5dbe19a88",
+   "bytes": 9634
+  },
+  {
+   "caminho": "linkedin-de-mentira/estado.py",
+   "sha256": "1dc41ab7a70fb9a42c1d6abcdd88c9fd1edf5b6597eec61f95e8b0c92d3bcb05",
+   "bytes": 38990
+  },
+  {
+   "caminho": "linkedin-de-mentira/estatico/pagina.js",
+   "sha256": "4eef93401add8220b3820eeeb2899271fadd3c2f80675fbadf5c7acceb715cdf",
+   "bytes": 55103
+  },
+  {
+   "caminho": "linkedin-de-mentira/exemplos/elenco-casos.json",
+   "sha256": "fcae6cceba5b8c44ef45a364b3b10d2972334f5614a10393d49b24aa73767183",
+   "bytes": 1264
+  },
+  {
+   "caminho": "linkedin-de-mentira/nomes.py",
+   "sha256": "16b4faebe62b12255336e1e1bef77a140b02b8a1e8266afe8ea1c357fd86dadb",
+   "bytes": 4653
+  },
+  {
+   "caminho": "linkedin-de-mentira/provas/exemplos-controle.txt",
+   "sha256": "f90723180cf880fdcad87490d5bd2ee5b8e965657b2812befad3bd14ae6a7322",
+   "bytes": 3825
+  },
+  {
+   "caminho": "linkedin-de-mentira/provas/exemplos-v2.txt",
+   "sha256": "1bbca383ba2eb03af0be1a5dc3c6ff3d9afc668ee3543944a4e91f9d7ada9d8f",
+   "bytes": 8124
+  },
+  {
+   "caminho": "linkedin-de-mentira/provas/rodar-exemplos-v2.py",
+   "sha256": "a33a64c0f5d7906d38201c545a14c712f96d5e537340ff4c16f1fc5eef1881d2",
+   "bytes": 4706
+  },
+  {
+   "caminho": "linkedin-de-mentira/provas/troca-de-semente.txt",
+   "sha256": "1fed8515b57447f528eab98ce6cce25c35a1e2685d4af498e6778b3d2126e924",
+   "bytes": 1160
+  },
+  {
+   "caminho": "linkedin-de-mentira/servidor.py",
+   "sha256": "450be668042e622d0a5f2e023ec7934b912fea6c964fcd68d6e9d1a8bbf69ac0",
+   "bytes": 45241
+  },
+  {
+   "caminho": "linkedin-de-mentira/telas.py",
+   "sha256": "ad583d6d593aa51513d7134872f21f3139e98e6770a3ccf6b9d9d042a21cea4f",
+   "bytes": 105040
+  },
+  {
+   "caminho": "linkedin-de-mentira/testes/test_mentira.py",
+   "sha256": "cbf487ec8c03a6eb037ecac5c811627432d9dacd871726da5bac5677bbdd7737",
+   "bytes": 138549
+  },
+  {
+   "caminho": "linkedin-de-mentira/testes/test_v2.py",
+   "sha256": "315a8f414ebefea872455fee22ff6a829997f79b77df6d1eba383f973c0ad395",
+   "bytes": 24856
+  },
+  {
+   "caminho": "motor/Cargo.lock",
+   "sha256": "3ccde31434d47fd6cde7d1f92a7818590880003b553edcd4b59956f82ee4dbb0",
+   "bytes": 17898
+  },
+  {
+   "caminho": "motor/Cargo.toml",
+   "sha256": "6e0598bfb920d32fe90206ca32d27909185159f67a2cd81dcbc6d7a07391d988",
+   "bytes": 1004
+  },
+  {
+   "caminho": "motor/LEIA.md",
+   "sha256": "673fda42eceb4325a76bcf1c7627e1cf65ea01b5d03b4892ffb1f099b71e9e30",
+   "bytes": 191898
+  },
+  {
+   "caminho": "motor/cartoes-dos-comandos.md",
+   "sha256": "fe5243b2c68a92e056036f3a9fb9fea938332e9a63d925406f37e7ba6efcfce2",
+   "bytes": 12971
+  },
+  {
+   "caminho": "motor/rust-toolchain.toml",
+   "sha256": "928f2ced7ea12731b9a5551f06f6088f9994577f32322b008a37007be103082e",
+   "bytes": 52
+  },
+  {
+   "caminho": "motor/src/acesso.rs",
+   "sha256": "e55d3eb306d3e5646f5d02e3f070948bb94649f74778097c3a2f10c1f74d4980",
+   "bytes": 80088
+  },
+  {
+   "caminho": "motor/src/agenda.rs",
+   "sha256": "2413a25be0d9832bf6bd7b187c92d88f27ccaa77f71b90ab8ab2c94c4e1f54c8",
+   "bytes": 218087
+  },
+  {
+   "caminho": "motor/src/autorizar.rs",
+   "sha256": "1d185b259b3157c64aa8a0d839247b2412d163a37b65c578aedfefb84205bd92",
+   "bytes": 40216
+  },
+  {
+   "caminho": "motor/src/banco.rs",
+   "sha256": "d751d66b20a380036df0e92d173b87efd607c2bf195547cd390d36084099e61e",
+   "bytes": 13758
+  },
+  {
+   "caminho": "motor/src/bin/ensaio.rs",
+   "sha256": "531c5cf94aba0a1ac3fb4a11457be5c4f2e254c1ee892f426b0d5a13230b7322",
+   "bytes": 1614560
+  },
+  {
+   "caminho": "motor/src/bin/prospeccao.rs",
+   "sha256": "493731413e52a6f8061ac410cf58de1f133df93739746ccbd63c37de0f083712",
+   "bytes": 22047
+  },
+  {
+   "caminho": "motor/src/cadastro.rs",
+   "sha256": "08aefe3e8d487ad508461bf3f50007a58697e0de6afb939884de5ea33203a5f1",
+   "bytes": 23411
+  },
+  {
+   "caminho": "motor/src/campanha.rs",
+   "sha256": "c831b8f51dda16d3164f9d41c0f4a9446c1c7dde57f319bfbd37890652df7a1d",
+   "bytes": 73663
+  },
+  {
+   "caminho": "motor/src/campanhas.rs",
+   "sha256": "7ca867d36785a874f183557e0591c8ef4d92a4e6391e069d63e09c5e54fca45f",
+   "bytes": 66585
+  },
+  {
+   "caminho": "motor/src/comandos.rs",
+   "sha256": "7758ab0fd35e52ca3c9ccffec08bb98147a3aada4dc038b4b7c10a30f69472ba",
+   "bytes": 17507
+  },
+  {
+   "caminho": "motor/src/conjunto-texto-livre.md",
+   "sha256": "86ed69202d9af6a42c4912581c3294542be837f446f395c9cdcf9eb7e8ee3cff",
+   "bytes": 7161
+  },
+  {
+   "caminho": "motor/src/contatos.rs",
+   "sha256": "760898af1e13b6b702eb01a1000a751e7fbb9e0e5b82d9c33180e753ffeb6fa3",
+   "bytes": 40726
+  },
+  {
+   "caminho": "motor/src/erro.rs",
+   "sha256": "447943275ede4426fae6cdf09076c18d3d3ca03d5b3c730b7a52208783ca7eff",
+   "bytes": 986
+  },
+  {
+   "caminho": "motor/src/fila.rs",
+   "sha256": "907af353a50b4579b33bfdfd069345dbb7aacd083bcbb22914a93884eb64d13d",
+   "bytes": 215690
+  },
+  {
+   "caminho": "motor/src/formas_de_ia.rs",
+   "sha256": "03dd28a691cc9fd0aa4ea736df0e7d8978a32955456b8fd3d8840cf58cfb36a1",
+   "bytes": 64971
+  },
+  {
+   "caminho": "motor/src/guardado.rs",
+   "sha256": "3a16a15f224c0902e93743a90bff12bae28c1a73c96be0debb821b6b20c1bd41",
+   "bytes": 8509
+  },
+  {
+   "caminho": "motor/src/html.rs",
+   "sha256": "761e788ca8c771bc2a8589631e8eef0637fcb91b6b36ab391735144f861f8f45",
+   "bytes": 8578
+  },
+  {
+   "caminho": "motor/src/http.rs",
+   "sha256": "2b367ae0230327cb1c80d742a5a509681902c9a986965de8b9a973252e18b0e7",
+   "bytes": 3669
+  },
+  {
+   "caminho": "motor/src/ia.rs",
+   "sha256": "05121705ac809f7570427db39394551f4d8aeacc9cfa41eaa08e86f83e5c62d2",
+   "bytes": 53182
+  },
+  {
+   "caminho": "motor/src/leituras.rs",
+   "sha256": "a7027e29692f362602b299050c6aa7659f90ee00a3dcc4e621f0be5ec89c35da",
+   "bytes": 11752
+  },
+  {
+   "caminho": "motor/src/lib.rs",
+   "sha256": "99fdeaa65d05d56e0f2b516d151add9496acb8467eb1e8fe64888f8228634186",
+   "bytes": 1035
+  },
+  {
+   "caminho": "motor/src/medicao.rs",
+   "sha256": "8ef930cdd0348cef5d59570ff151139c662c6a8a827225664ac4eb0362c69099",
+   "bytes": 18340
+  },
+  {
+   "caminho": "motor/src/motor.rs",
+   "sha256": "70f6e83c7760ee4221cb2396af26f92756469eb2732ec9ddd7db190883fd767b",
+   "bytes": 51762
+  },
+  {
+   "caminho": "motor/src/mutante.rs",
+   "sha256": "e919211fb334a575e92ccff812603d5b51aef538fc219f4b18b2cdf36cad36d9",
+   "bytes": 1139
+  },
+  {
+   "caminho": "motor/src/previstos.rs",
+   "sha256": "d7ffeacafb3eb1be870d5aba33b4c55ddd9621e846e1baea23048f54530ae5d4",
+   "bytes": 1470
+  },
+  {
+   "caminho": "motor/src/regras.rs",
+   "sha256": "e070b149149dc1b0bc1ca837a462179f54120677771716f8e744a1a6023bf34b",
+   "bytes": 40381
+  },
+  {
+   "caminho": "motor/src/respostas.rs",
+   "sha256": "1f8d47915b460ff2e769cd0eceecd08ed07db93b57f434b265fdccad14c3ee28",
+   "bytes": 127516
+  },
+  {
+   "caminho": "motor/src/segredo.rs",
+   "sha256": "fc02f93667c3632355e5ef4e7035f4f344cf7afc7b9192bd9736369ef0130e92",
+   "bytes": 4104
+  },
+  {
+   "caminho": "motor/src/sha256.rs",
+   "sha256": "c37f9f0e911d9142c44aab775aadd3179783897985b75f6cb34df033e4d5d693",
+   "bytes": 3388
+  },
+  {
+   "caminho": "motor/src/tempo.rs",
+   "sha256": "c8fa93a9c563c5c39c9c420b562da32531fd28b1188ddf8e4a27a6abd2e42743",
+   "bytes": 8234
+  },
+  {
+   "caminho": "motor/tests/aberto_pelo_sistema.rs",
+   "sha256": "d8e687d859a45095d727dd8979d2376db3772ba43a4f16aa5e6b2e421e2bccc5",
+   "bytes": 4611
+  },
+  {
+   "caminho": "motor/tests/atos_da_pessoa.rs",
+   "sha256": "21320e646556b1118517931fdc13f1deb71e4ff766957bc6b6ae29291c774033",
+   "bytes": 10146
+  },
+  {
+   "caminho": "motor/tests/cartoes.rs",
+   "sha256": "9802067faec0567c7dae73a91982349457b357b157e1929ab9691b499d62903e",
+   "bytes": 3077
+  },
+  {
+   "caminho": "motor/tests/comandos_novos.rs",
+   "sha256": "d930f47327f100fe8515b76edfc39978b24dab22526630f8e434b36b2a3791e1",
+   "bytes": 19460
+  },
+  {
+   "caminho": "motor/tests/ia_desligada.rs",
+   "sha256": "3ab66b70961e61f81f7758810072dac94cf863c620b23ec08e7912449499a0dc",
+   "bytes": 4565
+  },
+  {
+   "caminho": "motor/tests/rotinas.rs",
+   "sha256": "85f81bf1c45cc2db397cb5506b8f068a0da65b5ebd145709aea88c24387cffcc",
+   "bytes": 1560
+  }
+ ],
+ "entrega": "Montar não é entregar: a cópia só sai desta máquina com o sim da pessoa, por ato dela."
+}

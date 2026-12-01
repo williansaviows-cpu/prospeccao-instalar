@@ -1,0 +1,7 @@
+{
+  "name": "prospeccao-extensao-testes",
+  "private": true,
+  "description": "Testes da extensao contra o LinkedIn de mentira, num Chrome de teste sem janela (com janela so na nuvem).",
+  "scripts": { "testes": "node testes.mjs --mutantes" },
+  "dependencies": { "puppeteer-core": "25.18.1" }
+}
